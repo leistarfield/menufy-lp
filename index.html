@@ -419,7 +419,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
       "name": "アレルギーがあっても使えますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど11種類）を登録すると、該当する可能性のある料理に警告タグが表示されます。AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。"
+        "text": "設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど。バージョン2.6以降は16種類）を登録すると、該当する可能性のある料理に警告タグが表示されます。AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。"
       }
     },
     {
@@ -457,7 +457,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
   <div class="nlinks">
     <a href="#how" class="nlink">使い方</a>
     <a href="#features" class="nlink">機能</a>
-    <a href="#order" class="nlink">新機能</a>
+    <a href="#new26" class="nlink">新機能</a>
     <a href="#pricing" class="nlink">料金</a>
     <a href="#languages" class="nlink">対応言語</a>
     <a href="#faq" class="nlink">よくある質問</a>
@@ -471,7 +471,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
 <div class="mmenu-overlay" id="mmenu" role="dialog" aria-modal="true">
   <a href="#how" data-mmenu-link>使い方</a>
   <a href="#features" data-mmenu-link>機能</a>
-  <a href="#order" data-mmenu-link>新機能</a>
+  <a href="#new26" data-mmenu-link>新機能</a>
   <a href="#pricing" data-mmenu-link>料金</a>
   <a href="#languages" data-mmenu-link>対応言語</a>
   <a href="#faq" data-mmenu-link>よくある質問</a>
@@ -555,7 +555,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
 <section class="hero">
   <div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
   <div class="hleft">
-    <a href="#photos" class="hannounce"><span style="display:inline-flex;width:14px;height:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span>メニューの料理写真が、訳した料理に付くように</a>
+    <a href="#new26" class="hannounce"><span style="display:inline-flex;width:14px;height:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span>2.6：アレルギー16種類と、店員に見せるフレーズ</a>
     <h1 class="htitle">読めないメニューも、<br>もう怖くない。</h1>
     <p class="hdesc">撮るだけで、料理の名前・説明・値段があなたの言葉に。メニューに写真があれば、その料理の写真も一緒に。アレルギーの警告、店員に見せる注文票、会計のチェックまで。旅先の食事の不安を、ぜんぶ引き受けます。</p>
     <div class="hactions">
@@ -571,10 +571,27 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
   </div>
 </section>
 
-<section class="section" id="photos">
+<section class="section" id="new26">
   <div class="ph-wrap">
     <div>
-      <div class="slbl">NEW 2.5 · 料理の写真</div>
+      <div class="slbl">NEW 2.6 · 順次配信</div>
+      <h2 class="stitle">伝えたいことが、<br><em>もっと伝わる。</em></h2>
+      <p class="sdesc" style="margin-bottom:28px">アレルギーの選択肢を増やし、注文のほかにもお店で言いたいことを現地語で見せられるようにしました。</p>
+      <ul class="ph-points">
+        <li><strong>アレルギーと食習慣を16種類に</strong><span>魚・大豆・ごま・そば・生もの不可を追加。重いアレルギーなら、少し入っていても危険だと店員に伝えます。</span></li><li><strong>お店の人に伝えるフレーズ</strong><span>「お水をください」「別々に払えますか？」などを現地語で。押すと大きく表示し、読み上げもできます。</span></li><li><strong>辛さの希望も、追加の注文も</strong><span>「辛さ控えめ」「氷なし」などを注文票に添えられます。注文済みの料理は分かれるので、追加分だけを見せられます。</span></li><li><strong>履歴は無料で、検索もできる</strong><span>翻訳したメニューは無料のまま500件まで残り、店名や料理名で探せます。</span></li>
+      </ul>
+    </div>
+    <div class="ph-pair">
+      <figure><div class="screen-phone"><img src="screens-v2/14-dietary.jpg" alt="アレルギーと食習慣を選ぶ画面" loading="lazy"></div><figcaption>食べられないものを選ぶ</figcaption></figure>
+      <figure><div class="screen-phone"><img src="screens-v2/15-phrases.jpg" alt="店員に見せるフレーズの一覧" loading="lazy"></div><figcaption>そのまま店員に見せる</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="photos">
+  <div class="ph-wrap">
+    <div>
+      <div class="slbl">料理の写真</div>
       <h2 class="stitle">メニューの写真が、<br><em>訳した料理に。</em></h2>
       <p class="sdesc" style="margin-bottom:28px">写真つきのメニューなら、どの写真がどの料理かをAIが見分けて、訳した料理に添えます。名前を読んでもピンとこない料理も、ひと目でわかります。</p>
       <ul class="ph-points">
@@ -589,7 +606,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
   </div>
 </section>
 
-<section class="section section-alt" id="how">
+<section class="section" id="how">
   <div class="slbl">使い方</div>
   <h2 class="stitle">撮って、選んで、<em>見せるだけ。</em></h2>
   <p class="sdesc">複雑な操作はありません。カメラを向けてから、最初の料理が見えるまで数秒です。</p>
@@ -677,7 +694,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
     <div class="feat">
       <div class="icon warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg></div>
       <h3 class="ft">食事制限アラート</h3>
-      <p class="fd">アレルギー・ハラルなど11種類。該当する料理に警告タグを表示し、店員への確認フレーズも用意。</p>
+      <p class="fd">アレルギー・ハラルなど16種類（2.6以降）。該当する料理に警告タグを表示し、店員への確認フレーズも用意。</p>
     </div>
     <div class="feat">
       <div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v6"/><path d="M11 10V4a1.5 1.5 0 0 1 3 0v7"/><path d="M14 11V6a1.5 1.5 0 0 1 3 0v8a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.5 14A1.6 1.6 0 0 1 6 12l2 2"/></svg></div>
@@ -772,7 +789,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
       <div class="pprice">¥500</div>
       <div class="pprice-jpy">$2.99</div>
       <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 25回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>翻訳履歴 無制限</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
+      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 25回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
       <a href="https://apps.apple.com/app/id6760161339" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_starter',content_category:'AppStore'})">App Storeで入手</a>
       <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_starter',content_category:'GooglePlay'})">Google Playで入手</a>
     </div>
@@ -784,7 +801,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
       <div class="pprice">¥1,100</div>
       <div class="pprice-jpy">$6.99</div>
       <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 150回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>翻訳履歴 無制限</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
+      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 150回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
       <a href="https://apps.apple.com/app/id6760161339" class="pbtn" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_traveler',content_category:'AppStore'})">App Storeで入手</a>
       <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_traveler',content_category:'GooglePlay'})">Google Playで入手</a>
     </div>
@@ -796,7 +813,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
       <div class="pprice">¥2,500</div>
       <div class="pprice-jpy">$14.99</div>
       <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 400回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>翻訳履歴 無制限</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
+      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 400回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
       <a href="https://apps.apple.com/app/id6760161339" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_explorer',content_category:'AppStore'})">App Storeで入手</a>
       <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_explorer',content_category:'GooglePlay'})">Google Playで入手</a>
     </div>
@@ -860,7 +877,7 @@ footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:sp
     </details>
     <details class="faq-item">
       <summary class="faq-q">アレルギーがあっても使えますか？</summary>
-      <div class="faq-a">設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど11種類）を登録すると、該当する可能性のある料理に警告タグが表示され、注文票には申告文が自動で載ります。※AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。</div>
+      <div class="faq-a">設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど。バージョン2.6以降は16種類）を登録すると、該当する可能性のある料理に警告タグが表示され、注文票には申告文が自動で載ります。※AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。</div>
     </details>
     <details class="faq-item">
       <summary class="faq-q">言葉が話せなくても注文できますか？</summary>
