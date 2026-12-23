@@ -1,0 +1,1731 @@
+{
+ "en": {
+  "order": "I'd like to order these, please.",
+  "orderMore": "We'd also like to order these, please.",
+  "severe": "My allergy is severe. Please avoid even small amounts, including in sauces, broth and cooking oil.",
+  "dietary": {
+   "vegetarian": [
+    "I am vegetarian. No meat or fish, please.",
+    "Is this dish vegetarian?"
+   ],
+   "vegan": [
+    "I am vegan. No meat, fish, eggs or dairy, please.",
+    "Is this dish vegan?"
+   ],
+   "halal": [
+    "I only eat halal food.",
+    "Is this dish halal?"
+   ],
+   "no-pork": [
+    "I don't eat pork.",
+    "Does this dish contain pork?"
+   ],
+   "no-beef": [
+    "I don't eat beef.",
+    "Does this dish contain beef?"
+   ],
+   "no-alcohol": [
+    "I don't drink alcohol. No alcohol in the food, please.",
+    "Does this dish contain alcohol?"
+   ],
+   "allergy-shellfish": [
+    "I have a shellfish allergy.",
+    "Does this dish contain shellfish?"
+   ],
+   "allergy-nut": [
+    "I have a nut allergy.",
+    "Does this dish contain nuts?"
+   ],
+   "allergy-dairy": [
+    "I have a dairy allergy.",
+    "Does this dish contain dairy?"
+   ],
+   "allergy-gluten": [
+    "I can't eat gluten (wheat).",
+    "Does this dish contain gluten or wheat?"
+   ],
+   "allergy-egg": [
+    "I have an egg allergy.",
+    "Does this dish contain egg?"
+   ],
+   "allergy-fish": [
+    "I have a fish allergy.",
+    "Does this dish contain fish or fish sauce?"
+   ],
+   "allergy-soy": [
+    "I have a soy allergy.",
+    "Does this dish contain soy or soy sauce?"
+   ],
+   "allergy-sesame": [
+    "I have a sesame allergy.",
+    "Does this dish contain sesame or sesame oil?"
+   ],
+   "allergy-buckwheat": [
+    "I have a buckwheat allergy.",
+    "Does this dish contain buckwheat?"
+   ],
+   "no-raw": [
+    "I can't eat raw fish, meat or eggs.",
+    "Is anything in this dish raw?"
+   ]
+  },
+  "requests": {
+   "mild": "Less spicy, please.",
+   "not-spicy": "Not spicy at all, please.",
+   "no-cilantro": "No cilantro (coriander), please.",
+   "no-ice": "No ice, please.",
+   "small-portion": "A small portion, please.",
+   "share-plates": "We'd like to share. Extra plates, please.",
+   "takeaway": "To take away, please."
+  },
+  "phrases": {
+   "recommend": "What do you recommend?",
+   "water": "Could I have some water, please?",
+   "utensils": "Could I have a fork and a spoon, please?",
+   "leftovers": "Could I take the leftovers home?",
+   "bill": "The bill, please.",
+   "card": "Can I pay by card?",
+   "separate": "Can we pay separately?",
+   "toilet": "Where is the toilet?",
+   "delicious": "That was delicious. Thank you!"
+  }
+ },
+ "ja": {
+  "order": "これをお願いします。",
+  "orderMore": "追加でこれをお願いします。",
+  "severe": "重いアレルギーです。ソース・だし・揚げ油などに少量入っているものも食べられません。",
+  "dietary": {
+   "vegetarian": [
+    "ベジタリアンです。肉と魚は食べられません。",
+    "この料理はベジタリアン向けですか？"
+   ],
+   "vegan": [
+    "ヴィーガンです。肉・魚・卵・乳製品は食べられません。",
+    "この料理はヴィーガン向けですか？"
+   ],
+   "halal": [
+    "ハラールの食べ物しか食べられません。",
+    "この料理はハラールですか？"
+   ],
+   "no-pork": [
+    "豚肉は食べられません。",
+    "この料理に豚肉は入っていますか？"
+   ],
+   "no-beef": [
+    "牛肉は食べられません。",
+    "この料理に牛肉は入っていますか？"
+   ],
+   "no-alcohol": [
+    "お酒は飲めません。料理にもアルコールを入れないでください。",
+    "この料理にアルコールは入っていますか？"
+   ],
+   "allergy-shellfish": [
+    "甲殻類アレルギーがあります。",
+    "この料理に甲殻類（エビ・カニ）は入っていますか？"
+   ],
+   "allergy-nut": [
+    "ナッツアレルギーがあります。",
+    "この料理にナッツは入っていますか？"
+   ],
+   "allergy-dairy": [
+    "乳製品アレルギーがあります。",
+    "この料理に乳製品は入っていますか？"
+   ],
+   "allergy-gluten": [
+    "グルテン（小麦）は食べられません。",
+    "この料理にグルテンや小麦は入っていますか？"
+   ],
+   "allergy-egg": [
+    "卵アレルギーがあります。",
+    "この料理に卵は入っていますか？"
+   ],
+   "allergy-fish": [
+    "魚アレルギーがあります。",
+    "この料理に魚や魚のだしは入っていますか？"
+   ],
+   "allergy-soy": [
+    "大豆アレルギーがあります。",
+    "この料理に大豆や醤油は入っていますか？"
+   ],
+   "allergy-sesame": [
+    "ごまアレルギーがあります。",
+    "この料理にごまやごま油は入っていますか？"
+   ],
+   "allergy-buckwheat": [
+    "そばアレルギーがあります。",
+    "この料理にそば粉は入っていますか？"
+   ],
+   "no-raw": [
+    "生の魚・肉・卵は食べられません。",
+    "この料理に生のものは入っていますか？"
+   ]
+  },
+  "requests": {
+   "mild": "辛さを控えめにしてください。",
+   "not-spicy": "まったく辛くないようにしてください。",
+   "no-cilantro": "パクチーを抜いてください。",
+   "no-ice": "氷なしでお願いします。",
+   "small-portion": "量を少なめにしてください。",
+   "share-plates": "みんなで分けます。取り皿をください。",
+   "takeaway": "持ち帰りでお願いします。"
+  },
+  "phrases": {
+   "recommend": "おすすめは何ですか？",
+   "water": "お水をください。",
+   "utensils": "フォークとスプーンをください。",
+   "leftovers": "残りを持ち帰れますか？",
+   "bill": "お会計をお願いします。",
+   "card": "カードで払えますか？",
+   "separate": "別々に払えますか？",
+   "toilet": "お手洗いはどこですか？",
+   "delicious": "とてもおいしかったです。ありがとうございます！"
+  }
+ },
+ "zh-Hans": {
+  "order": "请给我这些，谢谢。",
+  "orderMore": "我们还要加点这些，谢谢。",
+  "severe": "我的过敏很严重，酱料、高汤和食用油里有一点点也不行。",
+  "dietary": {
+   "vegetarian": [
+    "我是素食者，不吃肉和鱼。",
+    "这道菜是素的吗？"
+   ],
+   "vegan": [
+    "我是纯素食者，不吃肉、鱼、蛋和奶制品。",
+    "这道菜是纯素的吗？"
+   ],
+   "halal": [
+    "我只吃清真食品。",
+    "这道菜是清真的吗？"
+   ],
+   "no-pork": [
+    "我不吃猪肉。",
+    "这道菜有猪肉吗？"
+   ],
+   "no-beef": [
+    "我不吃牛肉。",
+    "这道菜有牛肉吗？"
+   ],
+   "no-alcohol": [
+    "我不喝酒，菜里请不要放酒。",
+    "这道菜有酒吗？"
+   ],
+   "allergy-shellfish": [
+    "我对甲壳类海鲜过敏。",
+    "这道菜有虾蟹等甲壳类吗？"
+   ],
+   "allergy-nut": [
+    "我对坚果过敏。",
+    "这道菜有坚果吗？"
+   ],
+   "allergy-dairy": [
+    "我对奶制品过敏。",
+    "这道菜有奶制品吗？"
+   ],
+   "allergy-gluten": [
+    "我不能吃麸质（小麦）。",
+    "这道菜有麸质或小麦吗？"
+   ],
+   "allergy-egg": [
+    "我对鸡蛋过敏。",
+    "这道菜有鸡蛋吗？"
+   ],
+   "allergy-fish": [
+    "我对鱼过敏。",
+    "这道菜有鱼或鱼露吗？"
+   ],
+   "allergy-soy": [
+    "我对大豆过敏。",
+    "这道菜有大豆或酱油吗？"
+   ],
+   "allergy-sesame": [
+    "我对芝麻过敏。",
+    "这道菜有芝麻或芝麻油吗？"
+   ],
+   "allergy-buckwheat": [
+    "我对荞麦过敏。",
+    "这道菜有荞麦吗？"
+   ],
+   "no-raw": [
+    "我不能吃生的鱼、肉和鸡蛋。",
+    "这道菜里有生的东西吗？"
+   ]
+  },
+  "requests": {
+   "mild": "请做微辣。",
+   "not-spicy": "请完全不要放辣。",
+   "no-cilantro": "请不要放香菜。",
+   "no-ice": "请不要加冰。",
+   "small-portion": "请给我小份。",
+   "share-plates": "我们一起分着吃，请多给几个盘子。",
+   "takeaway": "请打包带走。"
+  },
+  "phrases": {
+   "recommend": "有什么推荐的吗？",
+   "water": "请给我一杯水。",
+   "utensils": "请给我叉子和勺子。",
+   "leftovers": "剩下的可以打包吗？",
+   "bill": "买单，谢谢。",
+   "card": "可以刷卡吗？",
+   "separate": "可以分开付吗？",
+   "toilet": "请问洗手间在哪里？",
+   "delicious": "很好吃，谢谢！"
+  }
+ },
+ "zh-Hant": {
+  "order": "請給我這些，謝謝。",
+  "orderMore": "我們還要加點這些，謝謝。",
+  "severe": "我的過敏很嚴重，醬料、高湯和食用油裡有一點點也不行。",
+  "dietary": {
+   "vegetarian": [
+    "我是素食者，不吃肉和魚。",
+    "這道菜是素的嗎？"
+   ],
+   "vegan": [
+    "我是純素食者，不吃肉、魚、蛋和奶製品。",
+    "這道菜是純素的嗎？"
+   ],
+   "halal": [
+    "我只吃清真食品。",
+    "這道菜是清真的嗎？"
+   ],
+   "no-pork": [
+    "我不吃豬肉。",
+    "這道菜有豬肉嗎？"
+   ],
+   "no-beef": [
+    "我不吃牛肉。",
+    "這道菜有牛肉嗎？"
+   ],
+   "no-alcohol": [
+    "我不喝酒，菜裡請不要放酒。",
+    "這道菜有酒嗎？"
+   ],
+   "allergy-shellfish": [
+    "我對甲殼類海鮮過敏。",
+    "這道菜有蝦蟹等甲殼類嗎？"
+   ],
+   "allergy-nut": [
+    "我對堅果過敏。",
+    "這道菜有堅果嗎？"
+   ],
+   "allergy-dairy": [
+    "我對奶製品過敏。",
+    "這道菜有奶製品嗎？"
+   ],
+   "allergy-gluten": [
+    "我不能吃麩質（小麥）。",
+    "這道菜有麩質或小麥嗎？"
+   ],
+   "allergy-egg": [
+    "我對雞蛋過敏。",
+    "這道菜有雞蛋嗎？"
+   ],
+   "allergy-fish": [
+    "我對魚過敏。",
+    "這道菜有魚或魚露嗎？"
+   ],
+   "allergy-soy": [
+    "我對大豆過敏。",
+    "這道菜有大豆或醬油嗎？"
+   ],
+   "allergy-sesame": [
+    "我對芝麻過敏。",
+    "這道菜有芝麻或麻油嗎？"
+   ],
+   "allergy-buckwheat": [
+    "我對蕎麥過敏。",
+    "這道菜有蕎麥嗎？"
+   ],
+   "no-raw": [
+    "我不能吃生的魚、肉和雞蛋。",
+    "這道菜裡有生的東西嗎？"
+   ]
+  },
+  "requests": {
+   "mild": "請做小辣。",
+   "not-spicy": "請完全不要辣。",
+   "no-cilantro": "請不要放香菜。",
+   "no-ice": "請去冰。",
+   "small-portion": "請給我小份。",
+   "share-plates": "我們一起分著吃，請多給幾個盤子。",
+   "takeaway": "我要外帶。"
+  },
+  "phrases": {
+   "recommend": "有什麼推薦的嗎？",
+   "water": "請給我一杯水。",
+   "utensils": "請給我叉子和湯匙。",
+   "leftovers": "剩下的可以打包嗎？",
+   "bill": "買單，謝謝。",
+   "card": "可以刷卡嗎？",
+   "separate": "可以分開付嗎？",
+   "toilet": "請問洗手間在哪裡？",
+   "delicious": "很好吃，謝謝！"
+  }
+ },
+ "ko": {
+  "order": "이것들로 주문할게요.",
+  "orderMore": "이것들도 추가로 주문할게요.",
+  "severe": "알레르기가 심해요. 소스, 육수, 식용유에 조금만 들어가도 안 돼요.",
+  "dietary": {
+   "vegetarian": [
+    "저는 채식주의자입니다. 고기와 생선은 못 먹어요.",
+    "이 요리는 채식인가요?"
+   ],
+   "vegan": [
+    "저는 비건입니다. 고기, 생선, 달걀, 유제품은 못 먹어요.",
+    "이 요리는 비건인가요?"
+   ],
+   "halal": [
+    "저는 할랄 음식만 먹어요.",
+    "이 요리는 할랄인가요?"
+   ],
+   "no-pork": [
+    "돼지고기는 못 먹어요.",
+    "이 요리에 돼지고기가 들어가나요?"
+   ],
+   "no-beef": [
+    "소고기는 못 먹어요.",
+    "이 요리에 소고기가 들어가나요?"
+   ],
+   "no-alcohol": [
+    "술은 못 마셔요. 음식에도 술을 넣지 말아 주세요.",
+    "이 요리에 술이 들어가나요?"
+   ],
+   "allergy-shellfish": [
+    "갑각류 알레르기가 있어요.",
+    "이 요리에 갑각류(새우·게)가 들어가나요?"
+   ],
+   "allergy-nut": [
+    "견과류 알레르기가 있어요.",
+    "이 요리에 견과류가 들어가나요?"
+   ],
+   "allergy-dairy": [
+    "유제품 알레르기가 있어요.",
+    "이 요리에 유제품이 들어가나요?"
+   ],
+   "allergy-gluten": [
+    "글루텐(밀)은 못 먹어요.",
+    "이 요리에 글루텐이나 밀이 들어가나요?"
+   ],
+   "allergy-egg": [
+    "달걀 알레르기가 있어요.",
+    "이 요리에 달걀이 들어가나요?"
+   ],
+   "allergy-fish": [
+    "생선 알레르기가 있어요.",
+    "이 요리에 생선이나 액젓이 들어가나요?"
+   ],
+   "allergy-soy": [
+    "대두(콩) 알레르기가 있어요.",
+    "이 요리에 콩이나 간장이 들어가나요?"
+   ],
+   "allergy-sesame": [
+    "참깨 알레르기가 있어요.",
+    "이 요리에 참깨나 참기름이 들어가나요?"
+   ],
+   "allergy-buckwheat": [
+    "메밀 알레르기가 있어요.",
+    "이 요리에 메밀이 들어가나요?"
+   ],
+   "no-raw": [
+    "날생선, 날고기, 날달걀은 못 먹어요.",
+    "이 요리에 익히지 않은 재료가 있나요?"
+   ]
+  },
+  "requests": {
+   "mild": "덜 맵게 해 주세요.",
+   "not-spicy": "전혀 맵지 않게 해 주세요.",
+   "no-cilantro": "고수는 빼 주세요.",
+   "no-ice": "얼음은 빼 주세요.",
+   "small-portion": "양을 적게 해 주세요.",
+   "share-plates": "나눠 먹을 거예요. 앞접시 좀 주세요.",
+   "takeaway": "포장해 주세요."
+  },
+  "phrases": {
+   "recommend": "추천 메뉴가 뭐예요?",
+   "water": "물 좀 주세요.",
+   "utensils": "포크와 숟가락 좀 주세요.",
+   "leftovers": "남은 음식 포장해 주실 수 있나요?",
+   "bill": "계산해 주세요.",
+   "card": "카드로 계산할 수 있나요?",
+   "separate": "따로 계산할 수 있나요?",
+   "toilet": "화장실이 어디예요?",
+   "delicious": "정말 맛있었어요. 감사합니다!"
+  }
+ },
+ "fr": {
+  "order": "Je voudrais commander ceci, s'il vous plaît.",
+  "orderMore": "Nous voudrions aussi commander ceci, s'il vous plaît.",
+  "severe": "Mon allergie est grave. Merci d'éviter même de petites quantités, y compris dans les sauces, les bouillons et l'huile de cuisson.",
+  "dietary": {
+   "vegetarian": [
+    "Je suis végétarien(ne). Sans viande ni poisson, s'il vous plaît.",
+    "Ce plat est-il végétarien ?"
+   ],
+   "vegan": [
+    "Je suis végan(e). Sans viande, poisson, œufs ni produits laitiers, s'il vous plaît.",
+    "Ce plat est-il végan ?"
+   ],
+   "halal": [
+    "Je ne mange que de la nourriture halal.",
+    "Ce plat est-il halal ?"
+   ],
+   "no-pork": [
+    "Je ne mange pas de porc.",
+    "Ce plat contient-il du porc ?"
+   ],
+   "no-beef": [
+    "Je ne mange pas de bœuf.",
+    "Ce plat contient-il du bœuf ?"
+   ],
+   "no-alcohol": [
+    "Je ne bois pas d'alcool. Sans alcool dans les plats, s'il vous plaît.",
+    "Ce plat contient-il de l'alcool ?"
+   ],
+   "allergy-shellfish": [
+    "Je suis allergique aux crustacés.",
+    "Ce plat contient-il des crustacés ?"
+   ],
+   "allergy-nut": [
+    "Je suis allergique aux fruits à coque.",
+    "Ce plat contient-il des fruits à coque ?"
+   ],
+   "allergy-dairy": [
+    "Je suis allergique aux produits laitiers.",
+    "Ce plat contient-il des produits laitiers ?"
+   ],
+   "allergy-gluten": [
+    "Je ne peux pas manger de gluten (blé).",
+    "Ce plat contient-il du gluten ou du blé ?"
+   ],
+   "allergy-egg": [
+    "Je suis allergique aux œufs.",
+    "Ce plat contient-il des œufs ?"
+   ],
+   "allergy-fish": [
+    "Je suis allergique au poisson.",
+    "Ce plat contient-il du poisson ou de la sauce de poisson ?"
+   ],
+   "allergy-soy": [
+    "Je suis allergique au soja.",
+    "Ce plat contient-il du soja ou de la sauce soja ?"
+   ],
+   "allergy-sesame": [
+    "Je suis allergique au sésame.",
+    "Ce plat contient-il du sésame ou de l'huile de sésame ?"
+   ],
+   "allergy-buckwheat": [
+    "Je suis allergique au sarrasin.",
+    "Ce plat contient-il du sarrasin ?"
+   ],
+   "no-raw": [
+    "Je ne peux pas manger de poisson, de viande ni d'œufs crus.",
+    "Y a-t-il quelque chose de cru dans ce plat ?"
+   ]
+  },
+  "requests": {
+   "mild": "Moins épicé, s'il vous plaît.",
+   "not-spicy": "Pas du tout épicé, s'il vous plaît.",
+   "no-cilantro": "Sans coriandre, s'il vous plaît.",
+   "no-ice": "Sans glaçons, s'il vous plaît.",
+   "small-portion": "Une petite portion, s'il vous plaît.",
+   "share-plates": "C'est pour partager. Des assiettes en plus, s'il vous plaît.",
+   "takeaway": "À emporter, s'il vous plaît."
+  },
+  "phrases": {
+   "recommend": "Que me recommandez-vous ?",
+   "water": "Puis-je avoir de l'eau, s'il vous plaît ?",
+   "utensils": "Puis-je avoir une fourchette et une cuillère, s'il vous plaît ?",
+   "leftovers": "Puis-je emporter les restes ?",
+   "bill": "L'addition, s'il vous plaît.",
+   "card": "Puis-je payer par carte ?",
+   "separate": "Pouvons-nous payer séparément ?",
+   "toilet": "Où sont les toilettes ?",
+   "delicious": "C'était délicieux. Merci !"
+  }
+ },
+ "es": {
+  "order": "Quisiera pedir esto, por favor.",
+  "orderMore": "También quisiéramos pedir esto, por favor.",
+  "severe": "Mi alergia es grave. Por favor, eviten incluso pequeñas cantidades, también en salsas, caldos y aceite de cocina.",
+  "dietary": {
+   "vegetarian": [
+    "Soy vegetariano/a. Sin carne ni pescado, por favor.",
+    "¿Este plato es vegetariano?"
+   ],
+   "vegan": [
+    "Soy vegano/a. Sin carne, pescado, huevo ni lácteos, por favor.",
+    "¿Este plato es vegano?"
+   ],
+   "halal": [
+    "Solo como comida halal.",
+    "¿Este plato es halal?"
+   ],
+   "no-pork": [
+    "No como cerdo.",
+    "¿Este plato lleva cerdo?"
+   ],
+   "no-beef": [
+    "No como carne de res.",
+    "¿Este plato lleva carne de res?"
+   ],
+   "no-alcohol": [
+    "No bebo alcohol. Sin alcohol en la comida, por favor.",
+    "¿Este plato lleva alcohol?"
+   ],
+   "allergy-shellfish": [
+    "Soy alérgico/a al marisco.",
+    "¿Este plato lleva marisco?"
+   ],
+   "allergy-nut": [
+    "Soy alérgico/a a los frutos secos.",
+    "¿Este plato lleva frutos secos?"
+   ],
+   "allergy-dairy": [
+    "Soy alérgico/a a los lácteos.",
+    "¿Este plato lleva lácteos?"
+   ],
+   "allergy-gluten": [
+    "No puedo comer gluten (trigo).",
+    "¿Este plato lleva gluten o trigo?"
+   ],
+   "allergy-egg": [
+    "Soy alérgico/a al huevo.",
+    "¿Este plato lleva huevo?"
+   ],
+   "allergy-fish": [
+    "Soy alérgico/a al pescado.",
+    "¿Este plato lleva pescado o salsa de pescado?"
+   ],
+   "allergy-soy": [
+    "Soy alérgico/a a la soja.",
+    "¿Este plato lleva soja o salsa de soja?"
+   ],
+   "allergy-sesame": [
+    "Soy alérgico/a al sésamo.",
+    "¿Este plato lleva sésamo o aceite de sésamo?"
+   ],
+   "allergy-buckwheat": [
+    "Soy alérgico/a al trigo sarraceno.",
+    "¿Este plato lleva trigo sarraceno?"
+   ],
+   "no-raw": [
+    "No puedo comer pescado, carne ni huevo crudos.",
+    "¿Este plato lleva algo crudo?"
+   ]
+  },
+  "requests": {
+   "mild": "Menos picante, por favor.",
+   "not-spicy": "Nada picante, por favor.",
+   "no-cilantro": "Sin cilantro, por favor.",
+   "no-ice": "Sin hielo, por favor.",
+   "small-portion": "Una porción pequeña, por favor.",
+   "share-plates": "Es para compartir. Más platos, por favor.",
+   "takeaway": "Para llevar, por favor."
+  },
+  "phrases": {
+   "recommend": "¿Qué me recomienda?",
+   "water": "¿Me trae agua, por favor?",
+   "utensils": "¿Me trae un tenedor y una cuchara, por favor?",
+   "leftovers": "¿Puedo llevarme lo que sobró?",
+   "bill": "La cuenta, por favor.",
+   "card": "¿Puedo pagar con tarjeta?",
+   "separate": "¿Podemos pagar por separado?",
+   "toilet": "¿Dónde está el baño?",
+   "delicious": "Estaba delicioso. ¡Gracias!"
+  }
+ },
+ "it": {
+  "order": "Vorrei ordinare questi, per favore.",
+  "orderMore": "Vorremmo ordinare anche questi, per favore.",
+  "severe": "La mia allergia è grave. Per favore evitate anche piccole quantità, comprese salse, brodi e olio di cottura.",
+  "dietary": {
+   "vegetarian": [
+    "Sono vegetariano/a. Senza carne né pesce, per favore.",
+    "Questo piatto è vegetariano?"
+   ],
+   "vegan": [
+    "Sono vegano/a. Senza carne, pesce, uova o latticini, per favore.",
+    "Questo piatto è vegano?"
+   ],
+   "halal": [
+    "Mangio solo cibo halal.",
+    "Questo piatto è halal?"
+   ],
+   "no-pork": [
+    "Non mangio maiale.",
+    "Questo piatto contiene maiale?"
+   ],
+   "no-beef": [
+    "Non mangio manzo.",
+    "Questo piatto contiene manzo?"
+   ],
+   "no-alcohol": [
+    "Non bevo alcolici. Senza alcol nei piatti, per favore.",
+    "Questo piatto contiene alcol?"
+   ],
+   "allergy-shellfish": [
+    "Sono allergico/a ai crostacei.",
+    "Questo piatto contiene crostacei?"
+   ],
+   "allergy-nut": [
+    "Sono allergico/a alla frutta a guscio.",
+    "Questo piatto contiene frutta a guscio?"
+   ],
+   "allergy-dairy": [
+    "Sono allergico/a ai latticini.",
+    "Questo piatto contiene latticini?"
+   ],
+   "allergy-gluten": [
+    "Non posso mangiare glutine (grano).",
+    "Questo piatto contiene glutine o grano?"
+   ],
+   "allergy-egg": [
+    "Sono allergico/a alle uova.",
+    "Questo piatto contiene uova?"
+   ],
+   "allergy-fish": [
+    "Sono allergico/a al pesce.",
+    "Questo piatto contiene pesce o salsa di pesce?"
+   ],
+   "allergy-soy": [
+    "Sono allergico/a alla soia.",
+    "Questo piatto contiene soia o salsa di soia?"
+   ],
+   "allergy-sesame": [
+    "Sono allergico/a al sesamo.",
+    "Questo piatto contiene sesamo o olio di sesamo?"
+   ],
+   "allergy-buckwheat": [
+    "Sono allergico/a al grano saraceno.",
+    "Questo piatto contiene grano saraceno?"
+   ],
+   "no-raw": [
+    "Non posso mangiare pesce, carne o uova crudi.",
+    "C'è qualcosa di crudo in questo piatto?"
+   ]
+  },
+  "requests": {
+   "mild": "Meno piccante, per favore.",
+   "not-spicy": "Per niente piccante, per favore.",
+   "no-cilantro": "Senza coriandolo, per favore.",
+   "no-ice": "Senza ghiaccio, per favore.",
+   "small-portion": "Una porzione piccola, per favore.",
+   "share-plates": "È da dividere. Dei piatti in più, per favore.",
+   "takeaway": "Da portare via, per favore."
+  },
+  "phrases": {
+   "recommend": "Cosa mi consiglia?",
+   "water": "Posso avere dell'acqua, per favore?",
+   "utensils": "Posso avere una forchetta e un cucchiaio, per favore?",
+   "leftovers": "Posso portare via gli avanzi?",
+   "bill": "Il conto, per favore.",
+   "card": "Posso pagare con la carta?",
+   "separate": "Possiamo pagare separatamente?",
+   "toilet": "Dov'è il bagno?",
+   "delicious": "Era delizioso. Grazie!"
+  }
+ },
+ "de": {
+  "order": "Ich würde gerne diese bestellen, bitte.",
+  "orderMore": "Wir möchten bitte noch diese Gerichte bestellen.",
+  "severe": "Meine Allergie ist schwer. Bitte vermeiden Sie auch kleinste Mengen, auch in Soßen, Brühen und Bratöl.",
+  "dietary": {
+   "vegetarian": [
+    "Ich bin Vegetarier(in). Bitte kein Fleisch und keinen Fisch.",
+    "Ist dieses Gericht vegetarisch?"
+   ],
+   "vegan": [
+    "Ich bin Veganer(in). Bitte kein Fleisch, Fisch, Ei oder Milchprodukte.",
+    "Ist dieses Gericht vegan?"
+   ],
+   "halal": [
+    "Ich esse nur Halal-Essen.",
+    "Ist dieses Gericht halal?"
+   ],
+   "no-pork": [
+    "Ich esse kein Schweinefleisch.",
+    "Enthält dieses Gericht Schweinefleisch?"
+   ],
+   "no-beef": [
+    "Ich esse kein Rindfleisch.",
+    "Enthält dieses Gericht Rindfleisch?"
+   ],
+   "no-alcohol": [
+    "Ich trinke keinen Alkohol. Bitte kein Alkohol im Essen.",
+    "Enthält dieses Gericht Alkohol?"
+   ],
+   "allergy-shellfish": [
+    "Ich habe eine Schalentierallergie.",
+    "Enthält dieses Gericht Schalentiere?"
+   ],
+   "allergy-nut": [
+    "Ich habe eine Nussallergie.",
+    "Enthält dieses Gericht Nüsse?"
+   ],
+   "allergy-dairy": [
+    "Ich habe eine Milchallergie.",
+    "Enthält dieses Gericht Milchprodukte?"
+   ],
+   "allergy-gluten": [
+    "Ich vertrage kein Gluten (Weizen).",
+    "Enthält dieses Gericht Gluten oder Weizen?"
+   ],
+   "allergy-egg": [
+    "Ich habe eine Eierallergie.",
+    "Enthält dieses Gericht Ei?"
+   ],
+   "allergy-fish": [
+    "Ich habe eine Fischallergie.",
+    "Enthält dieses Gericht Fisch oder Fischsoße?"
+   ],
+   "allergy-soy": [
+    "Ich habe eine Sojaallergie.",
+    "Enthält dieses Gericht Soja oder Sojasoße?"
+   ],
+   "allergy-sesame": [
+    "Ich habe eine Sesamallergie.",
+    "Enthält dieses Gericht Sesam oder Sesamöl?"
+   ],
+   "allergy-buckwheat": [
+    "Ich habe eine Buchweizenallergie.",
+    "Enthält dieses Gericht Buchweizen?"
+   ],
+   "no-raw": [
+    "Ich darf keinen rohen Fisch, kein rohes Fleisch und keine rohen Eier essen.",
+    "Ist in diesem Gericht etwas Rohes?"
+   ]
+  },
+  "requests": {
+   "mild": "Bitte weniger scharf.",
+   "not-spicy": "Bitte gar nicht scharf.",
+   "no-cilantro": "Bitte ohne Koriander.",
+   "no-ice": "Bitte ohne Eis.",
+   "small-portion": "Bitte eine kleine Portion.",
+   "share-plates": "Wir möchten teilen. Bitte zusätzliche Teller.",
+   "takeaway": "Zum Mitnehmen, bitte."
+  },
+  "phrases": {
+   "recommend": "Was empfehlen Sie?",
+   "water": "Könnte ich bitte Wasser haben?",
+   "utensils": "Könnte ich bitte eine Gabel und einen Löffel haben?",
+   "leftovers": "Kann ich die Reste mitnehmen?",
+   "bill": "Die Rechnung, bitte.",
+   "card": "Kann ich mit Karte zahlen?",
+   "separate": "Können wir getrennt zahlen?",
+   "toilet": "Wo ist die Toilette?",
+   "delicious": "Es war sehr lecker. Vielen Dank!"
+  }
+ },
+ "ms": {
+  "order": "Saya ingin memesan ini.",
+  "orderMore": "Kami ingin tambah pesanan ini.",
+  "severe": "Alahan saya teruk. Tolong elakkan walaupun sedikit, termasuk dalam sos, sup dan minyak masak.",
+  "dietary": {
+   "vegetarian": [
+    "Saya vegetarian. Tolong tanpa daging dan ikan.",
+    "Adakah hidangan ini vegetarian?"
+   ],
+   "vegan": [
+    "Saya vegan. Tolong tanpa daging, ikan, telur dan produk tenusu.",
+    "Adakah hidangan ini vegan?"
+   ],
+   "halal": [
+    "Saya hanya makan makanan halal.",
+    "Adakah hidangan ini halal?"
+   ],
+   "no-pork": [
+    "Saya tidak makan daging babi.",
+    "Adakah hidangan ini mengandungi daging babi?"
+   ],
+   "no-beef": [
+    "Saya tidak makan daging lembu.",
+    "Adakah hidangan ini mengandungi daging lembu?"
+   ],
+   "no-alcohol": [
+    "Saya tidak minum alkohol. Tolong jangan letak alkohol dalam makanan.",
+    "Adakah hidangan ini mengandungi alkohol?"
+   ],
+   "allergy-shellfish": [
+    "Saya alah kepada kerang-kerangan (udang, ketam).",
+    "Adakah hidangan ini mengandungi kerang-kerangan?"
+   ],
+   "allergy-nut": [
+    "Saya alah kepada kekacang.",
+    "Adakah hidangan ini mengandungi kekacang?"
+   ],
+   "allergy-dairy": [
+    "Saya alah kepada produk tenusu.",
+    "Adakah hidangan ini mengandungi produk tenusu?"
+   ],
+   "allergy-gluten": [
+    "Saya tidak boleh makan gluten (gandum).",
+    "Adakah hidangan ini mengandungi gluten atau gandum?"
+   ],
+   "allergy-egg": [
+    "Saya alah kepada telur.",
+    "Adakah hidangan ini mengandungi telur?"
+   ],
+   "allergy-fish": [
+    "Saya alah kepada ikan.",
+    "Adakah hidangan ini mengandungi ikan atau sos ikan?"
+   ],
+   "allergy-soy": [
+    "Saya alah kepada kacang soya.",
+    "Adakah hidangan ini mengandungi soya atau kicap?"
+   ],
+   "allergy-sesame": [
+    "Saya alah kepada bijan.",
+    "Adakah hidangan ini mengandungi bijan atau minyak bijan?"
+   ],
+   "allergy-buckwheat": [
+    "Saya alah kepada soba (buckwheat).",
+    "Adakah hidangan ini mengandungi soba (buckwheat)?"
+   ],
+   "no-raw": [
+    "Saya tidak boleh makan ikan, daging atau telur mentah.",
+    "Adakah apa-apa yang mentah dalam hidangan ini?"
+   ]
+  },
+  "requests": {
+   "mild": "Tolong kurangkan pedas.",
+   "not-spicy": "Tolong jangan pedas langsung.",
+   "no-cilantro": "Tolong jangan letak daun ketumbar.",
+   "no-ice": "Tolong jangan letak ais.",
+   "small-portion": "Tolong beri bahagian kecil.",
+   "share-plates": "Kami nak kongsi. Tolong beri pinggan tambahan.",
+   "takeaway": "Tolong bungkus."
+  },
+  "phrases": {
+   "recommend": "Apa yang anda syorkan?",
+   "water": "Boleh beri saya air kosong?",
+   "utensils": "Boleh beri saya garpu dan sudu?",
+   "leftovers": "Boleh bungkus baki makanan ini?",
+   "bill": "Tolong kira.",
+   "card": "Boleh bayar dengan kad?",
+   "separate": "Boleh kami bayar asing-asing?",
+   "toilet": "Tandas di mana?",
+   "delicious": "Sedap sekali. Terima kasih!"
+  }
+ },
+ "id": {
+  "order": "Saya ingin memesan ini.",
+  "orderMore": "Kami ingin menambah pesanan ini.",
+  "severe": "Alergi saya parah. Tolong hindari walaupun sedikit, termasuk di saus, kaldu, dan minyak goreng.",
+  "dietary": {
+   "vegetarian": [
+    "Saya vegetarian. Tolong tanpa daging dan ikan.",
+    "Apakah hidangan ini vegetarian?"
+   ],
+   "vegan": [
+    "Saya vegan. Tolong tanpa daging, ikan, telur, dan produk susu.",
+    "Apakah hidangan ini vegan?"
+   ],
+   "halal": [
+    "Saya hanya makan makanan halal.",
+    "Apakah hidangan ini halal?"
+   ],
+   "no-pork": [
+    "Saya tidak makan daging babi.",
+    "Apakah hidangan ini mengandung daging babi?"
+   ],
+   "no-beef": [
+    "Saya tidak makan daging sapi.",
+    "Apakah hidangan ini mengandung daging sapi?"
+   ],
+   "no-alcohol": [
+    "Saya tidak minum alkohol. Tolong jangan pakai alkohol di makanan.",
+    "Apakah hidangan ini mengandung alkohol?"
+   ],
+   "allergy-shellfish": [
+    "Saya alergi kerang-kerangan (udang, kepiting).",
+    "Apakah hidangan ini mengandung kerang-kerangan?"
+   ],
+   "allergy-nut": [
+    "Saya alergi kacang.",
+    "Apakah hidangan ini mengandung kacang?"
+   ],
+   "allergy-dairy": [
+    "Saya alergi produk susu.",
+    "Apakah hidangan ini mengandung produk susu?"
+   ],
+   "allergy-gluten": [
+    "Saya tidak bisa makan gluten (gandum).",
+    "Apakah hidangan ini mengandung gluten atau gandum?"
+   ],
+   "allergy-egg": [
+    "Saya alergi telur.",
+    "Apakah hidangan ini mengandung telur?"
+   ],
+   "allergy-fish": [
+    "Saya alergi ikan.",
+    "Apakah hidangan ini mengandung ikan atau kecap ikan?"
+   ],
+   "allergy-soy": [
+    "Saya alergi kedelai.",
+    "Apakah hidangan ini mengandung kedelai atau kecap?"
+   ],
+   "allergy-sesame": [
+    "Saya alergi wijen.",
+    "Apakah hidangan ini mengandung wijen atau minyak wijen?"
+   ],
+   "allergy-buckwheat": [
+    "Saya alergi soba (buckwheat).",
+    "Apakah hidangan ini mengandung soba (buckwheat)?"
+   ],
+   "no-raw": [
+    "Saya tidak bisa makan ikan, daging, atau telur mentah.",
+    "Apakah ada yang mentah di hidangan ini?"
+   ]
+  },
+  "requests": {
+   "mild": "Tolong jangan terlalu pedas.",
+   "not-spicy": "Tolong jangan pedas sama sekali.",
+   "no-cilantro": "Tolong tanpa daun ketumbar.",
+   "no-ice": "Tolong tanpa es.",
+   "small-portion": "Tolong porsi kecil.",
+   "share-plates": "Kami mau berbagi. Tolong beri piring tambahan.",
+   "takeaway": "Tolong dibungkus."
+  },
+  "phrases": {
+   "recommend": "Apa yang Anda rekomendasikan?",
+   "water": "Boleh minta air putih?",
+   "utensils": "Boleh minta garpu dan sendok?",
+   "leftovers": "Boleh sisanya dibungkus?",
+   "bill": "Minta bon, ya.",
+   "card": "Bisa bayar dengan kartu?",
+   "separate": "Bisa bayar terpisah?",
+   "toilet": "Toilet di mana?",
+   "delicious": "Enak sekali. Terima kasih!"
+  }
+ },
+ "th": {
+  "order": "ขอสั่งเมนูเหล่านี้ครับ/ค่ะ",
+  "orderMore": "ขอสั่งเมนูเหล่านี้เพิ่มครับ/ค่ะ",
+  "severe": "ฉันแพ้รุนแรงมาก แม้ปริมาณเล็กน้อยในซอส น้ำซุป หรือน้ำมันที่ใช้ทอดก็ทานไม่ได้",
+  "dietary": {
+   "vegetarian": [
+    "ฉันกินมังสวิรัติ ไม่กินเนื้อสัตว์และปลา",
+    "เมนูนี้เป็นมังสวิรัติไหม"
+   ],
+   "vegan": [
+    "ฉันกินวีแกน ไม่กินเนื้อสัตว์ ปลา ไข่ และผลิตภัณฑ์นม",
+    "เมนูนี้เป็นวีแกนไหม"
+   ],
+   "halal": [
+    "ฉันกินอาหารฮาลาลเท่านั้น",
+    "เมนูนี้ฮาลาลไหม"
+   ],
+   "no-pork": [
+    "ฉันไม่กินหมู",
+    "เมนูนี้มีหมูไหม"
+   ],
+   "no-beef": [
+    "ฉันไม่กินเนื้อวัว",
+    "เมนูนี้มีเนื้อวัวไหม"
+   ],
+   "no-alcohol": [
+    "ฉันไม่ดื่มแอลกอฮอล์ กรุณาอย่าใส่แอลกอฮอล์ในอาหาร",
+    "เมนูนี้มีแอลกอฮอล์ไหม"
+   ],
+   "allergy-shellfish": [
+    "ฉันแพ้อาหารทะเลจำพวกกุ้งและปู",
+    "เมนูนี้มีกุ้งหรือปูไหม"
+   ],
+   "allergy-nut": [
+    "ฉันแพ้ถั่ว",
+    "เมนูนี้มีถั่วไหม"
+   ],
+   "allergy-dairy": [
+    "ฉันแพ้นมและผลิตภัณฑ์นม",
+    "เมนูนี้มีนมไหม"
+   ],
+   "allergy-gluten": [
+    "ฉันกินกลูเตน (แป้งสาลี) ไม่ได้",
+    "เมนูนี้มีกลูเตนหรือแป้งสาลีไหม"
+   ],
+   "allergy-egg": [
+    "ฉันแพ้ไข่",
+    "เมนูนี้มีไข่ไหม"
+   ],
+   "allergy-fish": [
+    "ฉันแพ้ปลา",
+    "เมนูนี้มีปลาหรือน้ำปลาไหม"
+   ],
+   "allergy-soy": [
+    "ฉันแพ้ถั่วเหลือง",
+    "เมนูนี้มีถั่วเหลืองหรือซีอิ๊วไหม"
+   ],
+   "allergy-sesame": [
+    "ฉันแพ้งา",
+    "เมนูนี้มีงาหรือน้ำมันงาไหม"
+   ],
+   "allergy-buckwheat": [
+    "ฉันแพ้บัควีท (โซบะ)",
+    "เมนูนี้มีบัควีท (โซบะ) ไหม"
+   ],
+   "no-raw": [
+    "ฉันกินปลาดิบ เนื้อดิบ และไข่ดิบไม่ได้",
+    "เมนูนี้มีของดิบไหม"
+   ]
+  },
+  "requests": {
+   "mild": "ขอเผ็ดน้อย",
+   "not-spicy": "ขอไม่เผ็ดเลย",
+   "no-cilantro": "ไม่ใส่ผักชี",
+   "no-ice": "ไม่ใส่น้ำแข็ง",
+   "small-portion": "ขอจานเล็ก",
+   "share-plates": "กินด้วยกันหลายคน ขอจานเปล่าเพิ่มด้วย",
+   "takeaway": "ขอสั่งกลับบ้าน"
+  },
+  "phrases": {
+   "recommend": "มีเมนูแนะนำอะไรบ้าง",
+   "water": "ขอน้ำเปล่าหน่อย",
+   "utensils": "ขอส้อมกับช้อนหน่อย",
+   "leftovers": "ขอห่อที่เหลือกลับบ้านได้ไหม",
+   "bill": "เช็คบิลด้วย",
+   "card": "จ่ายด้วยบัตรได้ไหม",
+   "separate": "แยกจ่ายได้ไหม",
+   "toilet": "ห้องน้ำอยู่ที่ไหน",
+   "delicious": "อร่อยมาก ขอบคุณ"
+  }
+ },
+ "vi": {
+  "order": "Cho tôi gọi những món này.",
+  "orderMore": "Cho chúng tôi gọi thêm những món này.",
+  "severe": "Tôi bị dị ứng nặng. Xin tránh cả lượng rất nhỏ, kể cả trong nước sốt, nước dùng và dầu ăn.",
+  "dietary": {
+   "vegetarian": [
+    "Tôi ăn chay. Xin đừng cho thịt và cá.",
+    "Món này có phải món chay không?"
+   ],
+   "vegan": [
+    "Tôi ăn thuần chay. Xin đừng cho thịt, cá, trứng và sữa.",
+    "Món này có thuần chay không?"
+   ],
+   "halal": [
+    "Tôi chỉ ăn đồ ăn halal.",
+    "Món này có halal không?"
+   ],
+   "no-pork": [
+    "Tôi không ăn thịt heo.",
+    "Món này có thịt heo không?"
+   ],
+   "no-beef": [
+    "Tôi không ăn thịt bò.",
+    "Món này có thịt bò không?"
+   ],
+   "no-alcohol": [
+    "Tôi không uống rượu. Xin đừng cho rượu vào món ăn.",
+    "Món này có rượu không?"
+   ],
+   "allergy-shellfish": [
+    "Tôi bị dị ứng hải sản có vỏ (tôm, cua).",
+    "Món này có tôm cua không?"
+   ],
+   "allergy-nut": [
+    "Tôi bị dị ứng các loại hạt.",
+    "Món này có các loại hạt không?"
+   ],
+   "allergy-dairy": [
+    "Tôi bị dị ứng sữa.",
+    "Món này có sữa không?"
+   ],
+   "allergy-gluten": [
+    "Tôi không ăn được gluten (lúa mì).",
+    "Món này có gluten hoặc lúa mì không?"
+   ],
+   "allergy-egg": [
+    "Tôi bị dị ứng trứng.",
+    "Món này có trứng không?"
+   ],
+   "allergy-fish": [
+    "Tôi bị dị ứng cá.",
+    "Món này có cá hoặc nước mắm không?"
+   ],
+   "allergy-soy": [
+    "Tôi bị dị ứng đậu nành.",
+    "Món này có đậu nành hoặc nước tương không?"
+   ],
+   "allergy-sesame": [
+    "Tôi bị dị ứng mè (vừng).",
+    "Món này có mè (vừng) hoặc dầu mè không?"
+   ],
+   "allergy-buckwheat": [
+    "Tôi bị dị ứng kiều mạch.",
+    "Món này có kiều mạch không?"
+   ],
+   "no-raw": [
+    "Tôi không ăn được cá sống, thịt sống và trứng sống.",
+    "Món này có gì sống không?"
+   ]
+  },
+  "requests": {
+   "mild": "Làm ơn cho ít cay.",
+   "not-spicy": "Làm ơn đừng cho cay.",
+   "no-cilantro": "Làm ơn đừng cho rau mùi (ngò).",
+   "no-ice": "Không đá, cảm ơn.",
+   "small-portion": "Cho tôi phần nhỏ.",
+   "share-plates": "Chúng tôi ăn chung. Cho thêm chén dĩa.",
+   "takeaway": "Cho tôi mang về."
+  },
+  "phrases": {
+   "recommend": "Bạn gợi ý món nào?",
+   "water": "Cho tôi xin nước lọc.",
+   "utensils": "Cho tôi xin nĩa và muỗng.",
+   "leftovers": "Gói phần còn lại mang về giúp tôi được không?",
+   "bill": "Tính tiền giúp tôi.",
+   "card": "Tôi trả bằng thẻ được không?",
+   "separate": "Chúng tôi trả riêng được không?",
+   "toilet": "Nhà vệ sinh ở đâu?",
+   "delicious": "Món ăn rất ngon. Cảm ơn!"
+  }
+ },
+ "ar": {
+  "order": "أريد أن أطلب هذه الأطباق من فضلك.",
+  "orderMore": "نريد أن نطلب هذه الأطباق أيضًا من فضلك.",
+  "severe": "حساسيتي شديدة. يرجى تجنب حتى الكميات الصغيرة، بما في ذلك الصلصات والمرق وزيت الطهي.",
+  "dietary": {
+   "vegetarian": [
+    "أنا نباتي. من فضلك بدون لحم أو سمك.",
+    "هل هذا الطبق نباتي؟"
+   ],
+   "vegan": [
+    "أنا نباتي صرف. من فضلك بدون لحم أو سمك أو بيض أو منتجات ألبان.",
+    "هل هذا الطبق نباتي صرف؟"
+   ],
+   "halal": [
+    "آكل الطعام الحلال فقط.",
+    "هل هذا الطبق حلال؟"
+   ],
+   "no-pork": [
+    "لا آكل لحم الخنزير.",
+    "هل يحتوي هذا الطبق على لحم الخنزير؟"
+   ],
+   "no-beef": [
+    "لا آكل لحم البقر.",
+    "هل يحتوي هذا الطبق على لحم البقر؟"
+   ],
+   "no-alcohol": [
+    "لا أشرب الكحول. من فضلك بدون كحول في الطعام.",
+    "هل يحتوي هذا الطبق على كحول؟"
+   ],
+   "allergy-shellfish": [
+    "لدي حساسية من القشريات (الروبيان والسلطعون).",
+    "هل يحتوي هذا الطبق على قشريات؟"
+   ],
+   "allergy-nut": [
+    "لدي حساسية من المكسرات.",
+    "هل يحتوي هذا الطبق على مكسرات؟"
+   ],
+   "allergy-dairy": [
+    "لدي حساسية من منتجات الألبان.",
+    "هل يحتوي هذا الطبق على منتجات ألبان؟"
+   ],
+   "allergy-gluten": [
+    "لا أستطيع تناول الغلوتين (القمح).",
+    "هل يحتوي هذا الطبق على غلوتين أو قمح؟"
+   ],
+   "allergy-egg": [
+    "لدي حساسية من البيض.",
+    "هل يحتوي هذا الطبق على بيض؟"
+   ],
+   "allergy-fish": [
+    "لدي حساسية من السمك.",
+    "هل يحتوي هذا الطبق على سمك أو صلصة سمك؟"
+   ],
+   "allergy-soy": [
+    "لدي حساسية من فول الصويا.",
+    "هل يحتوي هذا الطبق على صويا أو صلصة صويا؟"
+   ],
+   "allergy-sesame": [
+    "لدي حساسية من السمسم.",
+    "هل يحتوي هذا الطبق على سمسم أو طحينة أو زيت سمسم؟"
+   ],
+   "allergy-buckwheat": [
+    "لدي حساسية من الحنطة السوداء.",
+    "هل يحتوي هذا الطبق على حنطة سوداء؟"
+   ],
+   "no-raw": [
+    "لا أستطيع أكل السمك أو اللحم أو البيض النيء.",
+    "هل يوجد شيء نيء في هذا الطبق؟"
+   ]
+  },
+  "requests": {
+   "mild": "أقل حرارة (حارّ قليلًا) من فضلك.",
+   "not-spicy": "بدون أي شيء حار من فضلك.",
+   "no-cilantro": "بدون كزبرة من فضلك.",
+   "no-ice": "بدون ثلج من فضلك.",
+   "small-portion": "كمية صغيرة من فضلك.",
+   "share-plates": "سنتشارك الطعام. أطباق إضافية من فضلك.",
+   "takeaway": "سفري من فضلك."
+  },
+  "phrases": {
+   "recommend": "بماذا تنصحني؟",
+   "water": "هل يمكنني الحصول على ماء من فضلك؟",
+   "utensils": "هل يمكنني الحصول على شوكة وملعقة من فضلك؟",
+   "leftovers": "هل يمكنني أخذ ما تبقى معي؟",
+   "bill": "الحساب من فضلك.",
+   "card": "هل يمكنني الدفع بالبطاقة؟",
+   "separate": "هل يمكننا الدفع كلٌّ على حدة؟",
+   "toilet": "أين الحمام؟",
+   "delicious": "كان لذيذًا جدًا. شكرًا!"
+  }
+ },
+ "pt": {
+  "order": "Gostaria de pedir isto, por favor.",
+  "orderMore": "Gostaríamos de pedir também isto, por favor.",
+  "severe": "A minha alergia é grave. Por favor, evitem até pequenas quantidades, incluindo em molhos, caldos e óleo de cozinha.",
+  "dietary": {
+   "vegetarian": [
+    "Sou vegetariano/a. Sem carne nem peixe, por favor.",
+    "Este prato é vegetariano?"
+   ],
+   "vegan": [
+    "Sou vegano/a. Sem carne, peixe, ovos nem laticínios, por favor.",
+    "Este prato é vegano?"
+   ],
+   "halal": [
+    "Só como comida halal.",
+    "Este prato é halal?"
+   ],
+   "no-pork": [
+    "Não como carne de porco.",
+    "Este prato tem carne de porco?"
+   ],
+   "no-beef": [
+    "Não como carne de vaca.",
+    "Este prato tem carne de vaca?"
+   ],
+   "no-alcohol": [
+    "Não bebo álcool. Sem álcool na comida, por favor.",
+    "Este prato tem álcool?"
+   ],
+   "allergy-shellfish": [
+    "Tenho alergia a marisco (camarão, caranguejo).",
+    "Este prato tem marisco (camarão, caranguejo)?"
+   ],
+   "allergy-nut": [
+    "Tenho alergia a frutos secos e amendoim.",
+    "Este prato tem frutos secos ou amendoim?"
+   ],
+   "allergy-dairy": [
+    "Tenho alergia a laticínios.",
+    "Este prato tem laticínios?"
+   ],
+   "allergy-gluten": [
+    "Não posso comer glúten (trigo).",
+    "Este prato tem glúten ou trigo?"
+   ],
+   "allergy-egg": [
+    "Tenho alergia a ovo.",
+    "Este prato tem ovo?"
+   ],
+   "allergy-fish": [
+    "Tenho alergia a peixe.",
+    "Este prato tem peixe ou molho de peixe?"
+   ],
+   "allergy-soy": [
+    "Tenho alergia a soja.",
+    "Este prato tem soja ou molho de soja?"
+   ],
+   "allergy-sesame": [
+    "Tenho alergia a sésamo (gergelim).",
+    "Este prato tem sésamo (gergelim) ou óleo de sésamo?"
+   ],
+   "allergy-buckwheat": [
+    "Tenho alergia a trigo-sarraceno.",
+    "Este prato tem trigo-sarraceno?"
+   ],
+   "no-raw": [
+    "Não posso comer peixe, carne nem ovos crus.",
+    "Este prato tem alguma coisa crua?"
+   ]
+  },
+  "requests": {
+   "mild": "Menos picante, por favor.",
+   "not-spicy": "Nada picante, por favor.",
+   "no-cilantro": "Sem coentros, por favor.",
+   "no-ice": "Sem gelo, por favor.",
+   "small-portion": "Uma dose pequena, por favor.",
+   "share-plates": "É para partilhar. Mais pratos, por favor.",
+   "takeaway": "Para levar, por favor."
+  },
+  "phrases": {
+   "recommend": "O que recomenda?",
+   "water": "Pode trazer água, por favor?",
+   "utensils": "Pode trazer um garfo e uma colher, por favor?",
+   "leftovers": "Posso levar o que sobrou?",
+   "bill": "A conta, por favor.",
+   "card": "Posso pagar com cartão?",
+   "separate": "Podemos pagar separadamente?",
+   "toilet": "Onde fica a casa de banho?",
+   "delicious": "Estava delicioso. Obrigado/a!"
+  }
+ },
+ "ru": {
+  "order": "Я хочу заказать это, пожалуйста.",
+  "orderMore": "Мы хотели бы ещё заказать это, пожалуйста.",
+  "severe": "У меня тяжёлая аллергия. Пожалуйста, исключите даже небольшое количество, в том числе в соусах, бульонах и масле для жарки.",
+  "dietary": {
+   "vegetarian": [
+    "Я не ем мясо и рыбу (вегетарианская диета).",
+    "Это блюдо вегетарианское?"
+   ],
+   "vegan": [
+    "Я не ем мясо, рыбу, яйца и молочные продукты (веганская диета).",
+    "Это блюдо веганское?"
+   ],
+   "halal": [
+    "Я ем только халяльную еду.",
+    "Это блюдо халяльное?"
+   ],
+   "no-pork": [
+    "Я не ем свинину.",
+    "В этом блюде есть свинина?"
+   ],
+   "no-beef": [
+    "Я не ем говядину.",
+    "В этом блюде есть говядина?"
+   ],
+   "no-alcohol": [
+    "Я не употребляю алкоголь. Пожалуйста, не добавляйте его в еду.",
+    "В этом блюде есть алкоголь?"
+   ],
+   "allergy-shellfish": [
+    "У меня аллергия на ракообразных (креветки, крабы).",
+    "В этом блюде есть креветки, крабы или другие ракообразные?"
+   ],
+   "allergy-nut": [
+    "У меня аллергия на орехи и арахис.",
+    "В этом блюде есть орехи или арахис?"
+   ],
+   "allergy-dairy": [
+    "У меня аллергия на молочные продукты.",
+    "В этом блюде есть молочные продукты?"
+   ],
+   "allergy-gluten": [
+    "Мне нельзя глютен (пшеницу).",
+    "В этом блюде есть глютен или пшеница?"
+   ],
+   "allergy-egg": [
+    "У меня аллергия на яйца.",
+    "В этом блюде есть яйца?"
+   ],
+   "allergy-fish": [
+    "У меня аллергия на рыбу.",
+    "В этом блюде есть рыба или рыбный соус?"
+   ],
+   "allergy-soy": [
+    "У меня аллергия на сою.",
+    "В этом блюде есть соя или соевый соус?"
+   ],
+   "allergy-sesame": [
+    "У меня аллергия на кунжут.",
+    "В этом блюде есть кунжут или кунжутное масло?"
+   ],
+   "allergy-buckwheat": [
+    "У меня аллергия на гречку.",
+    "В этом блюде есть гречка?"
+   ],
+   "no-raw": [
+    "Мне нельзя сырую рыбу, сырое мясо и сырые яйца.",
+    "В этом блюде есть что-нибудь сырое?"
+   ]
+  },
+  "requests": {
+   "mild": "Менее острое, пожалуйста.",
+   "not-spicy": "Совсем не острое, пожалуйста.",
+   "no-cilantro": "Без кинзы, пожалуйста.",
+   "no-ice": "Без льда, пожалуйста.",
+   "small-portion": "Маленькую порцию, пожалуйста.",
+   "share-plates": "Мы будем делиться. Принесите, пожалуйста, дополнительные тарелки.",
+   "takeaway": "С собой, пожалуйста."
+  },
+  "phrases": {
+   "recommend": "Что вы посоветуете?",
+   "water": "Можно воды, пожалуйста?",
+   "utensils": "Можно вилку и ложку, пожалуйста?",
+   "leftovers": "Можно забрать остатки с собой?",
+   "bill": "Счёт, пожалуйста.",
+   "card": "Можно оплатить картой?",
+   "separate": "Можно оплатить раздельно?",
+   "toilet": "Где туалет?",
+   "delicious": "Было очень вкусно. Спасибо!"
+  }
+ },
+ "tr": {
+  "order": "Bunları sipariş etmek istiyorum, lütfen.",
+  "orderMore": "Bunları da sipariş etmek istiyoruz, lütfen.",
+  "severe": "Alerjim çok ciddi. Lütfen soslarda, et suyunda ve kızartma yağında az miktarda bile olmasın.",
+  "dietary": {
+   "vegetarian": [
+    "Vejetaryenim. Et ve balık olmasın, lütfen.",
+    "Bu yemek vejetaryen mi?"
+   ],
+   "vegan": [
+    "Veganım. Et, balık, yumurta ve süt ürünü olmasın, lütfen.",
+    "Bu yemek vegan mı?"
+   ],
+   "halal": [
+    "Sadece helal yemek yiyorum.",
+    "Bu yemek helal mi?"
+   ],
+   "no-pork": [
+    "Domuz eti yemiyorum.",
+    "Bu yemekte domuz eti var mı?"
+   ],
+   "no-beef": [
+    "Sığır eti yemiyorum.",
+    "Bu yemekte sığır eti var mı?"
+   ],
+   "no-alcohol": [
+    "Alkol kullanmıyorum. Yemekte de alkol olmasın, lütfen.",
+    "Bu yemekte alkol var mı?"
+   ],
+   "allergy-shellfish": [
+    "Kabuklu deniz ürünlerine (karides, yengeç) alerjim var.",
+    "Bu yemekte karides veya yengeç gibi kabuklu deniz ürünü var mı?"
+   ],
+   "allergy-nut": [
+    "Kuruyemişe ve yer fıstığına alerjim var.",
+    "Bu yemekte kuruyemiş veya yer fıstığı var mı?"
+   ],
+   "allergy-dairy": [
+    "Süt ürünlerine alerjim var.",
+    "Bu yemekte süt ürünü var mı?"
+   ],
+   "allergy-gluten": [
+    "Gluten (buğday) yiyemiyorum.",
+    "Bu yemekte gluten veya buğday var mı?"
+   ],
+   "allergy-egg": [
+    "Yumurtaya alerjim var.",
+    "Bu yemekte yumurta var mı?"
+   ],
+   "allergy-fish": [
+    "Balığa alerjim var.",
+    "Bu yemekte balık veya balık sosu var mı?"
+   ],
+   "allergy-soy": [
+    "Soyaya alerjim var.",
+    "Bu yemekte soya veya soya sosu var mı?"
+   ],
+   "allergy-sesame": [
+    "Susama alerjim var.",
+    "Bu yemekte susam, tahin veya susam yağı var mı?"
+   ],
+   "allergy-buckwheat": [
+    "Karabuğdaya alerjim var.",
+    "Bu yemekte karabuğday var mı?"
+   ],
+   "no-raw": [
+    "Çiğ balık, çiğ et ve çiğ yumurta yiyemiyorum.",
+    "Bu yemekte çiğ bir şey var mı?"
+   ]
+  },
+  "requests": {
+   "mild": "Az acılı olsun, lütfen.",
+   "not-spicy": "Hiç acı olmasın, lütfen.",
+   "no-cilantro": "Kişniş olmasın, lütfen.",
+   "no-ice": "Buzsuz, lütfen.",
+   "small-portion": "Küçük porsiyon, lütfen.",
+   "share-plates": "Paylaşacağız. Fazladan tabak, lütfen.",
+   "takeaway": "Paket olsun, lütfen."
+  },
+  "phrases": {
+   "recommend": "Ne tavsiye edersiniz?",
+   "water": "Su alabilir miyim, lütfen?",
+   "utensils": "Çatal ve kaşık alabilir miyim, lütfen?",
+   "leftovers": "Kalanları paket yapabilir misiniz?",
+   "bill": "Hesap, lütfen.",
+   "card": "Kartla ödeyebilir miyim?",
+   "separate": "Ayrı ayrı ödeyebilir miyiz?",
+   "toilet": "Tuvalet nerede?",
+   "delicious": "Çok lezzetliydi. Teşekkürler!"
+  }
+ },
+ "nl": {
+  "order": "Ik wil dit graag bestellen, alstublieft.",
+  "orderMore": "We willen dit ook graag bestellen, alstublieft.",
+  "severe": "Mijn allergie is ernstig. Vermijd alstublieft ook kleine hoeveelheden, ook in sauzen, bouillon en bakolie.",
+  "dietary": {
+   "vegetarian": [
+    "Ik ben vegetariër. Geen vlees of vis, alstublieft.",
+    "Is dit gerecht vegetarisch?"
+   ],
+   "vegan": [
+    "Ik ben veganist. Geen vlees, vis, ei of zuivel, alstublieft.",
+    "Is dit gerecht veganistisch?"
+   ],
+   "halal": [
+    "Ik eet alleen halal.",
+    "Is dit gerecht halal?"
+   ],
+   "no-pork": [
+    "Ik eet geen varkensvlees.",
+    "Zit er varkensvlees in dit gerecht?"
+   ],
+   "no-beef": [
+    "Ik eet geen rundvlees.",
+    "Zit er rundvlees in dit gerecht?"
+   ],
+   "no-alcohol": [
+    "Ik drink geen alcohol. Ook geen alcohol in het eten, alstublieft.",
+    "Zit er alcohol in dit gerecht?"
+   ],
+   "allergy-shellfish": [
+    "Ik ben allergisch voor schaaldieren (garnalen, krab).",
+    "Zitten er schaaldieren (garnalen, krab) in dit gerecht?"
+   ],
+   "allergy-nut": [
+    "Ik ben allergisch voor noten en pinda's.",
+    "Zitten er noten of pinda's in dit gerecht?"
+   ],
+   "allergy-dairy": [
+    "Ik ben allergisch voor zuivel.",
+    "Zit er zuivel in dit gerecht?"
+   ],
+   "allergy-gluten": [
+    "Ik kan geen gluten (tarwe) eten.",
+    "Zit er gluten of tarwe in dit gerecht?"
+   ],
+   "allergy-egg": [
+    "Ik ben allergisch voor ei.",
+    "Zit er ei in dit gerecht?"
+   ],
+   "allergy-fish": [
+    "Ik ben allergisch voor vis.",
+    "Zit er vis of vissaus in dit gerecht?"
+   ],
+   "allergy-soy": [
+    "Ik ben allergisch voor soja.",
+    "Zit er soja of sojasaus in dit gerecht?"
+   ],
+   "allergy-sesame": [
+    "Ik ben allergisch voor sesam.",
+    "Zit er sesam of sesamolie in dit gerecht?"
+   ],
+   "allergy-buckwheat": [
+    "Ik ben allergisch voor boekweit.",
+    "Zit er boekweit in dit gerecht?"
+   ],
+   "no-raw": [
+    "Ik kan geen rauwe vis, rauw vlees of rauwe eieren eten.",
+    "Zit er iets rauws in dit gerecht?"
+   ]
+  },
+  "requests": {
+   "mild": "Minder pittig, alstublieft.",
+   "not-spicy": "Helemaal niet pittig, alstublieft.",
+   "no-cilantro": "Zonder koriander, alstublieft.",
+   "no-ice": "Zonder ijs, alstublieft.",
+   "small-portion": "Een kleine portie, alstublieft.",
+   "share-plates": "We willen delen. Extra borden, alstublieft.",
+   "takeaway": "Om mee te nemen, alstublieft."
+  },
+  "phrases": {
+   "recommend": "Wat raadt u aan?",
+   "water": "Mag ik wat water, alstublieft?",
+   "utensils": "Mag ik een vork en een lepel, alstublieft?",
+   "leftovers": "Kan ik de restjes meenemen?",
+   "bill": "De rekening, alstublieft.",
+   "card": "Kan ik met kaart betalen?",
+   "separate": "Kunnen we apart betalen?",
+   "toilet": "Waar is het toilet?",
+   "delicious": "Het was heerlijk. Dank u wel!"
+  }
+ },
+ "el": {
+  "order": "Θα ήθελα να παραγγείλω αυτά, παρακαλώ.",
+  "orderMore": "Θα θέλαμε να παραγγείλουμε και αυτά, παρακαλώ.",
+  "severe": "Η αλλεργία μου είναι σοβαρή. Παρακαλώ αποφύγετε ακόμα και μικρές ποσότητες, και σε σάλτσες, ζωμούς και λάδι τηγανίσματος.",
+  "dietary": {
+   "vegetarian": [
+    "Είμαι χορτοφάγος. Χωρίς κρέας και ψάρι, παρακαλώ.",
+    "Είναι αυτό το πιάτο για χορτοφάγους;"
+   ],
+   "vegan": [
+    "Είμαι βίγκαν. Χωρίς κρέας, ψάρι, αυγά και γαλακτοκομικά, παρακαλώ.",
+    "Είναι αυτό το πιάτο βίγκαν;"
+   ],
+   "halal": [
+    "Τρώω μόνο χαλάλ φαγητό.",
+    "Είναι αυτό το πιάτο χαλάλ;"
+   ],
+   "no-pork": [
+    "Δεν τρώω χοιρινό.",
+    "Έχει χοιρινό αυτό το πιάτο;"
+   ],
+   "no-beef": [
+    "Δεν τρώω μοσχάρι.",
+    "Έχει μοσχάρι αυτό το πιάτο;"
+   ],
+   "no-alcohol": [
+    "Δεν πίνω αλκοόλ. Χωρίς αλκοόλ και στο φαγητό, παρακαλώ.",
+    "Έχει αλκοόλ αυτό το πιάτο;"
+   ],
+   "allergy-shellfish": [
+    "Έχω αλλεργία στα οστρακοειδή (γαρίδες, καβούρια).",
+    "Έχει γαρίδες, καβούρι ή άλλα οστρακοειδή αυτό το πιάτο;"
+   ],
+   "allergy-nut": [
+    "Έχω αλλεργία στους ξηρούς καρπούς και στα φιστίκια.",
+    "Έχει ξηρούς καρπούς ή φιστίκια αυτό το πιάτο;"
+   ],
+   "allergy-dairy": [
+    "Έχω αλλεργία στα γαλακτοκομικά.",
+    "Έχει γαλακτοκομικά αυτό το πιάτο;"
+   ],
+   "allergy-gluten": [
+    "Δεν μπορώ να φάω γλουτένη (σιτάρι).",
+    "Έχει γλουτένη ή σιτάρι αυτό το πιάτο;"
+   ],
+   "allergy-egg": [
+    "Έχω αλλεργία στο αυγό.",
+    "Έχει αυγό αυτό το πιάτο;"
+   ],
+   "allergy-fish": [
+    "Έχω αλλεργία στο ψάρι.",
+    "Έχει ψάρι ή σάλτσα ψαριού αυτό το πιάτο;"
+   ],
+   "allergy-soy": [
+    "Έχω αλλεργία στη σόγια.",
+    "Έχει σόγια ή σάλτσα σόγιας αυτό το πιάτο;"
+   ],
+   "allergy-sesame": [
+    "Έχω αλλεργία στο σουσάμι.",
+    "Έχει σουσάμι, ταχίνι ή σησαμέλαιο αυτό το πιάτο;"
+   ],
+   "allergy-buckwheat": [
+    "Έχω αλλεργία στο φαγόπυρο.",
+    "Έχει φαγόπυρο αυτό το πιάτο;"
+   ],
+   "no-raw": [
+    "Δεν μπορώ να φάω ωμό ψάρι, ωμό κρέας ή ωμά αυγά.",
+    "Υπάρχει κάτι ωμό σε αυτό το πιάτο;"
+   ]
+  },
+  "requests": {
+   "mild": "Λιγότερο καυτερό, παρακαλώ.",
+   "not-spicy": "Καθόλου καυτερό, παρακαλώ.",
+   "no-cilantro": "Χωρίς κόλιανδρο, παρακαλώ.",
+   "no-ice": "Χωρίς πάγο, παρακαλώ.",
+   "small-portion": "Μια μικρή μερίδα, παρακαλώ.",
+   "share-plates": "Θα μοιραστούμε. Επιπλέον πιάτα, παρακαλώ.",
+   "takeaway": "Σε πακέτο, παρακαλώ."
+  },
+  "phrases": {
+   "recommend": "Τι προτείνετε;",
+   "water": "Μπορώ να έχω νερό, παρακαλώ;",
+   "utensils": "Μπορώ να έχω ένα πιρούνι και ένα κουτάλι, παρακαλώ;",
+   "leftovers": "Μπορώ να πάρω μαζί μου ό,τι περίσσεψε;",
+   "bill": "Τον λογαριασμό, παρακαλώ.",
+   "card": "Μπορώ να πληρώσω με κάρτα;",
+   "separate": "Μπορούμε να πληρώσουμε χωριστά;",
+   "toilet": "Πού είναι η τουαλέτα;",
+   "delicious": "Ήταν πεντανόστιμο. Ευχαριστώ!"
+  }
+ }
+}

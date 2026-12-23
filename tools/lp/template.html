@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<script>(function(u,d){var i=/iPad|iPhone|iPod/.test(u)||(u.indexOf('Mac')>-1&&navigator.maxTouchPoints>1),a=/Android/i.test(u);d.className='js'+(i?' ios':a?' android':'')})(navigator.userAgent||'',document.documentElement)</script>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFF7EE">
+<meta name="apple-itunes-app" content="app-id=6760161339">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="ja" href="https://menufyjp.com/">
+<link rel="alternate" hreflang="en" href="https://menufyjp.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://menufyjp.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Menufy">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://menufyjp.com/{{ogp}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{{oglocale}}">
+<meta property="fb:app_id" content="1487897909710082">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Facebook Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1947726139022659');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1947726139022659&ev=PageView&noscript=1"></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>{{css}}</style>
+<script type="application/ld+json">{{ld}}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="#top" class="logo"><img src="/lp/sushi.webp" alt="" width="36" height="36">Menufy</a>
+  <a href="#blind" class="nl hide">{{nav1}}</a>
+  <a href="#phrases" class="nl hide">{{nav2}}</a>
+  <a href="#pricing" class="nl hide">{{nav3}}</a>
+  <a href="#faq" class="nl hide">{{nav4}}</a>
+  <a href="{{other}}" class="nl" lang="{{otherlang}}">{{othername}}</a>
+  <a href="#get" class="pill" data-smart="smartnav">{{getapp}}</a>
+</div></nav>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>{{h1}}</h1>
+    <p class="lead">{{herolead}}</p>
+    <div class="stores">{{stores:hero}}</div>
+    <p class="free">{{free}}</p>
+    <div class="qr"><img src="/lp/{{qr}}" alt="{{qralt}}" width="92" height="92"><span>{{qrtext}}</span></div>
+  </div>
+  <div class="stage">
+    <div class="cloth" aria-hidden="true"></div>
+    <div class="paper" lang="th" aria-hidden="true"><h3>ร้านอาหารบ้านสวน</h3><p>ผัดไทยกุ้งสด</p><p>ข้าวผัดกุ้ง</p><p>ผัดกะเพราหมูสับ ไข่ดาว</p><p>ต้มยำกุ้ง</p><p>แกงเขียวหวานไก่</p><p>ส้มตำไทย</p><p>ข้าวเหนียวมะม่วง</p></div>
+    <button class="pal a" aria-hidden="true" tabindex="-1"><img src="/lp/ramen.webp" alt="" width="300" height="300"></button>
+    <button class="pal b" aria-hidden="true" tabindex="-1"><img src="/lp/pudding.webp" alt="" width="300" height="300"></button>
+    <button class="pal c" aria-hidden="true" tabindex="-1"><img src="/lp/gyoza.webp" alt="" width="300" height="300"></button>
+    <div class="phone" id="demo" data-s="cam" role="group" aria-label="{{demolabel}}">
+      <div class="scr">
+        <div class="pane cam">
+          <div class="view"><div class="sheet" lang="th"><h3>ร้านอาหารบ้านสวน</h3>{{sheet}}</div><div class="fr"></div><div class="beam"></div></div>
+          <span class="tip">{{tip}}</span>
+          <button class="shoot" id="shoot" aria-label="{{shoot}}"><i></i></button>
+          <div class="reading"><img src="/lp/sushi.webp" alt="" width="58" height="58">{{reading}}</div>
+        </div>
+        <div class="pane list">
+          <div class="lh"><b lang="th">ร้านอาหารบ้านสวน</b><span>{{listsub}}</span></div>
+          <div class="diet"><p>{{dietq}}</p><div class="chips" id="diet"></div></div>
+          <div class="items" id="items" tabindex="0" role="region" aria-label="{{listlabel}}"></div>
+          <button class="bar" id="bar" disabled></button>
+        </div>
+        <div class="pane slip">
+          <button class="x" id="again">{{again}}</button>
+          <h3 lang="th">ขอสั่งเมนูเหล่านี้ครับ/ค่ะ</h3><p>{{ordermean}}</p>
+          <div class="decl" id="decl"></div><div class="ord" id="ord"></div>
+          <button class="say" id="slipsay">{{spk}}<span>{{listen}}</span></button>
+        </div>
+        <div class="flash"></div>
+      </div>
+      <p class="demohint" aria-live="polite"><span id="hint">{{hint0}}</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="night" id="blind"><div class="wrap">
+  <h2>{{blindh}}</h2>
+  <p class="lead">{{blindp}}</p>
+  <div class="blind">
+    <div><div class="tabs" id="btabs"></div><div class="card3" id="bmenu"></div></div>
+    <div class="table" id="table">
+      <div class="reveal" id="reveal" aria-live="polite"></div>
+      <div class="plate" aria-hidden="true"></div>
+      <svg class="dome" viewBox="0 0 320 190" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#9C948E"/><stop offset=".28" stop-color="#FDFBF9"/><stop offset=".5" stop-color="#C9C1BB"/><stop offset=".8" stop-color="#EDE8E4"/><stop offset="1" stop-color="#8D857F"/></linearGradient></defs><circle cx="160" cy="17" r="13" fill="url(#g)"/><path d="M152 27h16v9h-16z" fill="#A39B95"/><path d="M14 172C14 88 78 34 160 34s146 54 146 138z" fill="url(#g)"/><path d="M52 150c4-48 32-80 66-94" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"/><rect x="2" y="169" width="316" height="17" rx="8.5" fill="url(#g)"/></svg>
+    </div>
+  </div>
+  <p class="after" id="after">{{blindafter}}</p>
+</div></section>
+
+<section class="talk" id="phrases"><div class="wrap">
+  <h2>{{talkh}}</h2>
+  <p class="lead">{{talkp}} {{badge26}}</p>
+  <div class="langs" id="langs" role="group" aria-label="{{langlabel}}"></div>
+  <div class="say2">
+    <div class="ph" id="ph"></div>
+    <div class="big"><p class="t" id="bt" dir="auto"></p><p class="m" id="bm"></p><button class="say" id="bsay">{{spk}}<span>{{listen}}</span></button></div>
+  </div>
+</div></section>
+
+<section class="bill" id="bill"><div class="wrap">
+  <div>
+    <h2>{{billh}}</h2>
+    <p class="lead">{{billp}}</p>
+    <div class="verdict" id="verdict" aria-live="polite"><img src="/lp/pudding.webp" alt="" width="58" height="58"><span>{{billv0}}</span></div>
+    <button class="pill" id="checkall">{{billbtn}}</button>
+  </div>
+  <div class="rc" id="rc"><h3 lang="th">ใบเสร็จรับเงิน</h3><div id="lines"></div><div class="ln"><span>{{svc}}</span><span class="num">53.00</span></div><div class="ln"><span>{{vat}}</span><span class="num">40.81</span></div><div class="tot"><span>{{total}}</span><span class="num">623.81 THB</span></div></div>
+</div></section>
+
+<section class="more" id="features"><div class="wrap">
+  <h2>{{moreh}}</h2>
+  <div class="bento">
+    <div class="tile wide">
+      <div class="tx"><h3>{{t1h}}</h3><p>{{t1p}}</p></div>
+      <div class="cmp" id="cmp" data-v="b"><div class="seg" id="seg"><button aria-pressed="true">{{sega}}</button><button aria-pressed="false">{{segb}}</button></div>{{rows}}</div>
+    </div>
+    <div class="tile"><div class="tx"><h3>{{t2h}}</h3><p>{{t2p}} {{badge26}}</p></div><div class="im"><img src="{{sc}}/14-dietary.jpg" alt="{{t2a}}" loading="lazy" width="539" height="1169"></div></div>
+    <div class="tile"><div class="tx"><h3>{{t3h}}</h3><p>{{t3p}}</p></div><div class="im"><img src="{{sc}}/03-result.jpg" alt="{{t3a}}" loading="lazy" width="539" height="1169" style="margin-top:-42%"></div></div>
+    <div class="tile"><div class="tx"><h3>{{t4h}}</h3><p>{{t4p}}</p></div><div class="im"><img src="{{sc}}/04-order.jpg" alt="{{t4a}}" loading="lazy" width="539" height="1169"></div></div>
+    <div class="tile half flat"><div class="tx"><h3>{{t5h}}</h3><p>{{t5p}}</p></div></div>
+    <div class="tile half flat"><div class="tx"><h3>{{t6h}} {{badge26}}</h3><p>{{t6p}}</p></div></div>
+  </div>
+</div></section>
+
+<section class="price" id="pricing"><div class="wrap">
+  <div>
+    <h2>{{priceh}}</h2>
+    <p class="lead">{{pricep}}</p>
+    <div class="stores" style="margin-top:32px">{{stores:pricing}}</div>
+  </div>
+  <div class="calc">
+    <label for="days">{{days}}<output id="dayso" for="days"></output></label><input class="r" id="days" type="range" min="1" max="30" value="5">
+    <label for="meals">{{meals}}<output id="mealso" for="meals"></output></label><input class="r" id="meals" type="range" min="1" max="3" value="2">
+    <div class="ans" id="ans" aria-live="polite"></div>
+    <ul class="packs" id="packs">{{packs}}</ul>
+    <p class="fine">{{pricefine}}</p>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap"><h2>{{faqh}}</h2>{{faq}}</div></section>
+</main>
+
+<section class="cta" id="get"><div class="wrap">
+  <h2>{{ctah}}</h2>
+  <p class="lead">{{ctap}}</p>
+  <div class="stores">{{stores:cta}}</div>
+  <div class="qr"><img src="/lp/{{qr}}" alt="{{qralt}}" width="92" height="92" loading="lazy"><span>{{qrtext}}</span></div>
+  <div class="row5" aria-hidden="true">{{row5}}</div>
+</div></section>
+
+<footer><div class="wrap">
+  <a href="#top" class="logo" style="margin-right:12px">Menufy</a>
+  <a href="/guide/">{{fguide}}</a><a href="/tripfy/">{{ftripfy}}</a><a href="/privacy.html">{{fpriv}}</a><a href="/terms.html">{{fterms}}</a><a href="{{other}}">{{othername}}</a>
+  <p class="fine">© 2026 Lei lab</p>
+</div></footer>
+
+<div class="dock" id="dock" hidden><span>{{docknote}}</span><a class="pill" href="#get" data-smart="sticky">{{getapp}}</a></div>
+<script type="application/json" id="data">{{data}}</script>
+<script src="/lp/lp.js?v={{jsv}}" defer></script>
+</body>
+</html>

@@ -1,3 +1,4 @@
+raise SystemExit("Superseded by tools/lp/build.py (2026-12). Running this would overwrite the current page.")
 #!/usr/bin/env python3
 """Builds index.html (JA) and en/index.html (EN) in the 2026-09 redesign.
 

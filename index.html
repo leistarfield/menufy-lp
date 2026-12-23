@@ -2,48 +2,32 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Menufy — メニューを、あなたの言葉で。</title>
-
-<!-- Favicon -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Menufy — 撮るだけで、世界のメニューが読める。</title>
+<meta name="description" content="外国語のメニューを撮るだけで、料理名・説明・値段が日本語に。アレルギーの警告、店員に見せる注文票、会計チェックまで。14言語・サブスクなし・まず5回無料。">
+<script>(function(u,d){var i=/iPad|iPhone|iPod/.test(u)||(u.indexOf('Mac')>-1&&navigator.maxTouchPoints>1),a=/Android/i.test(u);d.className='js'+(i?' ios':a?' android':'')})(navigator.userAgent||'',document.documentElement)</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#FF6B47">
+<meta name="theme-color" content="#FFF7EE">
 <meta name="apple-itunes-app" content="app-id=6760161339">
-
-<!-- SEO -->
-<meta name="description" content="撮るだけで外国語メニューを日本語に。アレルギー警告、店員に見せる注文票、会計チェック、おすすめ料理まで。14言語・買い切り制・まず5回無料。">
-<meta name="keywords" content="メニュー翻訳, 海外旅行, レストラン, 翻訳アプリ, iOS, Android, アレルギー対応, ハラル, ベジタリアン, グルテンフリー, 指差し注文">
-<meta name="author" content="Menufy">
-
-<!-- Canonical + hreflang -->
 <link rel="canonical" href="https://menufyjp.com/">
 <link rel="alternate" hreflang="ja" href="https://menufyjp.com/">
 <link rel="alternate" hreflang="en" href="https://menufyjp.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://menufyjp.com/">
-
-<!-- OGP (Facebook / LINE / Twitter) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Menufy">
-<meta property="og:title" content="Menufy — メニューを、あなたの言葉で。">
-<meta property="og:description" content="撮るだけで外国語メニューを日本語に。アレルギー警告、店員に見せる注文票、会計チェック、おすすめ料理まで。14言語・買い切り制・まず5回無料。">
+<meta property="og:title" content="Menufy — 撮るだけで、世界のメニューが読める。">
+<meta property="og:description" content="外国語のメニューを撮るだけで、料理名・説明・値段が日本語に。アレルギーの警告、店員に見せる注文票、会計チェックまで。14言語・サブスクなし・まず5回無料。">
 <meta property="og:url" content="https://menufyjp.com/">
 <meta property="og:image" content="https://menufyjp.com/ogp.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="fb:app_id" content="1487897909710082">
-
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Menufy — メニューを、あなたの言葉で。">
-<meta name="twitter:description" content="撮るだけでメニューを日本語に。アレルギー警告・注文票・会計チェック対応。14言語・買い切り制。">
-<meta name="twitter:image" content="https://menufyjp.com/ogp.png">
-
 <!-- Facebook Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -54,931 +38,436 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1947726139022659');
 fbq('track', 'PageView');
 </script>
-<noscript>
-  <img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1947726139022659&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Facebook Pixel -->
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1947726139022659&ev=PageView&noscript=1"></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --cream:#FFF7EE;--card:#FFFFFF;--card2:#FFF1E6;
-  --coral:#FF6B47;--deep:#E4522F;--peach:#FFE3D2;--peach-line:#FFC7AE;
-  --mint:#D4F1E6;--mint-ink:#2E8C6A;--butter:#FFEBB0;--butter-ink:#9A6B00;--honey:#F0B33E;
-  --ink:#3B2C26;--muted:#8C7B73;--faint:#B8A9A1;--line:#F2E5DA;
-  --warn:#E5484D;--warn-tint:#FFE4E4;--ink-bg:#2B1F1B;
-  --sh:0 8px 20px rgba(59,44,38,.06);--sh2:0 14px 30px rgba(59,44,38,.12);--sh-coral:0 10px 24px rgba(255,107,71,.28);
-  --ease:cubic-bezier(.4,0,.2,1);
+--cream:#FFF7EE;--card:#fff;--ink:#3B2C26;--muted:#7A6A62;--line:#F0E1D4;
+--coral:#FF6B47;--cta:#CF3E1A;--deep:#BF3917;--peach:#FFE3D2;--mint:#D4F1E6;--mint-ink:#1F7053;
+--butter:#FFEBB0;--butter-ink:#7A5400;--warn:#CB3035;--warn-tint:#FFE4E4;--night:#2B1F1B;--night2:#3A2B25;
+--gut:clamp(20px,5.5vw,80px);--max:1160px;
+--ease:cubic-bezier(.22,.8,.3,1);--spring:cubic-bezier(.34,1.5,.5,1);
 }
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{font-family:'Zen Maru Gothic','Nunito','Hiragino Maru Gothic ProN','Rounded Mplus 1c',system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased;font-weight:500}
-.num{font-family:'Nunito','Zen Maru Gothic',sans-serif}
-img{max-width:100%;display:block}
-
-/* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:64px;background:rgba(255,247,238,.9);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(59,44,38,.06)}
-.nlogo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.nicon{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(59,44,38,.18))}
-.ntext{font-family:'Nunito',sans-serif;font-size:20px;font-weight:800;color:var(--ink);letter-spacing:.03em}
-.nlinks{display:flex;align-items:center;gap:26px}
-.nlink{font-size:14px;color:var(--ink);text-decoration:none;font-weight:700;opacity:.75;transition:opacity .2s}
-.nlink:hover{opacity:1}
-.ncta{display:inline-flex;align-items:center;height:40px;padding:0 18px;background:var(--coral);color:#fff;font-size:14px;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:var(--sh-coral);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.ncta:hover{transform:translateY(-1px)}
-.mmenu-btn{display:none;width:44px;height:44px;border:0;background:transparent;position:relative;cursor:pointer}
-.mmenu-btn span,.mmenu-btn span::before,.mmenu-btn span::after{content:'';position:absolute;left:11px;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .3s var(--ease),opacity .3s}
-.mmenu-btn span{top:21px}.mmenu-btn span::before{top:-7px;left:0}.mmenu-btn span::after{top:7px;left:0}
-body.mmenu-open .mmenu-btn span{background:transparent}
-body.mmenu-open .mmenu-btn span::before{transform:translateY(7px) rotate(45deg)}
-body.mmenu-open .mmenu-btn span::after{transform:translateY(-7px) rotate(-45deg)}
-.mmenu-overlay{position:fixed;inset:64px 0 0 0;z-index:99;background:var(--cream);display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px}
-.mmenu-overlay a{font-size:20px;font-weight:700;color:var(--ink);text-decoration:none}
-body.mmenu-open .mmenu-overlay{display:flex}
-body.mmenu-open{overflow:hidden}
-.sticky-cta{position:fixed;left:16px;right:16px;bottom:16px;z-index:98;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 18px;background:var(--card);border-radius:22px;box-shadow:var(--sh2);transform:translateY(120%);transition:transform .35s var(--ease)}
-.sticky-cta.show{transform:none}
-.sticky-cta-note{font-size:13px;font-weight:700;color:var(--muted)}
-.sticky-cta-btn{height:44px;padding:0 18px;display:inline-flex;align-items:center;background:var(--coral);color:#fff;font-weight:800;font-size:14px;border-radius:999px;text-decoration:none;box-shadow:var(--sh-coral)}
-@media(min-width:900px){.sticky-cta{display:none}}
-
-/* HERO */
-.hero{position:relative;min-height:min(100vh,880px);padding:120px 80px 60px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;overflow:hidden}
-.blob{position:absolute;border-radius:50%;pointer-events:none}
-.blob-1{width:520px;height:520px;background:var(--peach);opacity:.8;left:-120px;top:-160px}
-.blob-2{width:560px;height:560px;background:var(--mint);opacity:.7;right:-80px;bottom:-220px}
-.blob-3{width:300px;height:300px;background:var(--butter);opacity:.7;right:360px;top:-120px}
-.hleft{position:relative;z-index:1;display:flex;flex-direction:column;gap:22px}
-.hannounce{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--card);font-size:13px;font-weight:700;color:var(--deep);box-shadow:var(--sh);text-decoration:none}
-.htitle{font-size:clamp(34px,4.2vw,56px);font-weight:900;line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
-.hdesc{font-size:18px;line-height:1.75;color:var(--muted);font-weight:700;max-width:520px}
-.hactions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.btn-primary{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 26px;border-radius:18px;background:var(--coral);color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:var(--sh-coral);transition:transform .3s var(--ease)}
-.btn-primary:hover{transform:translateY(-2px)}
-.btn-store{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 20px;border-radius:18px;background:var(--card);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;border:1.5px solid var(--line);transition:transform .3s var(--ease)}
-.btn-store:hover{transform:translateY(-2px)}
-.btn-store .sub{font-size:10px;color:var(--muted);display:block;line-height:1.1}
-.btn-store .main{font-size:15px;font-weight:800;display:block;line-height:1.2}
-.hmeta{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:700;color:var(--muted);flex-wrap:wrap}
-.hright{position:relative;z-index:1;height:720px;display:flex;align-items:center;justify-content:center}
-.phone{width:330px;height:680px;border-radius:48px;background:#fff;padding:10px;box-shadow:0 30px 70px rgba(59,44,38,.18);border:1.5px solid var(--line)}
-.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:38px}
-.mascot{position:absolute;object-fit:contain;filter:drop-shadow(0 14px 22px rgba(59,44,38,.22));animation:bob 5s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-8px) rotate(var(--r,0deg))}}
-.m1{width:130px;height:130px;left:-10px;top:30px;--r:-12deg}
-.m2{width:124px;height:124px;right:-24px;top:110px;--r:10deg;animation-delay:.6s}
-.m3{width:108px;height:108px;right:-4px;bottom:120px;animation-delay:1.2s}
-.m4{width:130px;height:130px;left:-36px;bottom:70px;--r:8deg;animation-delay:1.8s}
-.m5{width:112px;height:112px;left:76px;bottom:-24px;--r:-6deg;animation-delay:2.4s}
-
-/* SECTIONS */
-.section{padding:104px 80px}
-.section-alt{background:var(--card2)}
-.slbl{font-size:12px;letter-spacing:.14em;font-weight:800;color:var(--deep);margin-bottom:14px;text-transform:uppercase}
-.stitle{font-size:clamp(28px,3.2vw,40px);font-weight:900;line-height:1.3;color:var(--ink);margin-bottom:14px}
-.stitle em{font-style:normal;color:var(--coral)}
-.sdesc{font-size:16px;line-height:1.8;color:var(--muted);font-weight:700;max-width:640px;margin-bottom:44px}
-.icon{width:44px;height:44px;border-radius:14px;background:var(--peach);display:flex;align-items:center;justify-content:center;color:var(--deep);flex-shrink:0}
-.icon svg{width:22px;height:22px}
-.icon.mint{background:var(--mint);color:var(--mint-ink)}
-.icon.butter{background:var(--butter);color:var(--butter-ink)}
-.icon.warn{background:var(--warn-tint);color:var(--warn)}
-
-/* HOW */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.step{background:var(--card);border-radius:24px;padding:28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px;position:relative}
-.step img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(59,44,38,.16))}
-.stepn{position:absolute;top:22px;right:24px;font-family:'Nunito',sans-serif;font-size:13px;font-weight:800;color:var(--deep);background:var(--peach);padding:4px 10px;border-radius:999px}
-.stept{font-size:18px;font-weight:900;color:var(--ink)}
-.stepd{font-size:14px;line-height:1.8;color:var(--muted);font-weight:700}
-
-/* SCREENS */
-.screens-wrap{position:relative}
-.screens-scroll{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 20px;scrollbar-width:thin;scrollbar-color:var(--peach-line) transparent;cursor:grab}
-.screens-scroll::-webkit-scrollbar{height:6px}.screens-scroll::-webkit-scrollbar-thumb{background:var(--peach-line);border-radius:3px}
-.screens-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px}
-.snav{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh);transition:transform .15s}
-.snav:hover{transform:translateY(-1px)}.snav:disabled{opacity:.35;cursor:default;transform:none}
-.screen-item{flex:0 0 240px;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
-.screen-phone{border-radius:34px;background:#fff;padding:7px;box-shadow:var(--sh2);border:1.5px solid var(--line)}
-.screen-phone img{border-radius:28px;width:100%;aspect-ratio:393/852;object-fit:cover;object-position:top}
-.screen-cap{font-size:13px;line-height:1.6;color:var(--muted);font-weight:700}
-.screen-cap strong{display:block;color:var(--ink);font-weight:900;font-size:14px}
-.screens-hint{display:flex;justify-content:flex-end;gap:8px;font-size:12px;color:var(--faint);font-weight:700;margin-top:4px}
-
-/* FEATURES */
-.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.feat{background:var(--card);border-radius:22px;padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px}
-.ft{font-size:16px;font-weight:900;color:var(--ink)}
-.fd{font-size:13px;line-height:1.75;color:var(--muted);font-weight:700}
-
-/* WHY */
-.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.why-card{background:var(--card);border-radius:24px;padding:28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}
-.why-num{font-family:'Nunito',sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--deep)}
-.why-t{font-size:19px;font-weight:900;color:var(--ink)}
-.why-d{font-size:14px;line-height:1.8;color:var(--muted);font-weight:700}
-.why-d strong{color:var(--ink);font-weight:900}
-
-/* DISH PHOTOS (2.5) */
-.ph-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
-.ph-pair{display:flex;align-items:center;justify-content:center;gap:18px}
-.ph-pair figure{margin:0;flex:0 1 230px;display:flex;flex-direction:column;gap:10px}
-.ph-pair figcaption{font-size:13px;line-height:1.5;color:var(--muted);font-weight:800;text-align:center}
-.ph-arrow{flex:none;width:40px;height:40px;border-radius:50%;background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh)}
-.ph-points{list-style:none;display:flex;flex-direction:column;gap:14px;margin:0;padding:0}
-.ph-points li{background:var(--card);border-radius:20px;padding:18px 20px;box-shadow:var(--sh);font-size:15px;line-height:1.7;color:var(--ink);font-weight:700}
-.ph-points li strong{display:block;font-weight:900;margin-bottom:2px}
-.ph-points li span{color:var(--muted)}
-@media(max-width:900px){.ph-wrap{grid-template-columns:1fr;gap:32px}.ph-pair{gap:10px}.ph-pair figure{flex-basis:44%}.ph-arrow{width:32px;height:32px}}
-/* NEW FEATURES (order) */
-.nf-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.nf-card{background:var(--card);border-radius:26px;padding:28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:14px}
-.nf-head{display:flex;align-items:center;gap:14px}
-.nf-head img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(59,44,38,.16))}
-.nf-t{font-size:20px;font-weight:900;color:var(--ink)}
-.nf-t2{font-size:12px;color:var(--deep);font-weight:800;letter-spacing:.06em}
-.nf-d{font-size:14px;line-height:1.8;color:var(--muted);font-weight:700}
-.nf-d strong{color:var(--ink);font-weight:900}
-.nf-mock{border-radius:20px;padding:16px;margin-top:4px}
-.nf-mock-light{background:var(--cream);border:1.5px solid var(--line)}
-.nf-mock-dark{background:var(--ink-bg);color:#fff}
-.nfm-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
-.nfm-row:last-child{border-bottom:0}
-.nfm-name{font-size:14px;font-weight:900;color:var(--ink)}
-.nfm-sub{font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}
-.nfm-price{font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;color:var(--ink);white-space:nowrap}
-.nfm-price.bad{color:var(--warn)}
-.nfm-flag{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;color:var(--warn);margin-top:4px}
-.nfm-ok{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;color:var(--mint-ink);margin-top:4px}
-.nfm-verdict{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:900;color:var(--warn);background:var(--warn-tint);border:1.5px solid #FFC9C9;border-radius:14px;padding:10px 12px;margin-bottom:8px}
-.nfm-phrase{font-size:18px;font-weight:900;line-height:1.4;color:#fff}
-.nfm-decl{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:14px;background:rgba(255,107,71,.14);border:1.5px solid rgba(255,107,71,.45);margin:12px 0}
-.nfm-decl div{display:flex;align-items:flex-start;gap:8px;font-size:14px;font-weight:700;color:#fff}
-.nfm-decl svg{flex-shrink:0;margin-top:2px}
-.nfm-drow{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.06);margin-top:8px}
-.nfm-drow .n{font-size:17px;font-weight:800;color:#fff}
-.nfm-drow .s{font-size:11px;color:rgba(255,255,255,.5);margin-top:2px}
-.nfm-drow .q{font-family:'Nunito',sans-serif;font-weight:800;color:#fff;background:rgba(255,255,255,.1);padding:6px 12px;border-radius:999px}
-
-/* PRICING */
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1060px;margin:0 auto}
-.pcard{background:var(--card);border-radius:26px;padding:28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px;position:relative;border:1.5px solid var(--line)}
-.pcard-featured{border-color:var(--coral);box-shadow:var(--sh-coral)}
-.pbadge-feat{position:absolute;top:-13px;left:24px;background:var(--honey);color:var(--ink);font-size:11px;font-weight:800;padding:4px 12px;border-radius:999px;letter-spacing:.06em}
-.pname{font-size:18px;font-weight:900;color:var(--ink)}
-.pdesc{font-size:13px;color:var(--muted);font-weight:700}
-.pcredits{font-family:'Nunito',sans-serif;font-size:40px;font-weight:800;color:var(--ink);line-height:1}
-.pcredits-unit{font-size:14px;color:var(--muted);font-weight:700;margin-left:4px}
-.pprice{font-family:'Nunito',sans-serif;font-size:22px;color:var(--deep);font-weight:800}
-.pprice-jpy{font-size:12px;color:var(--muted);font-weight:700;margin-top:-6px}
-.pdivider{height:1px;background:var(--line);margin:8px 0}
-.pfeature{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px;font-weight:700}
-.pcheck{color:var(--mint-ink);font-weight:900}
-.pbtn{display:flex;align-items:center;justify-content:center;height:48px;border-radius:16px;background:var(--coral);color:#fff;font-weight:800;font-size:14px;text-decoration:none;box-shadow:var(--sh-coral);margin-top:6px}
-.pbtn-outline{background:var(--card);color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
-.pfree-note{text-align:center;margin-top:28px;font-size:14px;color:var(--muted);font-weight:700}
-.pfree-note strong{color:var(--deep);font-weight:900}
-
-/* LANGUAGES */
-.lgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
-.lcard{background:var(--card);border-radius:18px;padding:16px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:var(--sh)}
-.lflag{font-size:26px}
-.lname{font-size:13px;font-weight:900;color:var(--ink)}
-.lnat{font-size:11px;color:var(--muted);font-weight:700}
-
-/* FAQ */
-.faq-wrap{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
-.faq-item{background:var(--card);border-radius:18px;padding:0 22px;box-shadow:var(--sh)}
-.faq-q{list-style:none;cursor:pointer;padding:18px 0;font-size:15px;font-weight:900;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:12px}
-.faq-q::-webkit-details-marker{display:none}
-.faq-q::after{content:'+';font-family:'Nunito',sans-serif;font-size:20px;color:var(--coral);transition:transform .3s var(--ease)}
-.faq-item[open] .faq-q::after{transform:rotate(45deg)}
-.faq-a{padding:0 0 18px;font-size:14px;line-height:1.85;color:var(--muted);font-weight:700}
-
-/* TESTIMONIALS */
-.tnote{font-size:12px;color:var(--faint);font-weight:700;margin:-16px 0 28px}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tcard{background:var(--card);border-radius:22px;padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px}
-.tstars{color:var(--honey);font-size:13px;letter-spacing:3px}
-.ttext{font-size:14px;line-height:1.8;color:var(--ink);font-weight:700}
-.tauthor{display:flex;align-items:center;gap:10px;margin-top:auto}
-.tavatar-new{width:36px;height:36px;border-radius:50%;background:var(--peach);color:var(--deep);display:flex;align-items:center;justify-content:center;font-weight:900;font-family:'Nunito',sans-serif}
-.tname{font-size:13px;font-weight:900;color:var(--ink)}
-.tcountry{font-size:12px;color:var(--muted);font-weight:700}
-
-/* CTA */
-.cta{position:relative;overflow:hidden;padding:110px 80px;text-align:center;background:var(--coral);color:#fff}
-.cta .blob{background:rgba(255,255,255,.12)}
-.cta-mascots{display:flex;justify-content:center;gap:-10px;margin-bottom:22px}
-.cta-mascots img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.18));margin:0 -4px}
-.cta-title{font-size:clamp(30px,3.6vw,44px);font-weight:900;line-height:1.3;margin-bottom:14px;position:relative}
-.cta-desc{font-size:16px;line-height:1.8;font-weight:700;opacity:.9;margin-bottom:32px;position:relative}
-.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;position:relative}
-.cta .btn-store{background:#fff;border-color:#fff}
-
-/* XPROMO + FOOTER */
-.xpromo{padding:0 80px 80px}
-.xpromo-card{display:flex;align-items:center;gap:20px;background:var(--card);border-radius:24px;padding:22px 26px;box-shadow:var(--sh);max-width:900px;margin:0 auto}
-.xpromo-emoji{font-size:30px}
-.xpromo-h{display:block;font-size:16px;font-weight:900;color:var(--ink)}
-.xpromo-sub{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
-.xpromo-btn{margin-left:auto;height:42px;padding:0 18px;display:inline-flex;align-items:center;border-radius:999px;background:var(--ink-bg);color:#fff;font-weight:800;font-size:13px;text-decoration:none;white-space:nowrap}
-footer{padding:40px 80px 60px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
-.flogo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.flogo-text{font-family:'Nunito',sans-serif;font-size:18px;font-weight:800;color:var(--ink)}
-.flinks{display:flex;gap:22px;flex-wrap:wrap}
-.flink{font-size:13px;color:var(--muted);text-decoration:none;font-weight:700}
-.fcopy{font-size:12px;color:var(--faint);font-weight:700;width:100%}
-
-/* RESPONSIVE */
-@media(max-width:1100px){.fgrid{grid-template-columns:repeat(2,1fr)}.lgrid{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:900px){
-  nav{padding:0 20px}.nlinks,.ncta{display:none}.mmenu-btn{display:block}
-  .hero{grid-template-columns:minmax(0,1fr);padding:96px 24px 40px;gap:20px;min-height:0}
-  .hleft{min-width:0}.hactions{gap:10px}.btn-primary{height:52px;padding:0 20px;font-size:15px}.btn-store{height:52px;padding:0 14px}
-  .hright{height:600px}.phone{width:270px;height:556px}
-  .m1{width:78px;height:78px;left:-6px;top:10px}.m2{width:72px;height:72px;right:-6px;top:60px}.m3{display:none}.m4{width:80px;height:80px;left:-10px;bottom:30px}.m5{width:70px;height:70px;right:0;bottom:0;left:auto}
-  .htitle{font-size:32px}.hdesc{font-size:15px}
-  .section{padding:72px 24px}.tnote{margin:0 0 22px}.steps,.why-grid,.nf-grid,.pgrid,.tgrid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.lgrid{grid-template-columns:repeat(3,1fr)}
-  .cta{padding:80px 24px}.xpromo{padding:0 24px 60px}.xpromo-card{flex-direction:column;align-items:flex-start}.xpromo-btn{margin-left:0}
-  footer{padding:32px 24px 100px}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{font-family:'Zen Maru Gothic','Nunito','Hiragino Maru Gothic ProN',system-ui,sans-serif;font-weight:500;background:var(--cream);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html[lang=en] body{font-family:'Nunito',system-ui,sans-serif;line-height:1.6}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:8px}
+.night :focus-visible,.slip :focus-visible,.cta :focus-visible{outline-color:#fff}
+.num{font-family:'Nunito',sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:calc(var(--max) + var(--gut)*2);margin:0 auto;padding-inline:var(--gut)}
+section{padding-block:clamp(76px,10vw,132px);position:relative}
+h2{font-size:clamp(29px,4.4vw,52px);font-weight:900;line-height:1.28;letter-spacing:-.01em;text-wrap:balance}
+html[lang=en] h1{font-size:clamp(42px,4.7vw,68px)}
+html[lang=ja] :is(h2,h3,.phb,.lead,.tile p,summary,.verdict span,.reveal,.dish .de,.ans){word-break:auto-phrase}
+h3{text-wrap:balance}
+html[lang=en] h2,html[lang=en] h1{line-height:1.1;letter-spacing:-.025em}
+h1 span,h2 span,.tile.wide h3 span{display:inline-block}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--muted);max-width:34em;margin-top:18px;text-wrap:pretty}
+.fine{font-size:13px;color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,247,238,.92);backdrop-filter:blur(14px)}
+nav .wrap{display:flex;align-items:center;height:64px;gap:28px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font:800 20px 'Nunito',sans-serif;margin-right:auto}
+.logo img{width:36px;height:36px}
+.nl{font-size:14px;font-weight:700;text-decoration:none;padding:10px 0}
+.nl:hover{color:var(--deep)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--cta);color:#fff;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease),background .2s}
+.pill:hover{background:var(--deep);transform:translateY(-1px)}
+@media(max-width:860px){nav .nl.hide{display:none}nav .wrap{gap:16px;height:58px}}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.store{display:inline-flex;align-items:center;gap:11px;min-height:58px;padding:0 22px 0 18px;border-radius:17px;background:var(--night);color:#fff;text-decoration:none;transition:transform .25s var(--ease)}
+.store:hover{transform:translateY(-2px)}
+.store:active{transform:scale(.98)}
+.store svg{width:25px;height:25px;flex:none}
+.store small{display:block;font:600 11px/1.2 'Nunito',sans-serif;opacity:.8}
+.store b{display:block;font:800 18px/1.2 'Nunito',sans-serif}
+.ios .store.play,.android .store.apple{display:none}
+.ios .store,.android .store{background:var(--cta);min-height:62px;padding:0 30px 0 24px}
+.qr{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:700;line-height:1.5}
+.qr img{width:92px;height:92px;background:#fff;border-radius:14px;padding:5px;flex:none}
+.ios .qr,.android .qr{display:none}
+@media(max-width:860px){.qr{display:none}}
+.hero{padding-block:clamp(28px,4vw,56px) clamp(64px,8vw,110px);overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+h1{font-size:clamp(38px,4.5vw,66px);font-weight:900;line-height:1.2;letter-spacing:-.02em}
+.hero .lead{margin-top:22px}
+.hero .stores{margin-top:32px}
+.hero .free{margin-top:16px;font-weight:700;font-size:15px}
+.hero .qr{margin-top:28px}
+.stage{position:relative;display:grid;place-items:center;min-height:690px;isolation:isolate}
+.cloth{position:absolute;inset:-60px calc(50% - 50vw) -140px -30px;z-index:-2;border-radius:46% 0 0 38%/30% 0 0 34%;
+background:repeating-linear-gradient(0deg,rgba(255,255,255,.55) 0 34px,transparent 34px 68px),repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 34px,transparent 34px 68px),#F6A78F}
+.paper{position:absolute;z-index:-1;width:330px;left:-14px;top:74px;transform:rotate(-9deg);background:#FBF8EA;border-radius:6px;padding:26px 22px;box-shadow:0 18px 40px rgba(90,40,20,.24)}
+.paper h3{font-size:22px;font-weight:700;margin-bottom:14px}
+.paper p{font-size:15px;padding:9px 0;border-top:1px dashed #D9D2B8;line-height:1.6}
+.pal{position:absolute;padding:0;transition:transform .4s var(--spring)}
+.pal img{width:100%;height:auto;filter:drop-shadow(0 10px 14px rgba(80,35,18,.26))}
+.pal.hop{animation:hop .7s var(--ease)}
+@keyframes hop{30%{transform:translateY(-34px) rotate(-8deg)}55%{transform:translateY(0) scale(1.08,.9)}75%{transform:translateY(-8px)}}
+.pal.a{width:118px;right:-6px;top:26px}.pal.b{width:112px;left:2px;bottom:10px}.pal.c{width:98px;right:4px;bottom:64px}
+.phone{--h:640px;width:min(312px,100%);height:var(--h);border-radius:46px;background:#1D1512;padding:9px;box-shadow:0 34px 70px rgba(80,35,18,.34);position:relative}
+.scr{position:relative;height:100%;border-radius:38px;overflow:hidden;background:var(--cream)}
+.pane{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s,transform .5s var(--ease),visibility 0s .35s}
+.phone[data-s=cam] .cam,.phone[data-s=scan] .cam,.phone[data-s=list] .list,.phone[data-s=slip] .slip{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .5s var(--ease)}
+.cam{background:#17110F;color:#fff}
+.view{position:absolute;inset:0 0 132px;overflow:hidden;background:#BE7F5E}
+.sheet{position:absolute;inset:34px 20px 20px;background:#FBF8EA;color:#40352B;border-radius:4px;padding:16px 14px;transform:rotate(-1.6deg);box-shadow:0 10px 24px rgba(50,20,10,.4)}
+.sheet h3{font-size:19px;font-weight:700;margin-bottom:8px}
+.sheet div{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:6px 0;font-size:14px;line-height:1.45}
+.sheet img{width:84px;height:62px;object-fit:cover}
+.fr{position:absolute;inset:22px 12px 10px;pointer-events:none;
+--c:#fff;background:linear-gradient(var(--c) 0 0) 0 0/26px 3px,linear-gradient(var(--c) 0 0) 0 0/3px 26px,linear-gradient(var(--c) 0 0) 100% 0/26px 3px,linear-gradient(var(--c) 0 0) 100% 0/3px 26px,linear-gradient(var(--c) 0 0) 0 100%/26px 3px,linear-gradient(var(--c) 0 0) 0 100%/3px 26px,linear-gradient(var(--c) 0 0) 100% 100%/26px 3px,linear-gradient(var(--c) 0 0) 100% 100%/3px 26px;background-repeat:no-repeat}
+.shoot{position:absolute;left:50%;bottom:30px;width:76px;height:76px;margin-left:-38px;border-radius:50%;border:4px solid #fff;display:grid;place-items:center}
+.shoot i{width:58px;height:58px;border-radius:50%;background:var(--coral);transition:transform .15s}
+.shoot:active i{transform:scale(.86)}
+.shoot::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:3px solid var(--coral);animation:ring 1.8s ease-out infinite}
+@keyframes ring{to{transform:scale(1.5);opacity:0}}
+.tip{position:absolute;bottom:118px;left:50%;transform:translateX(-50%);background:#fff;color:var(--ink);font-weight:900;font-size:15px;padding:9px 18px;border-radius:99px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:2}
+.tip::after{content:'';position:absolute;left:50%;bottom:-6px;width:14px;height:14px;margin-left:-7px;background:inherit;transform:rotate(45deg);border-radius:2px}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:4}
+.phone[data-s=scan] .flash{animation:flash .5s ease-out}
+@keyframes flash{0%{opacity:1}100%{opacity:0}}
+.phone[data-s=scan] :is(.tip,.shoot){display:none}
+.beam{position:absolute;left:0;right:0;height:90px;top:-90px;background:linear-gradient(transparent,rgba(255,107,71,.5));border-bottom:3px solid var(--coral);opacity:0}
+.phone[data-s=scan] .beam{opacity:1;animation:beam 1.15s linear infinite}
+@keyframes beam{to{top:100%}}
+.reading{position:absolute;inset:auto 0 0;height:132px;display:none;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:15px}
+.reading img{width:58px;animation:hop 1s infinite}
+.phone[data-s=scan] .reading{display:flex}
+.list{display:flex;flex-direction:column;transform:translateY(20px)}
+.lh{background:#C4482A;color:#fff;margin:12px 12px 0;border-radius:24px;padding:14px 18px}
+.lh b{font-size:18px;display:block;line-height:1.5}
+.lh span{font-size:12px}
+.diet{padding:11px 12px 9px}
+.diet p{font-size:12px;font-weight:700;margin-bottom:6px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:36px;padding:0 13px;border-radius:99px;background:#fff;border:1.5px solid var(--line);font-size:13px;font-weight:700;transition:background .2s,border-color .2s}
+.chip[aria-pressed=true]{background:var(--mint);border-color:#9EDCC5;color:var(--mint-ink)}
+.items{flex:1;overflow-y:auto;overscroll-behavior:auto;padding:0 12px 84px;display:grid;gap:9px;align-content:start;scrollbar-width:none}
+.items::-webkit-scrollbar{display:none}
+.dish{background:#fff;border-radius:20px;padding:10px;display:grid;grid-template-columns:68px 1fr 44px;gap:0 10px;align-items:start;box-shadow:0 3px 10px rgba(80,35,18,.07)}
+.anim .dish{animation:pop .5s var(--spring) both;animation-delay:calc(var(--i)*.22s)}
+@keyframes pop{from{opacity:0;transform:translateY(26px) scale(.94)}}
+.dish>img{width:68px;height:68px;border-radius:14px;object-fit:cover}
+.dish b{font-size:15px;line-height:1.4;display:block}
+.dish .loc{font-size:12px;color:var(--muted);line-height:1.5}
+.dish .pr{font-size:13px;font-weight:800}
+.dish .pr em{font-style:normal;color:var(--deep);margin-left:6px}
+.dish .de{grid-column:1/-1;font-size:12px;color:var(--muted);line-height:1.6;margin-top:6px}
+.tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:12px;font-weight:700;border-radius:99px;padding:2px 11px;background:var(--warn);color:#fff;margin-top:6px;animation:pop .35s var(--spring)}
+.add{width:44px;height:44px;border-radius:50%;background:var(--peach);color:var(--deep);font:800 22px/1 'Nunito',sans-serif;display:grid;place-items:center;transition:transform .3s var(--spring),background .2s}
+.add[aria-pressed=true]{background:var(--mint-ink);color:#fff;transform:scale(1.06)}
+.bar{position:absolute;left:12px;right:12px;bottom:14px;min-height:54px;border-radius:18px;background:var(--cta);color:#fff;font-weight:700;font-size:15px;box-shadow:0 10px 22px rgba(120,40,15,.32);transition:transform .45s var(--spring),visibility 0s}
+.bar[disabled]{transform:translateY(90px);visibility:hidden}
+.slip{background:var(--night);color:#fff;padding:18px 16px;display:flex;flex-direction:column;transform:translateY(40px)}
+.slip .x{align-self:flex-start;font-size:13px;font-weight:700;min-height:44px;opacity:.85}
+.slip h3{font-size:22px;text-align:center;font-weight:700;line-height:1.5}
+.slip h3+p{text-align:center;font-size:13px;opacity:.75;margin-bottom:14px}
+.decl{border:1.5px solid #A2543D;background:#4A2A20;border-radius:16px;padding:11px 14px;margin-bottom:10px;display:grid;gap:6px}
+.decl:empty{display:none}
+.decl b{font-size:16px;font-weight:700;display:block;line-height:1.5}.decl small,.ord small{font-size:12px;opacity:.78;display:block;line-height:1.5}
+.ord{display:grid;gap:8px;overflow-y:auto;scrollbar-width:none}
+.ord div{display:flex;align-items:center;gap:12px;background:var(--night2);border-radius:16px;padding:9px 14px 9px 9px}
+.ord img{width:50px;height:50px;border-radius:11px;object-fit:cover}
+.ord b{font-size:17px;font-weight:700;line-height:1.5}
+.ord span{margin-left:auto;font:800 16px 'Nunito',sans-serif}
+.slip .say{margin-top:auto}
+.say{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;border-radius:16px;background:#fff;color:var(--ink);font-weight:700;font-size:15px;transition:transform .2s var(--ease)}
+.say:active{transform:scale(.97)}
+.say svg{width:20px;height:20px}
+.say.on svg{animation:talk .5s infinite alternate}
+@keyframes talk{to{transform:scale(1.25)}}
+.demohint{position:absolute;bottom:-56px;left:0;right:0;text-align:center;font-weight:700;font-size:14px;color:var(--ink)}
+.demohint span{background:var(--cream);padding:6px 16px;border-radius:99px;display:inline-block}
+@media(max-width:860px){
+.hero{padding-top:26px}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.stage{min-height:0;padding:44px 0 62px;margin-top:4px}
+.cloth{inset:0 calc(var(--gut)*-1) -110px;border-radius:44px 44px 0 0}
+.paper{display:none}
+.pal.a{width:76px;right:-10px;top:4px;z-index:2}.pal.b{width:74px;left:-10px;bottom:14px;z-index:2}.pal.c{display:none}
+.phone{--h:min(640px,calc(100svh - 120px));min-height:540px}
+.hero .lead{margin-top:14px}.hero .stores{margin-top:22px}.hero .free{margin-top:12px;font-size:14px}
 }
-</style>
-
-<!-- JSON-LD: Organization -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Menufy",
-  "url": "https://menufyjp.com",
-  "logo": "https://menufyjp.com/icon-512.png",
-  "sameAs": ["https://www.instagram.com/menufy_translator/"]
-}
-</script>
-
-<!-- JSON-LD: SoftwareApplication (iOS + Android) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MobileApplication",
-      "name": "Menufy — メニュー翻訳 (iOS)",
-      "operatingSystem": "iOS",
-      "applicationCategory": "TravelApplication",
-      "description": "海外のレストランで迷わない。カメラで撮影するだけで、外国語のメニューを日本語に翻訳。アレルギー・食事制限の警告、現地語の指差し注文、為替換算にも対応。14言語・買い切り制。",
-      "url": "https://menufyjp.com",
-      "image": "https://menufyjp.com/ogp.png",
-      "downloadUrl": "https://apps.apple.com/app/id6760161339",
-      "inLanguage": ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es", "it", "de", "ms", "id", "th", "vi", "ar"],
-      "offers": [
-        { "@type": "Offer", "name": "Starter Pack", "price": "2.99", "priceCurrency": "USD", "description": "翻訳25回分" },
-        { "@type": "Offer", "name": "Traveler Pack", "price": "6.99", "priceCurrency": "USD", "description": "翻訳150回分" },
-        { "@type": "Offer", "name": "Explorer Pack", "price": "14.99", "priceCurrency": "USD", "description": "翻訳400回分" }
-      ]
-    },
-    {
-      "@type": "MobileApplication",
-      "name": "Menufy — メニュー翻訳 (Android)",
-      "operatingSystem": "Android",
-      "applicationCategory": "TravelApplication",
-      "description": "海外のレストランで迷わない。カメラで撮影するだけで、外国語のメニューを日本語に翻訳。アレルギー・食事制限の警告、現地語の指差し注文、為替換算にも対応。14言語・買い切り制。",
-      "url": "https://menufyjp.com",
-      "image": "https://menufyjp.com/ogp.png",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.menufy.app",
-      "inLanguage": ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es", "it", "de", "ms", "id", "th", "vi", "ar"],
-      "offers": [
-        { "@type": "Offer", "name": "Starter Pack", "price": "2.99", "priceCurrency": "USD", "description": "翻訳25回分" },
-        { "@type": "Offer", "name": "Traveler Pack", "price": "6.99", "priceCurrency": "USD", "description": "翻訳150回分" },
-        { "@type": "Offer", "name": "Explorer Pack", "price": "14.99", "priceCurrency": "USD", "description": "翻訳400回分" }
-      ]
-    }
-  ]
-}
-</script>
-
-<!-- JSON-LD: FAQPage -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "翻訳の精度はどのくらいですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "最新のAIを使用しており、印刷メニュー・手書きメニュー・黒板メニューなど様々な形式を高精度で翻訳します。料理名だけでなく、原材料や調理法の説明も日本語で表示します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "オフラインで使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AI翻訳のため、インターネット接続が必要です。Wi-Fiまたはモバイルデータ通信をご利用ください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "プライバシーは守られますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "撮影した写真は翻訳処理のみに使用され、サーバーには保存されません。翻訳履歴はお使いのデバイスとiCloudにのみ保存されます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "サブスクリプションですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "いいえ、買い切り制です。一度購入したクレジットは有効期限なしで使えます。サブスクリプションのような継続課金は一切ありません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "iCloud同期はどう動きますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "購入したクレジットは自動的にiCloudで同期されます。同じApple IDでログインした複数の端末間で共有され、アプリを再インストールしても復元可能です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "無料で使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ダウンロードするだけで最初の5回は無料で翻訳できます。気に入ったら、旅行のスタイルに合わせて25回分・150回分・400回分のプランから選べます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "アレルギーがあっても使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど。バージョン2.6以降は16種類）を登録すると、該当する可能性のある料理に警告タグが表示されます。AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "言葉が話せなくても注文できますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。食べたい料理を選ぶと、現地語の定型フレーズと料理名を並べた注文票が全画面で表示されます。店員さんにスマホの画面を見せるだけで注文できます。料理名の発音を読み上げる音声ボタンも利用できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "会計チェックはどう使いますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "食後にレシートを撮影すると、注文した料理とメニューの価格に照らして1行ずつ確認します。頼んでいない品や高い請求、サービス料・税の内訳を指摘し、店員に聞くための質問文も現地語で用意します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "メニューの言語や通貨は自分で選ぶ必要がありますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "いいえ。初期設定では言語も通貨も自動で判定します。判定を固定したいときは、設定で言語や通貨を選ぶと自動判定がオフになります。"
-      }
-    }
-  ]
-}
-</script>
+@media(max-width:350px){html[lang] h1{font-size:33px}.card3{padding:16px}.pick{font-size:18px}}
+.night{background:var(--night);color:#fff;overflow:clip}
+.night .lead{color:#DCCDC4}
+.blind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:44px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid #6B564C;font-weight:700;font-size:15px;transition:background .2s,color .2s}
+.tab[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.card3{background:#FBF8EA;color:#33281F;border-radius:8px;padding:clamp(20px,2.6vw,32px);transform:rotate(-1.4deg);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.pick{display:flex;width:100%;align-items:center;gap:14px;text-align:left;padding:17px 6px;border-bottom:1.5px dashed #CFC6A8;font-size:clamp(20px,2.1vw,27px);font-weight:700;line-height:1.45;transition:padding .25s var(--ease),color .2s}
+.pick:last-child{border:0}
+.pick::after{content:'?';margin-left:auto;flex:none;font:800 16px/32px 'Nunito',sans-serif;width:32px;height:32px;text-align:center;border-radius:50%;background:var(--butter);color:var(--butter-ink)}
+.pick:hover{padding-left:14px;color:var(--deep)}
+.pick.done{color:#8A7E6B}.pick.done::after{content:'✓';background:var(--mint);color:var(--mint-ink)}
+.table{position:relative;min-height:430px;display:grid;place-items:center;text-align:center}
+.table::before{content:'';position:absolute;inset:auto -10% 0;height:300px;background:radial-gradient(closest-side,rgba(255,190,120,.24),transparent)}
+.plate{position:absolute;bottom:34px;left:50%;width:min(400px,94%);height:62px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#EFE5DC 62%,#fff 63% 92%,#D8CBC0);box-shadow:0 18px 26px rgba(0,0,0,.45)}
+.dome{position:absolute;bottom:62px;left:50%;width:min(320px,76%);margin-left:max(-160px,-38%);z-index:3;transition:transform .75s var(--ease),opacity .5s .2s;transform-origin:92% 100%}
+.table.open .dome{transform:translate(34%,-74%) rotate(34deg);opacity:0;pointer-events:none}
+.table.shake .dome{animation:shk .5s}
+@keyframes shk{20%{transform:rotate(-3deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(2deg)}}
+.reveal{position:relative;z-index:2;width:min(390px,100%);margin-bottom:74px;background:#fff;color:var(--ink);border-radius:26px;padding:22px 24px;text-align:left;opacity:0;transform:translateY(120px) scale(.55);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.table.open .reveal{opacity:1;transform:none;transition:transform .65s var(--spring) .18s,opacity .25s .18s}
+.reveal .o{font-size:14px;color:var(--muted)}
+.reveal b{display:block;font-size:24px;font-weight:900;line-height:1.35;margin:2px 0 8px}
+.reveal p{font-size:15px;line-height:1.7}
+.reveal .tag{display:inline-block;animation:none}
+.stamp{position:absolute;right:14px;top:-20px;transform:rotate(7deg);background:var(--butter);color:var(--butter-ink);font-weight:900;font-size:15px;padding:6px 15px;border-radius:10px}
+.stamp.good{background:var(--mint);color:var(--mint-ink)}
+.after{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;font-weight:700;font-size:17px;min-height:48px}
+.after a{color:#FFB49D}
+@media(max-width:860px){.blind{grid-template-columns:minmax(0,1fr);margin-top:30px;gap:10px}.table{min-height:390px}}
+.talk{background:var(--mint)}
+.talk .lead{color:#3F5D51}
+.langs{display:flex;gap:8px;overflow-x:auto;margin:34px calc(var(--gut)*-1) 0;padding:4px var(--gut) 12px;scrollbar-width:none}
+.langs::-webkit-scrollbar{display:none}
+@media(min-width:861px){.langs{flex-wrap:wrap;margin-inline:0;padding-inline:0}}
+.lang{flex:none;min-height:46px;padding:0 17px;border-radius:99px;background:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.lang[aria-pressed=true]{background:var(--mint-ink);color:#fff}
+.say2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:24px;margin-top:14px;align-items:stretch}
+.ph{display:grid;gap:8px;align-content:start}
+.phb{min-height:50px;text-align:left;padding:9px 20px;border-radius:16px;font-weight:700;font-size:16px;line-height:1.45;transition:background .2s}
+.phb:hover{background:rgba(255,255,255,.5)}
+.phb[aria-pressed=true]{background:#fff}
+.big{background:var(--night);color:#fff;border-radius:34px;padding:clamp(26px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:12px;min-height:400px}
+.big .t{font-size:clamp(32px,4.6vw,60px);font-weight:700;line-height:1.4;overflow-wrap:anywhere;font-family:'Zen Maru Gothic','Nunito',system-ui,sans-serif}
+.big .t.in{animation:pop .45s var(--spring)}
+.big .m{opacity:.78;font-size:17px}
+.big .say{align-self:flex-start;margin-top:20px}
+.badge{display:inline-block;background:var(--butter);color:var(--butter-ink);font-weight:700;font-size:13px;border-radius:99px;padding:3px 13px;vertical-align:middle}
+@media(max-width:860px){.say2{grid-template-columns:minmax(0,1fr)}.big{order:-1;min-height:270px;border-radius:26px}.ph{grid-template-columns:repeat(2,minmax(0,1fr))}.phb{background:rgba(255,255,255,.45);font-size:14px;padding:9px 14px}}
+.bill .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(36px,7vw,110px);align-items:center}
+.rc{background:#fff;padding:30px 26px 40px;filter:drop-shadow(0 18px 26px rgba(80,35,18,.16));--z:12px;
+-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%}
+.rc h3{font-size:18px;text-align:center;margin-bottom:12px}
+.ln{display:grid;grid-template-columns:1fr auto;width:100%;text-align:left;gap:0 12px;padding:10px 12px;border-radius:14px;border-bottom:1px dashed var(--line);font-size:15px;font-weight:700;line-height:1.5;transition:background .25s}
+button.ln:hover{background:var(--cream)}
+.ln small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+.ln .v{grid-column:1/-1;font-size:14px;display:none}
+.ln.ok .v{display:block;color:var(--mint-ink)}
+.ln.ng{background:var(--warn-tint)}.ln.ng .v{display:block;color:var(--warn)}.ln.ng .num{color:var(--warn)}
+.tot{display:flex;justify-content:space-between;padding:14px 12px 4px;font-size:20px;font-weight:900}
+.verdict{margin-top:24px;background:var(--card);border-radius:22px;padding:18px 22px;display:flex;gap:14px;align-items:center;font-weight:700;min-height:92px}
+.verdict img{width:58px;flex:none}
+.verdict.bad{background:var(--warn-tint);color:#8F1D22}
+.bill .pill{margin-top:22px;min-height:52px;font-size:16px;padding:0 28px}
+@media(max-width:860px){.bill .wrap{grid-template-columns:minmax(0,1fr)}}
+.more{background:#FFF0E4}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:46px}
+.tile{background:var(--card);border-radius:30px;overflow:hidden;display:flex;flex-direction:column;grid-column:span 2}
+.tile .tx{padding:28px 28px 24px}
+.tile h3{font-size:21px;font-weight:900;line-height:1.4}
+.tile p{font-size:15px;color:var(--muted);margin-top:6px}
+.tile .im{margin:auto auto 0;flex:none;width:min(270px,76%);height:270px;overflow:hidden;border-radius:26px 26px 0 0;box-shadow:0 0 0 6px #1D1512,0 14px 30px rgba(80,35,18,.2)}
+.tile .im img{width:100%;height:auto}
+.tile.wide{grid-column:span 6;flex-direction:row;align-items:stretch;background:var(--butter)}
+.tile.wide .tx{flex:1;padding:clamp(28px,4vw,52px);align-self:center}
+.tile.wide h3{font-size:clamp(23px,2.6vw,32px)}
+.tile.wide .tx p{font-size:16px;color:#6B5320;max-width:28em}
+.cmp{flex:0 0 min(46%,460px);background:var(--cream);padding:24px clamp(18px,2.4vw,30px);display:grid;gap:12px;align-content:center}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#F3E4D3;border-radius:99px;padding:4px;margin-bottom:6px}
+.seg button{min-height:44px;border-radius:99px;font-weight:700;font-size:15px;transition:background .25s,color .25s}
+.seg button[aria-pressed=true]{background:var(--cta);color:#fff}
+.rw{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;height:78px}
+.rw img{width:96px;height:72px;object-fit:cover;border-radius:16px}
+.rw p{grid-area:1/2;font-size:18px;font-weight:700;line-height:1.4;color:var(--ink);margin:0;max-width:none;transition:opacity .3s,transform .45s var(--spring);transition-delay:calc(var(--i)*.13s)}
+.rw small{display:block;font:800 15px/1.5 'Nunito',sans-serif;color:var(--deep)}
+.cmp[data-v=b] .aft,.cmp[data-v=a] .bef{opacity:0;transform:translateY(14px)}
+.cmp[data-v=a] .bef{transform:translateY(-14px)}
+.half{grid-column:span 3!important}
+.half .tx{padding-bottom:30px}
+.tile.flat{background:var(--peach)}.tile.flat p{color:#65544B}
+@media(max-width:960px){.tile,.half{grid-column:span 6!important}.tile.wide{flex-direction:column}.cmp{flex:none;width:100%}}
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(36px,6vw,90px);align-items:start}
+.calc{background:var(--card);border-radius:34px;padding:clamp(24px,3vw,38px);box-shadow:0 18px 44px rgba(80,35,18,.09)}
+.calc label{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:16px}
+.calc output{font:800 28px 'Nunito','Zen Maru Gothic',sans-serif;color:var(--deep)}
+input[type=range].r{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:2px 0 14px;--f:50%}
+.r::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--coral) var(--f),var(--peach) var(--f))}
+.r::-moz-range-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--coral) var(--f),var(--peach) var(--f))}
+.r::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:#fff;border:4px solid var(--cta);cursor:grab}
+.r::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--cta);cursor:grab}
+.ans{border-radius:22px;background:var(--mint);color:#1B4F3C;padding:18px 22px;margin:6px 0 20px;min-height:106px}
+.ans b{display:block;font-size:21px;font-weight:900;line-height:1.4}
+.ans span{font-size:15px}
+.packs{display:grid;gap:10px;list-style:none}
+.packs li{display:flex;align-items:baseline;gap:12px;border:2px solid var(--line);border-radius:18px;padding:13px 20px;transition:border-color .25s,background .25s}
+.packs li.on{border-color:var(--cta);background:#FFF5EF}
+.packs b{font:800 24px 'Nunito',sans-serif}.packs i{font-style:normal;font-size:14px;color:var(--muted)}
+.packs em{margin-left:auto;font:800 20px 'Nunito',sans-serif}
+.calc .fine{margin-top:14px}
+@media(max-width:860px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
+.faq{padding-top:0}
+.faq .wrap{max-width:calc(840px + var(--gut)*2)}
+details{border-bottom:2px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:21px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:18px;line-height:1.5}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font:800 24px/1 'Nunito',sans-serif;color:var(--deep);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 36px 24px 0;color:var(--muted);font-size:16px}
+.faq h2{margin-bottom:26px}
+.cta{background:var(--cta);color:#fff;text-align:center;overflow:clip;padding-bottom:0}
+.cta .lead{color:#fff;margin-inline:auto}
+.cta .stores{justify-content:center;margin-top:32px}
+.cta .store,.ios .cta .store,.android .cta .store{background:#fff;color:var(--ink)}
+.cta .qr{justify-content:center;margin-top:26px;text-align:left}
+.row5{display:flex;justify-content:center;align-items:flex-end;margin-top:54px;gap:clamp(0px,1.6vw,22px)}
+.row5 .pal{position:static;width:clamp(68px,13vw,150px);margin-bottom:-14px}
+footer{padding:44px 0 56px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+footer a{text-decoration:none;font-weight:700;padding:9px 0}footer a:hover{color:var(--deep)}
+footer .fine{width:100%;margin-top:8px}
+.dock{position:fixed;inset:auto 12px calc(12px + env(safe-area-inset-bottom)) 12px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border-radius:22px;padding:9px 9px 9px 18px;box-shadow:0 12px 34px rgba(60,30,18,.24);font-weight:700;font-size:14px;transform:translateY(150%);visibility:hidden;transition:transform .4s var(--ease),visibility 0s .4s}
+.dock.show{transform:none;visibility:visible;transition:transform .4s var(--ease)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Menufy","url":"https://menufyjp.com","logo":"https://menufyjp.com/icon-512.png","sameAs":["https://www.instagram.com/menufy_translator/"]},{"@type":"MobileApplication","name":"Menufy","operatingSystem":"iOS","applicationCategory":"TravelApplication","description":"外国語のメニューを撮るだけで、料理名・説明・値段が日本語に。アレルギーの警告、店員に見せる注文票、会計チェックまで。14言語・サブスクなし・まず5回無料。","url":"https://menufyjp.com/","image":"https://menufyjp.com/ogp.png","downloadUrl":"https://apps.apple.com/app/id6760161339","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"MobileApplication","name":"Menufy","operatingSystem":"Android","applicationCategory":"TravelApplication","description":"外国語のメニューを撮るだけで、料理名・説明・値段が日本語に。アレルギーの警告、店員に見せる注文票、会計チェックまで。14言語・サブスクなし・まず5回無料。","url":"https://menufyjp.com/","image":"https://menufyjp.com/ogp.png","downloadUrl":"https://play.google.com/store/apps/details?id=com.menufy.app","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。ダウンロードするだけで、最初の5回は無料です。会員登録もいりません。気に入ったら25回・150回・400回のパックから選べます。"}},{"@type":"Question","name":"サブスクリプションですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ、すべて買い切りです。買った回数に有効期限はなく、自動で更新されることもありません。"}},{"@type":"Question","name":"Google翻訳との違いは？","acceptedAnswer":{"@type":"Answer","text":"Menufyはメニュー専用です。文字を置き換えるだけでなく、料理を1品ずつ理解して、説明・値段・警告をひとつにまとめます。おすすめ、現地語の注文票、会計チェックまで続けて使えます。"}},{"@type":"Question","name":"手書きや黒板のメニューも読めますか？","acceptedAnswer":{"@type":"Answer","text":"はい。印刷、手書き、黒板、タブレットの画面に対応しています。文字がはっきり写るように撮ると、より正確に読めます。"}},{"@type":"Question","name":"アレルギーがあっても使えますか？","acceptedAnswer":{"@type":"Answer","text":"食べられないものを登録すると、入っている可能性のある料理に警告が付き、注文票にもお願いの文が載ります。ただしAIによる判定なので、重いアレルギーをお持ちの方は必ずお店にもご確認ください。"}},{"@type":"Question","name":"オフラインで使えますか？","acceptedAnswer":{"@type":"Answer","text":"翻訳にはインターネット接続が必要です。一度取得した為替レートは端末に残るので、履歴の換算は圏外でも見られます。"}},{"@type":"Question","name":"撮った写真はどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"翻訳のためだけに使い、サーバーには保存しません。翻訳の履歴はお使いの端末に保存されます。第三者への販売や共有はしません。"}},{"@type":"Question","name":"機種変更しても、買った回数は残りますか？","acceptedAnswer":{"@type":"Answer","text":"はい。iPhoneはiCloud、AndroidはGoogleアカウントで引き継がれます。同じアカウントでログインしてください。"}},{"@type":"Question","name":"会計チェックはどう使いますか？","acceptedAnswer":{"@type":"Answer","text":"食後にレシートを撮ると、注文した料理とメニューの価格に照らして1行ずつ確認します。頼んでいない品や高い請求を指摘し、店員に聞く文も用意します。1回分を使います。"}}]}]}</script>
 </head>
 <body>
+<nav><div class="wrap">
+  <a href="#top" class="logo"><img src="/lp/sushi.webp" alt="" width="36" height="36">Menufy</a>
+  <a href="#blind" class="nl hide">勘で注文</a>
+  <a href="#phrases" class="nl hide">現地語フレーズ</a>
+  <a href="#pricing" class="nl hide">料金</a>
+  <a href="#faq" class="nl hide">よくある質問</a>
+  <a href="/en/" class="nl" lang="en">English</a>
+  <a href="#get" class="pill" data-smart="smartnav">アプリを入手</a>
+</div></nav>
 
-<nav>
-  <a href="#" class="nlogo"><img src="assets/mascot-sushi.png" alt="" class="nicon"><span class="ntext">Menufy</span></a>
-  <div class="nlinks">
-    <a href="#how" class="nlink">使い方</a>
-    <a href="#features" class="nlink">機能</a>
-    <a href="#new26" class="nlink">新機能</a>
-    <a href="#pricing" class="nlink">料金</a>
-    <a href="#languages" class="nlink">対応言語</a>
-    <a href="#faq" class="nlink">よくある質問</a>
-    <a href="/tripfy/" class="nlink">Tripfy</a>
-    <a href="/en/" class="nlink" aria-label="English">English</a>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1><span>撮るだけで、</span><br><span>世界のメニューが</span><br><span>読める。</span></h1>
+    <p class="lead">料理名も、説明も、値段も、あなたの言葉に。食べられないものは警告し、注文は画面を見せるだけです。</p>
+    <div class="stores"><a class="store apple" href="https://apps.apple.com/app/id6760161339" data-store="AppStore" data-at="hero" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store play" href="https://play.google.com/store/apps/details?id=com.menufy.app" data-store="GooglePlay" data-at="hero" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35"/><path fill="#34A853" d="M16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27"/><path fill="#EA4335" d="M20.16 10.81c.35.2.59.58.59 1.19s-.24.98-.59 1.19l-2.29 1.32L15.39 12l2.48-2.48 2.29 1.29"/><path fill="#FBBC04" d="M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+    <p class="free">まず5回無料。会員登録もサブスクもありません。</p>
+    <div class="qr"><img src="/lp/qr.svg" alt="アプリを入手するためのQRコード" width="92" height="92"><span>スマホのカメラで読み取ると、<br>お使いのストアが開きます。</span></div>
   </div>
-  <a href="#cta" class="ncta">アプリを入手</a>
-  <button class="mmenu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mmenu"><span></span></button>
-</nav>
-
-<div class="mmenu-overlay" id="mmenu" role="dialog" aria-modal="true">
-  <a href="#how" data-mmenu-link>使い方</a>
-  <a href="#features" data-mmenu-link>機能</a>
-  <a href="#new26" data-mmenu-link>新機能</a>
-  <a href="#pricing" data-mmenu-link>料金</a>
-  <a href="#languages" data-mmenu-link>対応言語</a>
-  <a href="#faq" data-mmenu-link>よくある質問</a>
-  <a href="/tripfy/" data-mmenu-link>Tripfy</a>
-  <a href="/en/" data-mmenu-link>English</a>
-  <a href="#cta" data-mmenu-link class="btn-primary">アプリを入手</a>
-</div>
-
-<div class="sticky-cta" id="sticky-cta" hidden>
-  <span class="sticky-cta-note">無料で5回試せます</span>
-  <a href="#" class="sticky-cta-btn" id="sticky-cta-btn">アプリを入手</a>
-</div>
-
-<script>
-(function(){
-  var btn = document.querySelector('.mmenu-btn');
-  var overlay = document.getElementById('mmenu');
-  if(!btn || !overlay) return;
-  function toggle(open){
-    document.body.classList.toggle('mmenu-open', open);
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  btn.addEventListener('click', function(){
-    toggle(!document.body.classList.contains('mmenu-open'));
-  });
-  overlay.querySelectorAll('[data-mmenu-link]').forEach(function(link){
-    link.addEventListener('click', function(){ toggle(false); });
-  });
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape' && document.body.classList.contains('mmenu-open')) toggle(false);
-  });
-})();
-</script>
-
-<!-- Smart download routing: nav/mobile CTA jumps to the visitor's store on
-     iOS / Android; falls back to scrolling to #cta on desktop where both
-     buttons are presented side-by-side. -->
-<script>
-(function(){
-  var APP_STORE = 'https://apps.apple.com/app/id6760161339';
-  var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.menufy.app';
-  var ua = navigator.userAgent || '';
-  var isIOS = /iPad|iPhone|iPod/.test(ua) || (ua.indexOf('Mac') !== -1 && navigator.maxTouchPoints > 1);
-  var isAndroid = /Android/i.test(ua);
-  var target = isIOS ? APP_STORE : (isAndroid ? PLAY_STORE : null);
-  if (!target) return; // desktop — leave default #cta scroll behaviour
-  var bar = document.getElementById('sticky-cta');
-  if (bar) {
-    bar.hidden = false;
-    var barBtn = document.getElementById('sticky-cta-btn');
-    barBtn.href = target;
-    barBtn.textContent = isIOS ? 'App Storeで入手' : 'Google Playで入手';
-    barBtn.addEventListener('click', function(){
-      try { fbq('track','InitiateCheckout',{content_name:'sticky',content_category: isIOS ? 'AppStore' : 'GooglePlay'}); } catch(_){}
-    });
-    document.addEventListener('DOMContentLoaded', function(){
-      var heroPassed = false, visible = {};
-      var update = function(){ bar.classList.toggle('show', heroPassed && !visible.pricing && !visible.cta); };
-      var hero = document.querySelector('.hero');
-      // -72px top margin: count the hero as passed once it slides behind the fixed nav
-      if (hero) new IntersectionObserver(function(es){ heroPassed = !es[0].isIntersecting; update(); }, { rootMargin: '-72px 0px 0px 0px' }).observe(hero);
-      ['pricing','cta'].forEach(function(id){
-        var el = document.getElementById(id);
-        if (el) new IntersectionObserver(function(es){ visible[id] = es[0].isIntersecting; update(); }).observe(el);
-      });
-    });
-  }
-  document.querySelectorAll('a[href="#cta"]').forEach(function(link){
-    // Only hijack CTAs that explicitly mark themselves smart (nav + mobile menu).
-    // Pricing/CTA-section store buttons must keep their direct store links.
-    if (!link.classList.contains('ncta') && !link.hasAttribute('data-mmenu-link')) return;
-    link.addEventListener('click', function(e){
-      e.preventDefault();
-      try { fbq('track','InitiateCheckout',{content_name:'smartnav',content_category: isIOS ? 'AppStore' : 'GooglePlay'}); } catch(_){}
-      window.location.href = target;
-    });
-  });
-})();
-</script>
-
-<section class="hero">
-  <div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
-  <div class="hleft">
-    <a href="#new26" class="hannounce"><span style="display:inline-flex;width:14px;height:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></span>2.6：アレルギー16種類と、店員に見せるフレーズ</a>
-    <h1 class="htitle">読めないメニューも、<br>もう怖くない。</h1>
-    <p class="hdesc">撮るだけで、料理の名前・説明・値段があなたの言葉に。メニューに写真があれば、その料理の写真も一緒に。アレルギーの警告、店員に見せる注文票、会計のチェックまで。旅先の食事の不安を、ぜんぶ引き受けます。</p>
-    <div class="hactions">
-      <a href="#cta" class="btn-primary"><span style="display:inline-flex;width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>無料でダウンロード</a>
-      <a href="https://apps.apple.com/app/id6760161339" class="btn-store" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'hero',content_category:'AppStore'})"><svg width="22" height="22" viewBox="0 0 24 24" fill="#3B2C26"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div><span class="sub">Download on the</span><span class="main">App Store</span></div></a>
-      <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="btn-store" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'hero',content_category:'GooglePlay'})"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35"/><path fill="#34A853" d="M16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27"/><path fill="#EA4335" d="M20.16 10.81c.35.2.59.58.59 1.19s-.24.98-.59 1.19l-2.29 1.32L15.39 12l2.48-2.48 2.29 1.29"/><path fill="#FBBC04" d="M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><div><span class="sub">Get it on</span><span class="main">Google Play</span></div></a>
-    </div>
-    <div class="hmeta"><span>14言語</span><span>·</span><span>買い切り・サブスクなし</span><span>·</span><span>まず5回無料</span></div>
-  </div>
-  <div class="hright">
-    <div class="phone"><img src="screens-v2/13-dishes.jpg" alt="写真つきで並ぶMenufyの翻訳結果" fetchpriority="high"></div>
-    <img src="assets/mascot-sushi.png" alt="" class="mascot m1" loading="lazy"><img src="assets/mascot-ramen.png" alt="" class="mascot m2" loading="lazy"><img src="assets/mascot-gyoza.png" alt="" class="mascot m3" loading="lazy"><img src="assets/mascot-omurice.png" alt="" class="mascot m4" loading="lazy"><img src="assets/mascot-pudding.png" alt="" class="mascot m5" loading="lazy">
-  </div>
-</section>
-
-<section class="section" id="new26">
-  <div class="ph-wrap">
-    <div>
-      <div class="slbl">NEW 2.6 · 順次配信</div>
-      <h2 class="stitle">伝えたいことが、<br><em>もっと伝わる。</em></h2>
-      <p class="sdesc" style="margin-bottom:28px">アレルギーの選択肢を増やし、注文のほかにもお店で言いたいことを現地語で見せられるようにしました。</p>
-      <ul class="ph-points">
-        <li><strong>アレルギーと食習慣を16種類に</strong><span>魚・大豆・ごま・そば・生もの不可を追加。重いアレルギーなら、少し入っていても危険だと店員に伝えます。</span></li><li><strong>お店の人に伝えるフレーズ</strong><span>「お水をください」「別々に払えますか？」などを現地語で。押すと大きく表示し、読み上げもできます。</span></li><li><strong>辛さの希望も、追加の注文も</strong><span>「辛さ控えめ」「氷なし」などを注文票に添えられます。注文済みの料理は分かれるので、追加分だけを見せられます。</span></li><li><strong>履歴は無料で、検索もできる</strong><span>翻訳したメニューは無料のまま500件まで残り、店名や料理名で探せます。</span></li>
-      </ul>
-    </div>
-    <div class="ph-pair">
-      <figure><div class="screen-phone"><img src="screens-v2/14-dietary.jpg" alt="アレルギーと食習慣を選ぶ画面" loading="lazy"></div><figcaption>食べられないものを選ぶ</figcaption></figure>
-      <figure><div class="screen-phone"><img src="screens-v2/15-phrases.jpg" alt="店員に見せるフレーズの一覧" loading="lazy"></div><figcaption>そのまま店員に見せる</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt" id="photos">
-  <div class="ph-wrap">
-    <div>
-      <div class="slbl">料理の写真</div>
-      <h2 class="stitle">メニューの写真が、<br><em>訳した料理に。</em></h2>
-      <p class="sdesc" style="margin-bottom:28px">写真つきのメニューなら、どの写真がどの料理かをAIが見分けて、訳した料理に添えます。名前を読んでもピンとこない料理も、ひと目でわかります。</p>
-      <ul class="ph-points">
-        <li><strong>写真を押すと大きく</strong><span>撮ったメニューから切り抜くので、細部までくっきり。</span></li><li><strong>迷ったら付けない</strong><span>どの料理の写真か確かでないときは付けません。写真のない料理は今までどおり。</span></li><li><strong>おすすめ・注文票・履歴にも</strong><span>店員に見せる注文票や、あとで見返す履歴にも写真が残ります。</span></li>
-      </ul>
-    </div>
-    <div class="ph-pair">
-      <figure><div class="screen-phone"><img src="screens-v2/02-camera.jpg" alt="写真つきのメニューを撮った画面" loading="lazy"></div><figcaption>写真つきのメニューを撮ると</figcaption></figure>
-      <div class="ph-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-      <figure><div class="screen-phone"><img src="screens-v2/13-dishes.jpg" alt="写真つきで並ぶMenufyの翻訳結果" loading="lazy"></div><figcaption>訳した料理に、その料理の写真</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="how">
-  <div class="slbl">使い方</div>
-  <h2 class="stitle">撮って、選んで、<em>見せるだけ。</em></h2>
-  <p class="sdesc">複雑な操作はありません。カメラを向けてから、最初の料理が見えるまで数秒です。</p>
-  <div class="steps">
-    <div class="step">
-      <span class="stepn">01</span>
-      <img src="assets/mascot-sushi.png" alt="" class="" loading="lazy">
-      <h3 class="stept">メニューを撮る</h3>
-      <p class="stepd">紙でも黒板でもタブレットでも。言語も通貨も自動で判定します。</p>
-    </div>
-    <div class="step">
-      <span class="stepn">02</span>
-      <img src="assets/mascot-omurice.png" alt="" class="" loading="lazy">
-      <h3 class="stept">読んで、選ぶ</h3>
-      <p class="stepd">料理名・説明・値段があなたの言葉で、1品ずつ順に表示。おすすめや人数別のセットも。</p>
-    </div>
-    <div class="step">
-      <span class="stepn">03</span>
-      <img src="assets/mascot-ramen.png" alt="" class="" loading="lazy">
-      <h3 class="stept">店員に見せる</h3>
-      <p class="stepd">選んだ料理とアレルギーの申告文が、現地語の注文票に。食後は会計もチェック。</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="screens">
-  <div class="slbl">アプリの画面</div>
-  <h2 class="stitle">すべての操作を、<em>数タップで。</em></h2>
-  <p class="sdesc">設定は言語・通貨・食事制限だけ。あとは撮って、選ぶだけです。</p>
-  <div class="screens-wrap">
-    <div class="screens-scroll">
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/01-home.jpg" alt="Menufyのホーム画面" loading="lazy"></div>
-        <div class="screen-cap"><strong>01. 言語と食事制限を登録</strong>言語と通貨は自動判定</div>
+  <div class="stage">
+    <div class="cloth" aria-hidden="true"></div>
+    <div class="paper" lang="th" aria-hidden="true"><h3>ร้านอาหารบ้านสวน</h3><p>ผัดไทยกุ้งสด</p><p>ข้าวผัดกุ้ง</p><p>ผัดกะเพราหมูสับ ไข่ดาว</p><p>ต้มยำกุ้ง</p><p>แกงเขียวหวานไก่</p><p>ส้มตำไทย</p><p>ข้าวเหนียวมะม่วง</p></div>
+    <button class="pal a" aria-hidden="true" tabindex="-1"><img src="/lp/ramen.webp" alt="" width="300" height="300"></button>
+    <button class="pal b" aria-hidden="true" tabindex="-1"><img src="/lp/pudding.webp" alt="" width="300" height="300"></button>
+    <button class="pal c" aria-hidden="true" tabindex="-1"><img src="/lp/gyoza.webp" alt="" width="300" height="300"></button>
+    <div class="phone" id="demo" data-s="cam" role="group" aria-label="Menufyの体験デモ">
+      <div class="scr">
+        <div class="pane cam">
+          <div class="view"><div class="sheet" lang="th"><h3>ร้านอาหารบ้านสวน</h3><div><img src="/lp/padthai.webp" alt="" width="84" height="62"><p>ผัดไทยกุ้งสด<br>120 บาท</p></div><div><img src="/lp/friedrice.webp" alt="" width="84" height="62"><p>ข้าวผัดกุ้ง<br>130 บาท</p></div><div><img src="/lp/krapow.webp" alt="" width="84" height="62"><p>ผัดกะเพราหมูสับ ไข่ดาว<br>95 บาท</p></div><div><img src="/lp/tomyum.webp" alt="" width="84" height="62"><p>ต้มยำกุ้ง<br>150 บาท</p></div></div><div class="fr"></div><div class="beam"></div></div>
+          <span class="tip">押してみて</span>
+          <button class="shoot" id="shoot" aria-label="シャッターを押す"><i></i></button>
+          <div class="reading"><img src="/lp/sushi.webp" alt="" width="58" height="58">メニューを読んでいます…</div>
+        </div>
+        <div class="pane list">
+          <div class="lh"><b lang="th">ร้านอาหารบ้านสวน</b><span>タイ語 → 日本語　4品</span></div>
+          <div class="diet"><p>食べられないものは？</p><div class="chips" id="diet"></div></div>
+          <div class="items" id="items" tabindex="0" role="region" aria-label="翻訳された料理"></div>
+          <button class="bar" id="bar" disabled></button>
+        </div>
+        <div class="pane slip">
+          <button class="x" id="again">← もう一度撮る</button>
+          <h3 lang="th">ขอสั่งเมนูเหล่านี้ครับ/ค่ะ</h3><p>これをお願いします。</p>
+          <div class="decl" id="decl"></div><div class="ord" id="ord"></div>
+          <button class="say" id="slipsay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg><span>読み上げる</span></button>
+        </div>
+        <div class="flash"></div>
       </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/03-result.jpg" alt="Menufyの翻訳結果画面" loading="lazy"></div>
-        <div class="screen-cap"><strong>02. 翻訳結果が順に届く</strong>おすすめ・警告・食べ方つき</div>
-      </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/12-viewer.jpg" alt="料理の写真を全画面で表示" loading="lazy"></div>
-        <div class="screen-cap"><strong>03. 料理の写真を大きく</strong>メニューの写真から切り抜き</div>
-      </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/04-order.jpg" alt="Menufyの注文票画面" loading="lazy"></div>
-        <div class="screen-cap"><strong>04. 注文票を店員に見せる</strong>アレルギーの申告文も現地語で</div>
-      </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/05-ask.jpg" alt="店員に聞くカード" loading="lazy"></div>
-        <div class="screen-cap"><strong>05. 気になる料理は聞く</strong>「これは入っていますか？」を原語で</div>
-      </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/08-bill.jpg" alt="Menufyの会計チェック画面" loading="lazy"></div>
-        <div class="screen-cap"><strong>06. 会計をチェック</strong>過剰請求や未注文の品を指摘</div>
-      </div>
-      <div class="screen-item">
-        <div class="screen-phone"><img src="screens-v2/06-paywall.jpg" alt="Menufyの回数券画面" loading="lazy"></div>
-        <div class="screen-cap"><strong>07. 買い切りの回数券</strong>サブスクなし。5回は無料</div>
-      </div>
-    </div>
-    <div class="screens-nav"><button class="snav" type="button" data-dir="-1" aria-label="prev">‹</button><span class="screens-hint" style="margin:0"><span>横にスクロール</span></span><button class="snav" type="button" data-dir="1" aria-label="next">›</button></div>
-  </div>
-</section>
-
-<section class="section section-alt" id="features">
-  <div class="slbl">機能</div>
-  <h2 class="stitle">読むだけで<em>終わらせない。</em></h2>
-  <p class="sdesc">翻訳のあとに来る「選ぶ・頼む・払う・覚える」まで、ぜんぶ一つのアプリで。</p>
-  <div class="fgrid">
-    <div class="feat">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg></div>
-      <h3 class="ft">料理の写真つき</h3>
-      <p class="fd">メニューの写真を、訳した料理に添えて表示。どんな一皿か、ひと目でわかります。</p>
-    </div>
-    <div class="feat">
-      <div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
-      <h3 class="ft">14言語・自動判定</h3>
-      <p class="fd">メニューの言語と通貨を自動で見分けます。設定は翻訳先だけ。</p>
-    </div>
-    <div class="feat">
-      <div class="icon butter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9.5c0-1 1.3-1.5 3-1.5s3 .5 3 1.5-1.3 1.5-3 1.5-3 .5-3 1.5 1.3 1.5 3 1.5 3-.5 3-1.5M12 6v2M12 16v2"/></svg></div>
-      <h3 class="ft">為替をその場で換算</h3>
-      <p class="fd">現地価格を日本円で表示。一度取ったレートは圏外でも使えます。</p>
-    </div>
-    <div class="feat">
-      <div class="icon warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg></div>
-      <h3 class="ft">食事制限アラート</h3>
-      <p class="fd">アレルギー・ハラルなど16種類（2.6以降）。該当する料理に警告タグを表示し、店員への確認フレーズも用意。</p>
-    </div>
-    <div class="feat">
-      <div class="icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v6"/><path d="M11 10V4a1.5 1.5 0 0 1 3 0v7"/><path d="M14 11V6a1.5 1.5 0 0 1 3 0v8a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.5 14A1.6 1.6 0 0 1 6 12l2 2"/></svg></div>
-      <h3 class="ft">店員に見せる注文票</h3>
-      <p class="fd">選んだ料理とアレルギーの申告文を、現地語で全画面に。読み上げもできます。</p>
-    </div>
-    <div class="feat">
-      <div class="icon butter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></div>
-      <h3 class="ft">この店のおすすめ</h3>
-      <p class="fd">メニューから看板料理を3品。1人・2人・4人のセットも提案。辛さ・量・食べ方も。</p>
-    </div>
-    <div class="feat">
-      <div class="icon mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
-      <h3 class="ft">会計チェック</h3>
-      <p class="fd">レシートを撮ると注文と照合。頼んでいない品や高い請求、サービス料を指摘します。</p>
-    </div>
-    <div class="feat">
-      <div class="icon mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v7a2 2 0 0 0 2 2v9M8 3v5M10 3v5"/><path d="M17 3c-2 1-3 4-3 7h3v11"/></svg></div>
-      <h3 class="ft">食べた記録と旅カード</h3>
-      <p class="fd">星と写真で記録。国ごとに1枚のカードにして共有できます。</p>
+      <p class="demohint" aria-live="polite"><span id="hint">タイのメニューが目の前にあります</span></p>
     </div>
   </div>
-</section>
+</div></section>
 
-<section class="section" id="why">
-  <div class="slbl">なぜ Menufy</div>
-  <h2 class="stitle">翻訳アプリでは、<em>届かないところへ。</em></h2>
-  <p class="sdesc">文字を置き換えるだけなら、無料の翻訳アプリで足ります。Menufyは「読めた」の先を引き受けます。</p>
-  <div class="why-grid">
-    <div class="why-card">
-      <span class="why-num">REASON 01</span>
-      <h3 class="why-t">料理単位で理解する</h3>
-      <p class="why-d">汎用翻訳は文字を訳します。Menufyは<strong>料理を1品ずつ理解</strong>して、名前・説明・値段・警告をひとつのカードにまとめます。</p>
-    </div>
-    <div class="why-card">
-      <span class="why-num">REASON 02</span>
-      <h3 class="why-t">安全のために作られている</h3>
-      <p class="why-d">アレルギーや宗教上の制限を登録すると、<strong>警告タグと店員への確認フレーズ</strong>が付きます。注文票には申告文が自動で載ります。</p>
-    </div>
-    <div class="why-card">
-      <span class="why-num">REASON 03</span>
-      <h3 class="why-t">注文と会計まで面倒を見る</h3>
-      <p class="why-d"><strong>現地語の注文票</strong>で言葉が話せなくても頼めます。食後はレシートを撮るだけで、<strong>請求の間違い</strong>を見つけます。</p>
-    </div>
-    <div class="why-card">
-      <span class="why-num">REASON 04</span>
-      <h3 class="why-t">買い切りで、サブスクなし</h3>
-      <p class="why-d">月額はありません。<strong>必要な分だけ</strong>回数券を買う仕組み。まず5回は無料です。</p>
+<section class="night" id="blind"><div class="wrap">
+  <h2><span>読めないまま頼むと、</span><span>何が来る？</span></h2>
+  <p class="lead">旅先のつもりで、勘でひとつ選んでください。本当にある料理です。</p>
+  <div class="blind">
+    <div><div class="tabs" id="btabs"></div><div class="card3" id="bmenu"></div></div>
+    <div class="table" id="table">
+      <div class="reveal" id="reveal" aria-live="polite"></div>
+      <div class="plate" aria-hidden="true"></div>
+      <svg class="dome" viewBox="0 0 320 190" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#9C948E"/><stop offset=".28" stop-color="#FDFBF9"/><stop offset=".5" stop-color="#C9C1BB"/><stop offset=".8" stop-color="#EDE8E4"/><stop offset="1" stop-color="#8D857F"/></linearGradient></defs><circle cx="160" cy="17" r="13" fill="url(#g)"/><path d="M152 27h16v9h-16z" fill="#A39B95"/><path d="M14 172C14 88 78 34 160 34s146 54 146 138z" fill="url(#g)"/><path d="M52 150c4-48 32-80 66-94" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"/><rect x="2" y="169" width="316" height="17" rx="8.5" fill="url(#g)"/></svg>
     </div>
   </div>
-</section>
+  <p class="after" id="after">気になる名前を押すと、料理が運ばれてきます。</p>
+</div></section>
 
-<section class="section section-alt" id="order">
-  <div class="slbl">2026年9月アップデート</div>
-  <h2 class="stitle">頼むときも、払うときも。<em>もう迷わない。</em></h2>
-  <p class="sdesc">今回の目玉は2つ。会計チェックと、アレルギーを自動で申告する注文票です。</p>
-  <div class="nf-grid">
-    <div class="nf-card">
-      <div class="nf-head"><img src="assets/mascot-pudding.png" alt="" class="" loading="lazy"><div><h3 class="nf-t">会計チェック</h3><p class="nf-t2">BILL CHECK</p></div></div>
-      <p class="nf-d">食後にレシートを撮ると、<strong>注文した料理とメニューの価格に照らして1行ずつ確認</strong>。頼んでいない品、メニューより高い請求、サービス料や税の内訳を指摘し、店員に聞くための質問文まで用意します。</p>
-      <div class="nf-mock nf-mock-light" aria-hidden="true">
-        <div class="nfm-verdict"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg><span>合計が合いません</span></div>
-        <div class="nfm-row"><div><div class="nfm-name">パッタイ（海老）</div><div class="nfm-sub">ผัดไทยกุ้งสด ×1</div><div class="nfm-ok"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>注文と一致</div></div><div class="nfm-price">120.00</div></div>
-        <div class="nfm-row"><div><div class="nfm-name">トムヤムクン</div><div class="nfm-sub">ต้มยำกุ้ง ×1</div><div class="nfm-flag"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg>メニューより高い（150）</div></div><div class="nfm-price bad">180.00</div></div>
-        <div class="nfm-row"><div><div class="nfm-name">タイティー</div><div class="nfm-sub">ชาไทยเย็น ×2</div><div class="nfm-flag"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg>注文していない</div></div><div class="nfm-price bad">100.00</div></div>
-        <div class="nfm-row"><div><div class="nfm-name">サービス料 10%</div></div><div class="nfm-price">53.00</div></div>
-      </div>
+<section class="talk" id="phrases"><div class="wrap">
+  <h2><span>話せなくても、</span><span>伝わる。</span></h2>
+  <p class="lead">押すと、その国の言葉になります。アプリに入っているものと同じフレーズです。 <span class="badge">2.6から・順次配信中</span></p>
+  <div class="langs" id="langs" role="group" aria-label="言語を選ぶ"></div>
+  <div class="say2">
+    <div class="ph" id="ph"></div>
+    <div class="big"><p class="t" id="bt" dir="auto"></p><p class="m" id="bm"></p><button class="say" id="bsay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg><span>読み上げる</span></button></div>
+  </div>
+</div></section>
+
+<section class="bill" id="bill"><div class="wrap">
+  <div>
+    <h2><span>この会計、</span><span>まちがい探し。</span></h2>
+    <p class="lead">あなたが頼んだのは、海老のパッタイ・トムヤムクン・海老チャーハンを1つずつ。おかしな行が2つあります。押してみてください。</p>
+    <div class="verdict" id="verdict" aria-live="polite"><img src="/lp/pudding.webp" alt="" width="58" height="58"><span>ヒント：トムヤムクンは、メニューでは150バーツでした。</span></div>
+    <button class="pill" id="checkall">Menufyにまかせる</button>
+  </div>
+  <div class="rc" id="rc"><h3 lang="th">ใบเสร็จรับเงิน</h3><div id="lines"></div><div class="ln"><span>サービス料 10%</span><span class="num">53.00</span></div><div class="ln"><span>税 7%</span><span class="num">40.81</span></div><div class="tot"><span>合計</span><span class="num">623.81 THB</span></div></div>
+</div></section>
+
+<section class="more" id="features"><div class="wrap">
+  <h2><span>食べる前から、</span><span>食べたあとまで。</span></h2>
+  <div class="bento">
+    <div class="tile wide">
+      <div class="tx"><h3><span>メニューの写真を、</span><span>訳した料理に</span></h3><p>写真つきのメニューなら、どの料理の写真かをAIが見分けて添えます。名前を読んでもピンとこない料理が、ひと目でわかります。</p></div>
+      <div class="cmp" id="cmp" data-v="b"><div class="seg" id="seg"><button aria-pressed="true">撮ったメニュー</button><button aria-pressed="false">訳したあと</button></div><div class="rw" style="--i:0"><img src="/lp/padthai.webp" alt="" width="96" height="72" loading="lazy"><p class="bef" lang="th">ผัดไทยกุ้งสด<small>120 บาท</small></p><p class="aft">海老のパッタイ<small>¥566</small></p></div><div class="rw" style="--i:1"><img src="/lp/friedrice.webp" alt="" width="96" height="72" loading="lazy"><p class="bef" lang="th">ข้าวผัดกุ้ง<small>130 บาท</small></p><p class="aft">海老チャーハン<small>¥613</small></p></div><div class="rw" style="--i:2"><img src="/lp/krapow.webp" alt="" width="96" height="72" loading="lazy"><p class="bef" lang="th">ผัดกะเพราหมูสับ ไข่ดาว<small>95 บาท</small></p><p class="aft">ガパオライス<small>¥448</small></p></div><div class="rw" style="--i:3"><img src="/lp/tomyum.webp" alt="" width="96" height="72" loading="lazy"><p class="bef" lang="th">ต้มยำกุ้ง<small>150 บาท</small></p><p class="aft">トムヤムクン<small>¥708</small></p></div></div>
     </div>
-    <div class="nf-card">
-      <div class="nf-head"><img src="assets/mascot-ramen.png" alt="" class="" loading="lazy"><div><h3 class="nf-t">申告文つきの注文票</h3><p class="nf-t2">POINT-TO-ORDER</p></div></div>
-      <p class="nf-d">選んだ料理を<strong>現地語の注文票</strong>に。設定した食事制限は「私は甲殻類アレルギーです」のように<strong>自動で申告文</strong>になり、票の先頭に載ります。読み上げボタンで発音もできます。</p>
-      <div class="nf-mock nf-mock-dark" aria-hidden="true">
-        <div class="nfm-phrase">ขอสั่งเมนูเหล่านี้ครับ/ค่ะ</div>
-        <div class="nfm-decl"><div><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#F0B33E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg><span>ฉันแพ้อาหารทะเลจำพวกกุ้งและปู</span></div><div><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#F0B33E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4"/><path d="M12 17.5v.5"/></svg><span>ฉันไม่กินหมู</span></div></div>
-        <div class="nfm-drow"><div><div class="n">ผัดไทยกุ้งสด</div><div class="s">パッタイ（海老）</div></div><div class="q">×1</div></div>
-        <div class="nfm-drow"><div><div class="n">ข้าวผัดปู</div><div class="s">カニチャーハン</div></div><div class="q">×1</div></div>
-      </div>
-    </div>
+    <div class="tile"><div class="tx"><h3>食べられないものに警告</h3><p>アレルギーやハラルなどを一度選ぶだけ。AIの判定なので、重いアレルギーの方はお店にもご確認を。 <span class="badge">2.6から・順次配信中</span></p></div><div class="im"><img src="/screens-v2/14-dietary.jpg" alt="食事制限を選ぶ画面" loading="lazy" width="539" height="1169"></div></div>
+    <div class="tile"><div class="tx"><h3>何を頼むか、迷わない</h3><p>その店のおすすめと、1人・2人・4人のときの組み合わせを出します。</p></div><div class="im"><img src="/screens-v2/03-result.jpg" alt="おすすめの料理の画面" loading="lazy" width="539" height="1169" style="margin-top:-42%"></div></div>
+    <div class="tile"><div class="tx"><h3>注文は、見せるだけ</h3><p>選んだ料理とアレルギーのお願いが、現地語の1枚に。</p></div><div class="im"><img src="/screens-v2/04-order.jpg" alt="店員に見せる注文票の画面" loading="lazy" width="539" height="1169"></div></div>
+    <div class="tile half flat"><div class="tx"><h3>値段は、いつもの通貨で</h3><p>現地の価格の横に、日本円をならべて表示。一度取ったレートは圏外でも使えます。</p></div></div>
+    <div class="tile half flat"><div class="tx"><h3>おいしかった店を、忘れない <span class="badge">2.6から・順次配信中</span></h3><p>翻訳したメニューは無料のまま500件まで残り、店名や料理名で探せます。</p></div></div>
   </div>
-</section>
+</div></section>
 
-<section class="section" id="pricing">
-  <div class="slbl">料金</div>
-  <h2 class="stitle">まず試して、<em>気に入ったら続ける。</em></h2>
-  <p class="sdesc">ダウンロードするだけで5回体験できます。サブスクリプションなし、使いたい分だけ買い切りで。</p>
-  <div class="pgrid">
-    <div class="pcard">
-      
-      <div class="pname">Starter Pack</div>
-      <div class="pdesc">週末旅行に</div>
-      <div><span class="pcredits">25</span><span class="pcredits-unit">回分</span></div>
-      <div class="pprice">¥500</div>
-      <div class="pprice-jpy">$2.99</div>
-      <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 25回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
-      <a href="https://apps.apple.com/app/id6760161339" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_starter',content_category:'AppStore'})">App Storeで入手</a>
-      <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_starter',content_category:'GooglePlay'})">Google Playで入手</a>
-    </div>
-    <div class="pcard pcard-featured">
-      <div class="pbadge-feat">人気</div>
-      <div class="pname">Traveler Pack</div>
-      <div class="pdesc">長期旅行・移住者に</div>
-      <div><span class="pcredits">150</span><span class="pcredits-unit">回分</span></div>
-      <div class="pprice">¥1,100</div>
-      <div class="pprice-jpy">$6.99</div>
-      <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 150回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
-      <a href="https://apps.apple.com/app/id6760161339" class="pbtn" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_traveler',content_category:'AppStore'})">App Storeで入手</a>
-      <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_traveler',content_category:'GooglePlay'})">Google Playで入手</a>
-    </div>
-    <div class="pcard">
-      
-      <div class="pname">Explorer Pack</div>
-      <div class="pdesc">海外在住・ヘビーユーザーに</div>
-      <div><span class="pcredits">400</span><span class="pcredits-unit">回分</span></div>
-      <div class="pprice">¥2,500</div>
-      <div class="pprice-jpy">$14.99</div>
-      <div class="pdivider"></div>
-      <div class="pfeature"><span class="pcheck">✓</span>翻訳と会計チェック 400回分</div><div class="pfeature"><span class="pcheck">✓</span>為替換算・おすすめ・注文票</div><div class="pfeature"><span class="pcheck">✓</span>保存・共有・旅カード</div>
-      <a href="https://apps.apple.com/app/id6760161339" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_explorer',content_category:'AppStore'})">App Storeで入手</a>
-      <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="pbtn pbtn-outline" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'pricing_explorer',content_category:'GooglePlay'})">Google Playで入手</a>
-    </div>
+<section class="price" id="pricing"><div class="wrap">
+  <div>
+    <h2><span>旅の日数だけ</span><span>決めてください。</span></h2>
+    <p class="lead">必要な回数を計算します。買い切りで有効期限はなく、余った分は次の旅で使えます。</p>
+    <div class="stores" style="margin-top:32px"><a class="store apple" href="https://apps.apple.com/app/id6760161339" data-store="AppStore" data-at="pricing" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store play" href="https://play.google.com/store/apps/details?id=com.menufy.app" data-store="GooglePlay" data-at="pricing" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35"/><path fill="#34A853" d="M16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27"/><path fill="#EA4335" d="M20.16 10.81c.35.2.59.58.59 1.19s-.24.98-.59 1.19l-2.29 1.32L15.39 12l2.48-2.48 2.29 1.29"/><path fill="#FBBC04" d="M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
   </div>
-  <p class="pfree-note">ダウンロードするだけで、まず<strong>5回</strong>体験できます。</p>
-</section>
-
-<section class="section section-alt" id="languages">
-  <div class="slbl">対応言語</div>
-  <h2 class="stitle">世界中のメニューを、<em>翻訳する。</em></h2>
-  <p class="sdesc">アジアからヨーロッパ、中東まで。メニューの言語は自動で判定します。</p>
-  <div class="lgrid">
-<div class="lcard"><span class="lflag">🇯🇵</span><span class="lname">日本語</span><span class="lnat">日本語</span></div>
-<div class="lcard"><span class="lflag">🇺🇸</span><span class="lname">英語</span><span class="lnat">English</span></div>
-<div class="lcard"><span class="lflag">🇨🇳</span><span class="lname">中国語（簡体）</span><span class="lnat">中文（简体）</span></div>
-<div class="lcard"><span class="lflag">🇹🇼</span><span class="lname">中国語（繁体）</span><span class="lnat">中文（繁體）</span></div>
-<div class="lcard"><span class="lflag">🇰🇷</span><span class="lname">韓国語</span><span class="lnat">한국어</span></div>
-<div class="lcard"><span class="lflag">🇫🇷</span><span class="lname">フランス語</span><span class="lnat">Français</span></div>
-<div class="lcard"><span class="lflag">🇪🇸</span><span class="lname">スペイン語</span><span class="lnat">Español</span></div>
-<div class="lcard"><span class="lflag">🇮🇹</span><span class="lname">イタリア語</span><span class="lnat">Italiano</span></div>
-<div class="lcard"><span class="lflag">🇩🇪</span><span class="lname">ドイツ語</span><span class="lnat">Deutsch</span></div>
-<div class="lcard"><span class="lflag">🇲🇾</span><span class="lname">マレー語</span><span class="lnat">Bahasa Melayu</span></div>
-<div class="lcard"><span class="lflag">🇮🇩</span><span class="lname">インドネシア語</span><span class="lnat">Bahasa Indonesia</span></div>
-<div class="lcard"><span class="lflag">🇹🇭</span><span class="lname">タイ語</span><span class="lnat">ภาษาไทย</span></div>
-<div class="lcard"><span class="lflag">🇻🇳</span><span class="lname">ベトナム語</span><span class="lnat">Tiếng Việt</span></div>
-<div class="lcard"><span class="lflag">🇦🇪</span><span class="lname">アラビア語</span><span class="lnat">العربية</span></div>
+  <div class="calc">
+    <label for="days">旅の日数<output id="dayso" for="days"></output></label><input class="r" id="days" type="range" min="1" max="30" value="5">
+    <label for="meals">1日に読むメニュー<output id="mealso" for="meals"></output></label><input class="r" id="meals" type="range" min="1" max="3" value="2">
+    <div class="ans" id="ans" aria-live="polite"></div>
+    <ul class="packs" id="packs"><li><b>25</b><i>回分</i><em>¥500</em></li><li><b>150</b><i>回分</i><em>¥1,100</em></li><li><b>400</b><i>回分</i><em>¥2,500</em></li></ul>
+    <p class="fine">1回で、メニュー1ページの翻訳か会計チェック1回。価格はお住まいの国のストアで変わります。</p>
   </div>
-</section>
+</div></section>
 
-<section class="section" id="faq">
-  <div class="slbl">よくある質問</div>
-  <h2 class="stitle">気になること、<em>ここで解決。</em></h2>
-  <div class="faq-wrap">
-    <details class="faq-item">
-      <summary class="faq-q">メニューの写真は、どんなときに付きますか？</summary>
-      <div class="faq-a">メニューに料理の写真があり、どの料理の写真かをAIが見分けられたときに、訳した料理に添えて表示します。写真に料理名が書かれていればそれを手がかりにします。どの料理の写真か確かでないときや、写真のない料理には付けません。写真は撮影したメニューから端末内で切り抜きます。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">翻訳の精度はどのくらいですか？</summary>
-      <div class="faq-a">最新のAIを使用しており、印刷メニュー・手書きメニュー・黒板メニュー・タブレット画面など、様々な形式を高精度で翻訳します。料理名だけでなく、原材料や調理法の説明も日本語で表示するので、どんな料理か一目でわかります。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">オフラインで使えますか？</summary>
-      <div class="faq-a">AI翻訳のため、インターネット接続が必要です。Wi-Fiまたはモバイルデータ通信をご利用ください。一度取得した為替レートは端末に保存され、圏外でも履歴の換算は表示できます。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">プライバシーは守られますか？</summary>
-      <div class="faq-a">撮影した写真は翻訳処理のみに使用され、サーバーには保存されません。翻訳履歴はお使いの端末本体に保存されます。第三者への販売・共有は一切行いません。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">サブスクリプションですか？</summary>
-      <div class="faq-a">いいえ、すべて買い切り制です。一度購入したクレジットは有効期限なく使用できます。自動更新のサブスクリプションは一切ありません。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">購入したクレジットは別の端末でも使えますか？</summary>
-      <div class="faq-a">はい。iOSではiCloud経由で、AndroidではGoogleアカウント経由で、同じアカウントにログインした複数の端末間で自動同期されます。アプリを再インストールしても復元可能です。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">無料で試せますか？</summary>
-      <div class="faq-a">はい。ダウンロードするだけで、まず5回無料で翻訳をお試しいただけます。気に入ったら、旅行のスタイルに合わせて25回分・150回分・400回分のプランから選べます。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">アレルギーがあっても使えますか？</summary>
-      <div class="faq-a">設定で食事制限（ベジタリアン・ヴィーガン・ハラル・各種アレルギーなど。バージョン2.6以降は16種類）を登録すると、該当する可能性のある料理に警告タグが表示され、注文票には申告文が自動で載ります。※AIによる判定のため、重度のアレルギーをお持ちの方は必ず店舗にもご確認ください。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">言葉が話せなくても注文できますか？</summary>
-      <div class="faq-a">はい。食べたい料理を選ぶと、現地語の定型フレーズと料理名を並べた注文票が全画面で表示されます。店員さんにスマホの画面を見せるだけで注文できます。料理名の発音を読み上げる音声ボタンも利用できます。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">会計チェックはどう使いますか？</summary>
-      <div class="faq-a">食後にレシートを撮影すると、注文した料理とメニューの価格に照らして1行ずつ確認します。頼んでいない品や高い請求、サービス料・税の内訳を指摘し、店員に聞くための質問文も現地語で用意します。1回につき翻訳1回分のクレジットを使います。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">メニューの言語や通貨は自分で選ぶ必要がありますか？</summary>
-      <div class="faq-a">いいえ。初期設定では言語も通貨も自動で判定します。判定を固定したいときは、設定で言語や通貨を選ぶと自動判定がオフになります。</div>
-    </details>
-    <details class="faq-item">
-      <summary class="faq-q">Google翻訳との違いは？</summary>
-      <div class="faq-a">Menufyはメニューに特化しています。文字を置き換えるのではなく料理を1品ずつ理解し、説明・値段・警告をひとつの画面にまとめます。さらに、おすすめの提案、現地語の注文票、会計チェックまで、「読めた」の先を引き受けます。</div>
-    </details>
-  </div>
-</section>
+<section class="faq" id="faq"><div class="wrap"><h2>よくある質問</h2><details><summary>無料で使えますか？</summary><p>はい。ダウンロードするだけで、最初の5回は無料です。会員登録もいりません。気に入ったら25回・150回・400回のパックから選べます。</p></details><details><summary>サブスクリプションですか？</summary><p>いいえ、すべて買い切りです。買った回数に有効期限はなく、自動で更新されることもありません。</p></details><details><summary>Google翻訳との違いは？</summary><p>Menufyはメニュー専用です。文字を置き換えるだけでなく、料理を1品ずつ理解して、説明・値段・警告をひとつにまとめます。おすすめ、現地語の注文票、会計チェックまで続けて使えます。</p></details><details><summary>手書きや黒板のメニューも読めますか？</summary><p>はい。印刷、手書き、黒板、タブレットの画面に対応しています。文字がはっきり写るように撮ると、より正確に読めます。</p></details><details><summary>アレルギーがあっても使えますか？</summary><p>食べられないものを登録すると、入っている可能性のある料理に警告が付き、注文票にもお願いの文が載ります。ただしAIによる判定なので、重いアレルギーをお持ちの方は必ずお店にもご確認ください。</p></details><details><summary>オフラインで使えますか？</summary><p>翻訳にはインターネット接続が必要です。一度取得した為替レートは端末に残るので、履歴の換算は圏外でも見られます。</p></details><details><summary>撮った写真はどうなりますか？</summary><p>翻訳のためだけに使い、サーバーには保存しません。翻訳の履歴はお使いの端末に保存されます。第三者への販売や共有はしません。</p></details><details><summary>機種変更しても、買った回数は残りますか？</summary><p>はい。iPhoneはiCloud、AndroidはGoogleアカウントで引き継がれます。同じアカウントでログインしてください。</p></details><details><summary>会計チェックはどう使いますか？</summary><p>食後にレシートを撮ると、注文した料理とメニューの価格に照らして1行ずつ確認します。頼んでいない品や高い請求を指摘し、店員に聞く文も用意します。1回分を使います。</p></details></div></section>
+</main>
 
+<section class="cta" id="get"><div class="wrap">
+  <h2><span>次のメニューは、</span><span>読めます。</span></h2>
+  <p class="lead">旅の前に入れておけば、最初の一皿から使えます。まず5回無料。</p>
+  <div class="stores"><a class="store apple" href="https://apps.apple.com/app/id6760161339" data-store="AppStore" data-at="cta" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store play" href="https://play.google.com/store/apps/details?id=com.menufy.app" data-store="GooglePlay" data-at="cta" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35"/><path fill="#34A853" d="M16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27"/><path fill="#EA4335" d="M20.16 10.81c.35.2.59.58.59 1.19s-.24.98-.59 1.19l-2.29 1.32L15.39 12l2.48-2.48 2.29 1.29"/><path fill="#FBBC04" d="M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+  <div class="qr"><img src="/lp/qr.svg" alt="アプリを入手するためのQRコード" width="92" height="92" loading="lazy"><span>スマホのカメラで読み取ると、<br>お使いのストアが開きます。</span></div>
+  <div class="row5" aria-hidden="true"><button class="pal" tabindex="-1"><img src="/lp/ramen.webp" alt="" width="300" height="300" loading="lazy"></button><button class="pal" tabindex="-1"><img src="/lp/gyoza.webp" alt="" width="300" height="300" loading="lazy"></button><button class="pal" tabindex="-1"><img src="/lp/sushi.webp" alt="" width="300" height="300" loading="lazy"></button><button class="pal" tabindex="-1"><img src="/lp/omurice.webp" alt="" width="300" height="300" loading="lazy"></button><button class="pal" tabindex="-1"><img src="/lp/pudding.webp" alt="" width="300" height="300" loading="lazy"></button></div>
+</div></section>
 
-<section class="cta" id="cta">
-  <div class="blob" style="width:600px;height:600px;left:-200px;top:-300px"></div>
-  <div class="blob" style="width:420px;height:420px;right:-120px;bottom:-200px"></div>
-  <div class="cta-mascots"><img src="assets/mascot-sushi.png" alt="" class="" loading="lazy"><img src="assets/mascot-ramen.png" alt="" class="" loading="lazy"><img src="assets/mascot-gyoza.png" alt="" class="" loading="lazy"><img src="assets/mascot-omurice.png" alt="" class="" loading="lazy"><img src="assets/mascot-pudding.png" alt="" class="" loading="lazy"></div>
-  <h2 class="cta-title">次の食事を、<br>もっと楽しく。</h2>
-  <p class="cta-desc">まず5回、体験してみてください。<br>気に入ったら、旅のスタイルに合ったプランを選ぶだけ。</p>
-  <div class="cta-actions">
-      <a href="https://apps.apple.com/app/id6760161339" class="btn-store" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'cta',content_category:'AppStore'})"><svg width="22" height="22" viewBox="0 0 24 24" fill="#3B2C26"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div><span class="sub">Download on the</span><span class="main">App Store</span></div></a>
-      <a href="https://play.google.com/store/apps/details?id=com.menufy.app" class="btn-store" target="_blank" onclick="fbq('track','InitiateCheckout',{content_name:'cta',content_category:'GooglePlay'})"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35"/><path fill="#34A853" d="M16.81 15.12L6.05 21.34l8.49-8.49 2.27 2.27"/><path fill="#EA4335" d="M20.16 10.81c.35.2.59.58.59 1.19s-.24.98-.59 1.19l-2.29 1.32L15.39 12l2.48-2.48 2.29 1.29"/><path fill="#FBBC04" d="M6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg><div><span class="sub">Get it on</span><span class="main">Google Play</span></div></a>
-  </div>
-</section>
+<footer><div class="wrap">
+  <a href="#top" class="logo" style="margin-right:12px">Menufy</a>
+  <a href="/guide/">メニューの読み方ガイド</a><a href="/tripfy/">旅程アプリ Tripfy</a><a href="/privacy.html">プライバシーポリシー</a><a href="/terms.html">利用規約</a><a href="/en/">English</a>
+  <p class="fine">© 2026 Lei lab</p>
+</div></footer>
 
-<section class="xpromo">
-  <div class="xpromo-card">
-    <span class="xpromo-emoji">✈️</span>
-    <div class="xpromo-txt"><span class="xpromo-h">旅行に行くなら、Tripfy も。</span><span class="xpromo-sub">予約確認を貼るだけで、AI が旅程を自動作成。同じ開発チームの iOS アプリです。</span></div>
-    <a href="/tripfy/" class="xpromo-btn">Tripfy を見る →</a>
-  </div>
-</section>
-
-<footer>
-  <a href="#" class="flogo"><img src="assets/mascot-sushi.png" alt="" class="nicon" style="width:28px;height:28px"><span class="flogo-text">Menufy</span></a>
-  <div class="flinks">
-    <a href="/guide/" class="flink">メニューの読み方ガイド</a>
-    <a href="privacy.html" class="flink">プライバシーポリシー</a>
-    <a href="terms.html" class="flink">利用規約</a>
-    <a href="/en/" class="flink">English</a>
-  </div>
-  <div class="fcopy">© 2026 Menufy</div>
-</footer>
-
-<script>
-(function(){
-  /* Screenshot strip: arrow buttons, drag-to-scroll and wheel → horizontal. */
-  var screensEl = document.querySelector('.screens-scroll');
-  if(screensEl){
-    var step = 262; /* card 240 + gap 22 */
-    document.querySelectorAll('.snav').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        screensEl.scrollBy({left: step * parseInt(btn.getAttribute('data-dir'), 10), behavior: 'smooth'});
-      });
-    });
-    var drag = null;
-    screensEl.addEventListener('pointerdown', function(e){ if(e.pointerType !== 'mouse') return; drag = {x: e.clientX, left: screensEl.scrollLeft}; screensEl.style.scrollSnapType = 'none'; });
-    window.addEventListener('pointermove', function(e){ if(!drag) return; screensEl.scrollLeft = drag.left - (e.clientX - drag.x); });
-    window.addEventListener('pointerup', function(){ if(!drag) return; drag = null; setTimeout(function(){ screensEl.style.scrollSnapType = ''; }, 300); });
-    var snapTimer;
-    screensEl.addEventListener('wheel', function(e){
-      if (e.deltaX !== 0) return;
-      var max = screensEl.scrollWidth - screensEl.clientWidth;
-      if (max <= 0) return;
-      var d = e.deltaY * (e.deltaMode === 1 ? 33 : 1);
-      if ((d < 0 && screensEl.scrollLeft <= 0) || (d > 0 && screensEl.scrollLeft >= max - 1)) return;
-      e.preventDefault();
-      screensEl.style.scrollSnapType = 'none';
-      screensEl.scrollLeft = Math.max(0, Math.min(max, screensEl.scrollLeft + d));
-      clearTimeout(snapTimer);
-      snapTimer = setTimeout(function(){ screensEl.style.scrollSnapType = ''; }, 500);
-    }, {passive:false});
-  }
-
-  /* Meta Pixel — deliberately small:
-     PageView (head) → ViewContent when the pricing section is seen → InitiateCheckout on a store click.
-     One custom "Engaged" after 30s for retargeting audiences. Nothing else. */
-  if(typeof fbq !== 'function') return;
-  var pricing = document.getElementById('pricing');
-  if(pricing && 'IntersectionObserver' in window){
-    var seen = false;
-    var io = new IntersectionObserver(function(entries){
-      if(seen) return;
-      if(entries.some(function(e){ return e.isIntersecting; })){
-        seen = true; io.disconnect();
-        fbq('track', 'ViewContent', {content_name: 'pricing', content_category: 'landing'});
-      }
-    }, {threshold: 0.35});
-    io.observe(pricing);
-  }
-  setTimeout(function(){ fbq('trackCustom', 'Engaged', {seconds: 30}); }, 30000);
-})();
-</script>
-
+<div class="dock" id="dock" hidden><span>まず5回無料</span><a class="pill" href="#get" data-smart="sticky">アプリを入手</a></div>
+<script type="application/json" id="data">{"t":{"hint0":"タイのメニューが目の前にあります","hint1":"1品ずつ読んでいます","hint2":"気になる料理の＋を押してください","hint3":"この画面を店員さんに見せるだけ","add":"%を選ぶ","bar":"注文票を見せる（%品）","stamp":["おどろきの一皿","思ってたのと違う","いい勘です"],"after1":"もうひとつ、いってみますか？","after3":"次は、頼む前にわかります。<a href=\"#get\" data-smart=\"blind\">アプリを入手する<\/a>","v1":"1つ見つけました。あと1つあります。","vok":"これは注文どおりです。","v2":"130バーツ多く請求されています。アプリなら、店員に聞く文も現地語で出ます。","day1":"%日","dayn":"%日","meal1":"%回","mealn":"%回","ansb":"%n回分なら、%p回パック（%y）","anss":"無料の5回と合わせて、%r回余ります。","ans0":"無料の5回と合わせて、ちょうど足ります。","free01":"%n回なら、無料で足ります","free0":"%n回なら、無料で足ります","free1":"最初の5回は無料。買わずにそのまま使えます。"},"keys":["recommend","water","separate","bill","leftovers","card","toilet","delicious"],"mean":{"recommend":"おすすめは何ですか？","water":"お水をください。","separate":"別々に払えますか？","bill":"お会計をお願いします。","leftovers":"残りを持ち帰れますか？","card":"カードで払えますか？","toilet":"お手洗いはどこですか？","delicious":"とてもおいしかったです。ありがとうございます！"},"packs":[{"n":25,"p":"¥500"},{"n":150,"p":"¥1,100"},{"n":400,"p":"¥2,500"}],"dishes":[{"id":"padthai","th":"ผัดไทยกุ้งสด","p":120,"has":["shell","nut"],"n":"海老のパッタイ","c":"¥566","d":"米麺を海老・卵・もやしと炒め、甘酸っぱいタマリンドソースで。"},{"id":"friedrice","th":"ข้าวผัดกุ้ง","p":130,"has":["shell"],"n":"海老チャーハン","c":"¥613","d":"ぷりっとした海老がのった、やさしい味の炒飯。"},{"id":"krapow","th":"ผัดกะเพราหมูสับ ไข่ดาว","p":95,"has":["pork"],"n":"ガパオライス","c":"¥448","d":"豚ひき肉とホーリーバジルの炒めもの。目玉焼きのせ、辛め。"},{"id":"tomyum","th":"ต้มยำกุ้ง","p":150,"has":["shell"],"n":"トムヤムクン","c":"¥708","d":"海老ときのこの、辛くて酸っぱいハーブスープ。"}],"diet":{"shell":{"n":"エビ・カニ","tag":"エビ・カニが入っています","th":"ฉันแพ้อาหารทะเลจำพวกกุ้งและปู","m":"甲殻類アレルギーがあります。"},"pork":{"n":"豚肉","tag":"豚肉が入っています","th":"ฉันไม่กินหมู","m":"豚肉は食べられません。"},"nut":{"n":"ナッツ","tag":"ナッツが入っています","th":"ฉันแพ้ถั่ว","m":"ナッツアレルギーがあります。"}},"blind":[{"l":"th","n":"タイ","d":[{"o":"ต้มเลือดหมู","t":"豚の血のスープ","x":"固めた豚の血と内臓が入った、澄んだスープ。タイでは朝ごはんの定番です。","w":["豚肉が入っています"],"s":0},{"o":"ข้าวมันไก่","t":"カオマンガイ","x":"ゆで鶏をのせた、鶏のだしで炊いたごはん。辛くないので安心です。","w":[],"s":2},{"o":"ตำปูปลาร้า","t":"カニと発酵魚の青パパイヤサラダ","x":"塩漬けの小ガニと発酵させた魚が入ります。辛くて、香りはかなり強め。","w":["エビ・カニが入っています","魚が入っています"],"s":1}]},{"l":"ko","n":"韓国","d":[{"o":"선지해장국","t":"牛の血の酔いざましスープ","x":"固めた牛の血と野菜を煮込んだスープ。お酒を飲んだ翌朝の定番です。","w":["牛肉が入っています"],"s":0},{"o":"닭발","t":"鶏の足先の激辛炒め","x":"鶏のつま先を真っ赤な辛いたれで。コリコリした食感が人気です。","w":[],"s":1},{"o":"물냉면","t":"冷麺","x":"冷たいスープの麺。麺はそば粉入りが多いので、そばアレルギーの人は要注意。","w":["そばが入っています"],"s":2}]},{"l":"it","n":"イタリア","d":[{"o":"Pizza ai peperoni","t":"パプリカのピザ","x":"ペパロニのピザではありません。イタリア語の peperoni は「パプリカ」のこと。","w":["乳製品が入っています","小麦が入っています"],"s":1},{"o":"Trippa alla romana","t":"牛の胃のトマト煮込み","x":"ハチノスをトマトで煮て、チーズをかけたローマの家庭料理。","w":["牛肉が入っています","乳製品が入っています"],"s":0},{"o":"Pizza marinara","t":"トマトとにんにくのピザ","x":"魚介もチーズものっていません。ナポリの、いちばん素朴なピザです。","w":["小麦が入っています"],"s":1}]},{"l":"fr","n":"フランス","d":[{"o":"Steak tartare","t":"生の牛肉のタルタル","x":"焼いたステーキは来ません。刻んだ生の牛肉に、卵黄や薬味を混ぜた料理です。","w":["生ものです","卵が入っています"],"s":1},{"o":"Croque-monsieur","t":"ハムとチーズのホットサンド","x":"表面をこんがり焼いた、カフェの定番。迷ったらこれ。","w":["豚肉が入っています","乳製品が入っています"],"s":2},{"o":"Andouillette grillée","t":"豚の腸のソーセージ","x":"刻んだ豚の腸を詰めて焼いたもの。独特の強い香りで、好みが分かれます。","w":["豚肉が入っています"],"s":0}]}],"langs":[{"c":"th","v":"th-TH","f":"🇹🇭","n":"タイ語"},{"c":"ko","v":"ko-KR","f":"🇰🇷","n":"韓国語"},{"c":"it","v":"it-IT","f":"🇮🇹","n":"イタリア語"},{"c":"fr","v":"fr-FR","f":"🇫🇷","n":"フランス語"},{"c":"vi","v":"vi-VN","f":"🇻🇳","n":"ベトナム語"},{"c":"zh-Hans","v":"zh-CN","f":"🇨🇳","n":"中国語（簡体）"},{"c":"zh-Hant","v":"zh-TW","f":"🇹🇼","n":"中国語（繁体）"},{"c":"es","v":"es-ES","f":"🇪🇸","n":"スペイン語"},{"c":"de","v":"de-DE","f":"🇩🇪","n":"ドイツ語"},{"c":"en","v":"en-US","f":"🇺🇸","n":"英語"},{"c":"ms","v":"ms-MY","f":"🇲🇾","n":"マレー語"},{"c":"id","v":"id-ID","f":"🇮🇩","n":"インドネシア語"},{"c":"ar","v":"ar-SA","f":"🇦🇪","n":"アラビア語"}],"phrases":{"th":{"recommend":"มีเมนูแนะนำอะไรบ้าง","water":"ขอน้ำเปล่าหน่อย","separate":"แยกจ่ายได้ไหม","bill":"เช็คบิลด้วย","leftovers":"ขอห่อที่เหลือกลับบ้านได้ไหม","card":"จ่ายด้วยบัตรได้ไหม","toilet":"ห้องน้ำอยู่ที่ไหน","delicious":"อร่อยมาก ขอบคุณ"},"ko":{"recommend":"추천 메뉴가 뭐예요?","water":"물 좀 주세요.","separate":"따로 계산할 수 있나요?","bill":"계산해 주세요.","leftovers":"남은 음식 포장해 주실 수 있나요?","card":"카드로 계산할 수 있나요?","toilet":"화장실이 어디예요?","delicious":"정말 맛있었어요. 감사합니다!"},"it":{"recommend":"Cosa mi consiglia?","water":"Posso avere dell'acqua, per favore?","separate":"Possiamo pagare separatamente?","bill":"Il conto, per favore.","leftovers":"Posso portare via gli avanzi?","card":"Posso pagare con la carta?","toilet":"Dov'è il bagno?","delicious":"Era delizioso. Grazie!"},"fr":{"recommend":"Que me recommandez-vous ?","water":"Puis-je avoir de l'eau, s'il vous plaît ?","separate":"Pouvons-nous payer séparément ?","bill":"L'addition, s'il vous plaît.","leftovers":"Puis-je emporter les restes ?","card":"Puis-je payer par carte ?","toilet":"Où sont les toilettes ?","delicious":"C'était délicieux. Merci !"},"vi":{"recommend":"Bạn gợi ý món nào?","water":"Cho tôi xin nước lọc.","separate":"Chúng tôi trả riêng được không?","bill":"Tính tiền giúp tôi.","leftovers":"Gói phần còn lại mang về giúp tôi được không?","card":"Tôi trả bằng thẻ được không?","toilet":"Nhà vệ sinh ở đâu?","delicious":"Món ăn rất ngon. Cảm ơn!"},"zh-Hans":{"recommend":"有什么推荐的吗？","water":"请给我一杯水。","separate":"可以分开付吗？","bill":"买单，谢谢。","leftovers":"剩下的可以打包吗？","card":"可以刷卡吗？","toilet":"请问洗手间在哪里？","delicious":"很好吃，谢谢！"},"zh-Hant":{"recommend":"有什麼推薦的嗎？","water":"請給我一杯水。","separate":"可以分開付嗎？","bill":"買單，謝謝。","leftovers":"剩下的可以打包嗎？","card":"可以刷卡嗎？","toilet":"請問洗手間在哪裡？","delicious":"很好吃，謝謝！"},"es":{"recommend":"¿Qué me recomienda?","water":"¿Me trae agua, por favor?","separate":"¿Podemos pagar por separado?","bill":"La cuenta, por favor.","leftovers":"¿Puedo llevarme lo que sobró?","card":"¿Puedo pagar con tarjeta?","toilet":"¿Dónde está el baño?","delicious":"Estaba delicioso. ¡Gracias!"},"de":{"recommend":"Was empfehlen Sie?","water":"Könnte ich bitte Wasser haben?","separate":"Können wir getrennt zahlen?","bill":"Die Rechnung, bitte.","leftovers":"Kann ich die Reste mitnehmen?","card":"Kann ich mit Karte zahlen?","toilet":"Wo ist die Toilette?","delicious":"Es war sehr lecker. Vielen Dank!"},"en":{"recommend":"What do you recommend?","water":"Could I have some water, please?","separate":"Can we pay separately?","bill":"The bill, please.","leftovers":"Could I take the leftovers home?","card":"Can I pay by card?","toilet":"Where is the toilet?","delicious":"That was delicious. Thank you!"},"ms":{"recommend":"Apa yang anda syorkan?","water":"Boleh beri saya air kosong?","separate":"Boleh kami bayar asing-asing?","bill":"Tolong kira.","leftovers":"Boleh bungkus baki makanan ini?","card":"Boleh bayar dengan kad?","toilet":"Tandas di mana?","delicious":"Sedap sekali. Terima kasih!"},"id":{"recommend":"Apa yang Anda rekomendasikan?","water":"Boleh minta air putih?","separate":"Bisa bayar terpisah?","bill":"Minta bon, ya.","leftovers":"Boleh sisanya dibungkus?","card":"Bisa bayar dengan kartu?","toilet":"Toilet di mana?","delicious":"Enak sekali. Terima kasih!"},"ar":{"recommend":"بماذا تنصحني؟","water":"هل يمكنني الحصول على ماء من فضلك؟","separate":"هل يمكننا الدفع كلٌّ على حدة؟","bill":"الحساب من فضلك.","leftovers":"هل يمكنني أخذ ما تبقى معي؟","card":"هل يمكنني الدفع بالبطاقة؟","toilet":"أين الحمام؟","delicious":"كان لذيذًا جدًا. شكرًا!"}},"bill":[{"n":"海老のパッタイ","q":"×1","p":120,"ok":1,"v":"注文どおり"},{"n":"トムヤムクン","q":"×1","p":180,"ok":0,"v":"メニューより30バーツ高い"},{"n":"海老チャーハン","q":"×1","p":130,"ok":1,"v":"注文どおり"},{"n":"タイティー","q":"×2","p":100,"ok":0,"v":"注文していません"}]}</script>
+<script src="/lp/lp.js?v=55800c46" defer></script>
 </body>
 </html>
