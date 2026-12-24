@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<script>document.documentElement.className='js'</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/tripfy/favicon-64.png">
+<link rel="apple-touch-icon" href="/tripfy/apple-touch-icon.png">
+<meta name="theme-color" content="#EAF3FB">
+<meta name="apple-itunes-app" content="app-id=6779667530">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="ja" href="https://menufyjp.com/tripfy/">
+<link rel="alternate" hreflang="en" href="https://menufyjp.com/tripfy/en/">
+<link rel="alternate" hreflang="x-default" href="https://menufyjp.com/tripfy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tripfy">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://menufyjp.com/tripfy/ogp.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{{loc}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<style>{{css}}</style>
+<script type="application/ld+json">{{ld}}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="#top" class="logo"><img src="/tripfy/icon-256.png" alt="" width="36" height="36">Tripfy</a>
+  <a href="#check" class="nl hide">{{n1}}</a><a href="#trip" class="nl hide">{{n2}}</a><a href="#pricing" class="nl hide">{{n3}}</a><a href="#faq" class="nl hide">{{n4}}</a>
+  <a href="{{other}}" class="nl" lang="{{olang}}">{{oname}}</a>
+  <a href="{{app}}" class="pill hide">{{get}}</a>
+</div></nav>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="top"><h1>{{h1}}</h1><div><p class="lead">{{lead}}</p>{{store}}<p class="fine">{{fine}}</p></div></div>
+  <div class="desk" id="demo">
+    <div class="pile" id="pile">{{cards}}</div>
+    <div class="phone"><div class="scr"><h3>{{trip}}</h3><p class="rg num">{{range}}</p><div class="tl" id="tl" tabindex="0" role="region" aria-label="{{tlabel}}">{{rows}}</div><div class="st" aria-live="polite"><img src="/tripfy/img/base.webp" alt="" width="38" height="38" id="stm"><span id="st">{{st0}}</span></div></div></div>
+  </div>
+</div></section>
+<section class="gap" id="check"><div class="wrap">
+  <h2>{{gh}}</h2><p class="lead">{{gp}}</p>
+  <div class="board" id="board">{{board}}</div>
+  <div class="say"><img src="/tripfy/img/puzzled.webp" alt="" width="76" height="76" id="gm"><p id="gt" aria-live="polite">{{g0}}</p><button class="pill" id="gall">{{gbtn}}</button></div>
+</div></section>
+<section id="trip"><div class="wrap"><h2>{{dh}}</h2><div class="steps">{{steps}}</div></div></section>
+<section class="feat" id="features"><div class="wrap"><h2>{{fh}}</h2>{{feats}}</div></section>
+<section id="pricing"><div class="wrap"><h2>{{ph}}</h2><p class="lead">{{pp}}</p>
+  <div class="pr"><div class="pl"><h3>{{free}}</h3><p class="am num">{{free0}}</p><ul>{{freel}}</ul></div><div class="pl pro"><h3>Tripfy Pro</h3><p class="am num">{{pro0}}</p><p class="yr num">{{proy}}</p><ul>{{prol}}</ul></div></div>
+  <p class="fine2">{{pfine}}</p></div></section>
+<section class="faq" id="faq"><div class="wrap"><h2>{{qh}}</h2><div>{{faqs}}</div></div></section>
+<section class="end" id="get"><div class="wrap"><img class="m" src="/tripfy/img/celebrate.webp" alt="" width="150" height="150" loading="lazy"><h2>{{eh}}</h2>{{store}}
+  <a class="sib" href="{{menufy}}"><img src="/tripfy/menufy-icon-512.png" alt="" width="60" height="60" loading="lazy"><div><b>{{sb}}</b><span>{{sp}}</span></div></a>
+  <footer><a href="privacy.html">{{privacy}}</a><a href="terms.html">{{terms}}</a><a href="{{menufy}}">Menufy</a><span style="padding:8px 0">© 2026 Lei lab</span></footer></div></section>
+</main>
+<div class="sticky" id="sticky"><a href="{{app}}" class="pill">{{get}}</a></div>
+<script>
+(function(){
+var D={{data}},$=function(i){return document.getElementById(i)},M='/tripfy/img/';
+var tl=$('tl'),done=[],busy=0;
+function draw(){
+  if(!done.length){tl.innerHTML='<div class="wait"><img src="'+M+'waiting.webp" alt="" width="120" height="120"><p>'+D.empty+'</p></div>';return}
+  var h='',d=-1;done.slice().sort(function(a,b){return a-b}).forEach(function(i){var r=D.rows[i];if(r[0]!==d){d=r[0];h+='<p class="dy num"><small>DAY '+(d+1)+'</small>'+D.days[d]+'</p>'}
+    h+='<div class="rw"'+(i===done[done.length-1]?'':' style="animation:none"')+'><div class="h num">'+r[1]+(r[2]?'<i>'+r[2]+'</i>':'')+'</div><div class="c">'+r[3]+'<span>'+r[4]+'</span></div></div>'});
+  tl.innerHTML=h}
+draw();
+$('pile').addEventListener('click',function(e){var b=e.target.closest('.bk');if(!b||b.disabled||busy)return;busy=1;var i=+b.dataset.i;b.classList.add('fly');$('st').textContent=D.reading;
+  setTimeout(function(){b.classList.remove('fly');b.disabled=true;b.querySelector('.go').textContent=D.added;done.push(i);draw();busy=0;var n=D.rows.length-done.length;
+    $('st').textContent=n?D.left.replace('%',n):D.full;if(!n)$('stm').src=M+'celebrate.webp';
+    if(matchMedia('(max-width:900px)').matches)tl.closest('.phone').scrollIntoView({block:'nearest'})},700)});
+var found={};
+function hit(b){var k=b.dataset.k;if(k){b.classList.add('bad');b.querySelector('span').textContent=D.gap[k][0];found[k]=1;var n=Object.keys(found).length;$('gt').textContent=D.gap[k][1]+' '+(n>1?D.gdone:D.gmore);if(n>1){$('gm').src=M+'celebrate.webp';$('gall').hidden=true}}
+  else{b.classList.add('ok');$('gt').textContent=D.gok}}
+$('board').addEventListener('click',function(e){var b=e.target.closest('.it');if(b)hit(b)});
+$('gall').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('.it[data-k]'),hit);$('gt').textContent=D.gall});
+var s=$('sticky'),v={hero:1};
+if('IntersectionObserver' in window)[['hero','.hero'],['p','#pricing'],['e','.end']].forEach(function(x){new IntersectionObserver(function(e){v[x[0]]=e[0].isIntersecting;s.classList.toggle('on',!v.hero&&!v.e)}).observe(document.querySelector(x[1]))});
+})();
+</script>
+</body>
+</html>
