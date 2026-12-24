@@ -905,3 +905,121 @@ v1.5 は空港 ↔ 市内の移動手段ガイドと、現地の配車アプリ�
   - **ヘッダー**（21:9・3840×1646）: `header_ja.png` を日本語、`header_en.png` を英語に
   - **検索結果**（3:2・3840×2560）: `search_ja.png` / `search_en.png`
 - 透過なし PNG。ko / zh-Hant は未作成（必要なら build.py の COPY に文言を足すだけ）
+
+
+---
+---
+
+# ═══ v2.0 提出用（2026-12-25 作成）═══
+
+バージョン 2.0 / **ビルド 17**。**先に Worker を本番反映してから審査に出す**（共有リンクの Web 表示が新しい Worker に依存）。
+新しい権限はカメラ（紙の予約書の撮影）のみ。
+
+## このバージョンの新機能（What's New / v2.0）
+
+### JA
+```
+予約を渡すだけでなく、足りないものにも気づくアプリになりました。
+
+■ 新しくできること
+・出発前の確認：宿のない夜、帰りの便がない、乗り継ぎが短い、予定の重なりを旅程から見つけて知らせます
+・手で入力：予定を自由に追加・編集。空港は 3 文字のコードを入れると、時差と地図の位置も合わせます
+・取り込みの前に直せる：AI が読み違えた便名や座席を、保存する前に修正できます
+・PDF・ファイル・紙の予約書の撮影から取り込み。写真は 5 枚まで一度に
+・アプリがない人も、共有リンクをブラウザで見られます（予約番号とメモは表示しません）
+・旅程を PDF のしおりに。予約番号を入れるかどうかも選べます
+・予定ごとのメモと費用。費用は通貨ごとに合計します
+・見本の旅で、使い方を試せます
+
+■ 使いやすく
+・予定のない日も並べて、旅全体の日数が見えるように
+・各日に、その夜泊まる宿を表示
+・地図を日ごとに絞り込み
+・前の旅の持ち物リストを使えるように
+・設定から不具合や要望を送れるように
+・旅の日数が 1 日短く出ることがある問題を修正
+```
+
+### EN
+```
+Tripfy now notices what's missing, not just what you give it.
+
+■ New
+- Before you go: finds nights without a hotel, a missing flight home, tight connections and overlapping plans
+- Add and edit any plan by hand. Type a 3-letter airport code and the time zone and map position are set
+- Fix a flight number or seat the AI misread before you save it
+- Import from PDFs, files and paper bookings with the camera, and up to 5 photos at once
+- People without the app can open your share link in a browser (booking numbers and notes stay hidden)
+- Turn a trip into a PDF, with or without booking numbers
+- Notes and costs for each plan, with totals per currency
+- A sample trip to try things out
+
+■ Easier to use
+- Days without plans are shown, so you see the whole trip
+- Each day shows where you're staying that night
+- Filter the map by day
+- Reuse a packing list from an earlier trip
+- Send feedback from Settings
+- Fixed trips sometimes showing one day too few
+```
+
+### KO
+```
+이제 빠진 것도 찾아 드립니다.
+
+■ 새 기능
+・출발 전 확인: 숙소 없는 밤, 돌아오는 항공편 누락, 짧은 환승, 겹치는 일정을 찾아 알려 드립니다
+・직접 입력: 일정을 자유롭게 추가·편집. 공항 세 글자 코드를 입력하면 시차와 지도 위치도 맞춰집니다
+・AI가 잘못 읽은 편명이나 좌석을 저장 전에 수정할 수 있습니다
+・PDF·파일·종이 예약서 촬영으로 가져오기. 사진은 한 번에 5장까지
+・앱이 없는 사람도 공유 링크를 브라우저에서 볼 수 있습니다(예약 번호와 메모는 표시하지 않음)
+・여행 일정을 PDF로 만들기. 예약 번호 포함 여부 선택 가능
+・일정별 메모와 비용. 통화별로 합계를 보여 줍니다
+・예시 여행으로 사용법을 체험할 수 있습니다
+
+■ 더 편하게
+・일정이 없는 날도 표시
+・날마다 그날 밤 숙소를 표시
+・지도를 날짜별로 보기
+・이전 여행의 준비물 목록 재사용
+・설정에서 문제나 의견 보내기
+・여행 일수가 하루 짧게 표시되던 문제 수정
+```
+
+### ZH-HANT
+```
+現在，連漏掉的也會提醒你。
+
+■ 新功能
+・出發前確認：找出沒有住宿的夜晚、缺少的回程航班、過短的轉機與重疊的行程
+・手動輸入：自由新增與編輯行程。輸入三碼機場代碼，就會設定時區與地圖位置
+・AI 讀錯的航班編號或座位，儲存前就能修正
+・可從 PDF、檔案、拍攝紙本預訂單匯入，照片一次最多 5 張
+・沒有 App 的人也能在瀏覽器開啟分享連結（不顯示預訂編號與備註）
+・將旅程做成 PDF，可選擇是否包含預訂編號
+・每個行程可加上備註與費用，並依幣別合計
+・可用範例旅程試用
+
+■ 更好用
+・沒有行程的日子也會顯示
+・每天顯示當晚的住宿
+・地圖可依日期篩選
+・可沿用之前旅程的行李清單
+・可從設定回報問題或建議
+・修正旅程天數有時少一天的問題
+```
+
+## プロモーションテキスト（v2.0）
+- JA: `宿の取り忘れも、短い乗り継ぎも、出発前に見つけます。予約メール・スクショ・PDF を渡すだけで旅程に。アプリがない家族にも、リンクひとつで見せられます。`
+- EN: `Finds the night you forgot to book and the connection that's too short. Hand over emails, screenshots or PDFs and get one itinerary, shareable with a link.`
+- KO: `숙소를 빠뜨린 밤도, 너무 짧은 환승도 출발 전에 찾아 드립니다. 예약 메일·스크린샷·PDF만 건네면 여행 일정이 완성됩니다.`
+- ZH: `漏訂的住宿、過短的轉機，出發前就幫你找出來。交出預訂郵件、截圖或 PDF，就能變成一份行程。`
+
+## App Review メモ（v2.0）
+```
+Version 2.0 adds manual plan entry, a local check for gaps in the itinerary, PDF/file/camera import, PDF export and a browser view for share links. No account is required.
+HOW TO TEST QUICKLY: on the empty home screen tap "Open a sample trip" (no network or AI needed), or "Text" to paste a booking confirmation and try the AI import (a consent sheet is shown first).
+CAMERA: used only when the user chooses + > "Scan a paper booking". Scanned pages follow the same import and consent flow as photos.
+SHARE LINKS: created only by the user (trip menu > share). The first time, an alert explains what people with the link can see. The web page shows dates, times and places only, is not indexed, and expires after 60 days.
+FEEDBACK: Settings > "Send feedback" sends only the typed text and the app/iOS versions.
+```
